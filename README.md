@@ -523,8 +523,16 @@ and unstated_link.
 ## Limitations
 
 - **One verifier.** A single coder verified the gold, with no second
-  coder. A blind re-check of a sample of Part B cases by the same coder
-  is planned and not yet done.
+  coder. On 2026-11-30 the author coded five Part B cases again by
+  hand, one per specialty, drawn with a fixed seed, without opening
+  the gold files. This re-check was not blind: earlier that day he had
+  seen an AI-drafted code list for the same five cases. His codes
+  matched the gold exactly on 4 of the 5 cases, and the first-listed
+  code on all 5. On the fifth, b-gi-003, he left off two of the three
+  gold codes (K31.84 and Z79.4); he ruled both omissions errors in the
+  re-check, and no gold file was changed. `docs/part_b_recheck.md` is
+  the record. Five cases checked by the same coder do not replace a
+  second coder.
 - **AI-drafted gold.** The codes, explanations and citations began as AI
   drafts. Verification catches errors; it does not make the gold
   independent of those drafts.
