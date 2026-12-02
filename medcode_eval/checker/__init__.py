@@ -322,6 +322,14 @@ def parenthesis_counts(data=None):
     return out
 
 
+def report(codes, data=None):
+    """The CLI's JSON object for codes in claim order (first is first-listed)."""
+    data = data or default_data()
+    return {"code_set": CODE_SET, "tabular_version": data.tree.version,
+            "codes_given": list(codes), "codes_normalised": [normalise(c) for c in codes],
+            "findings": check(codes, data=data)}
+
+
 def main(argv=None, data=None, root=REPO_ROOT, paths=None):
     ap = argparse.ArgumentParser(prog="python -m medcode_eval.checker",
                                  description="Check ICD-10-CM codes in claim order.")
@@ -338,7 +346,5 @@ def main(argv=None, data=None, root=REPO_ROOT, paths=None):
     except (UsageError, SetupError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
-    print(json.dumps({"code_set": CODE_SET, "tabular_version": data.tree.version,
-                      "codes_given": list(args.codes), "codes_normalised": norm,
-                      "findings": findings}, indent=2))
+    print(json.dumps(report(args.codes, data=data), indent=2))
     return 1 if any(f["level"] == "error" for f in findings) else 0
