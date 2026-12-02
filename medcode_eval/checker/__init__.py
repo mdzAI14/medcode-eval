@@ -342,9 +342,9 @@ def main(argv=None, data=None, root=REPO_ROOT, paths=None):
         norm = [normalise(c) for c in args.codes]
         if data is None:
             data = load(root, paths) if (paths or Path(root) != REPO_ROOT) else default_data()
-        findings = check(args.codes, data=data)
+        doc = report(args.codes, data=data)
     except (UsageError, SetupError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
-    print(json.dumps(report(args.codes, data=data), indent=2))
-    return 1 if any(f["level"] == "error" for f in findings) else 0
+    print(json.dumps(doc, indent=2))
+    return 1 if any(f["level"] == "error" for f in doc["findings"]) else 0

@@ -311,6 +311,9 @@ To try the checker on a pair of codes:
 
     venv/bin/python -m medcode_eval.checker K25.4 K29.01
 
+The same checker is available to Claude Code sessions as an MCP server
+(`python -m medcode_eval.mcp`); see `docs/checker_tool.md`.
+
 ## Run it on another model
 
 A local model served by Ollama, Part B, both conditions:

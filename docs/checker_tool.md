@@ -49,12 +49,15 @@ From the repo root:
 It speaks JSON-RPC 2.0 over stdin and stdout, one message per line, and
 offers `initialize`, `ping`, `tools/list` and `tools/call`. For Claude
 Code, register it once (replace /path/to/medcode-eval with the repo's
-location):
+location, in both places):
 
-    claude mcp add --scope user icd10cm-checker -- /path/to/medcode-eval/venv/bin/python -m medcode_eval.mcp
+    claude mcp add --scope user icd10cm-checker -e PYTHONPATH=/path/to/medcode-eval -- /path/to/medcode-eval/venv/bin/python -m medcode_eval.mcp
 
-After that every Claude Code session on that machine can call
-`check_codes`. The command line stays as it was:
+The PYTHONPATH entry is needed because the package is not installed into
+the venv: without it the server can start only from the repo root, and
+Claude Code starts it from elsewhere. After that every Claude Code
+session on that machine can call `check_codes`; Claude Code shows the
+reply as the same JSON on one line. The command line stays as it was:
 
     venv/bin/python -m medcode_eval.checker CODE [CODE ...]
 
