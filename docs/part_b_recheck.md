@@ -3,11 +3,11 @@
 Code set: ICD-10-CM FY2027 (October 1, 2026 release).
 
 The README's Limitations section says that one coder verified the gold
-and that he coded twenty Part B cases a second time, in four draws of
-five on two days. This file is the record of the four re-checks: what
+and that he coded all 25 Part B cases a second time, in five draws of
+five on two days. This file is the record of the five re-checks: what
 was planned, what was done, what each found and what it cannot show.
 
-## The four re-checks together
+## The five re-checks together
 
 | Re-check | Cases | Exact | First-listed | Differences from the gold | Called blind |
 |---|---|---|---|---|---|
@@ -15,33 +15,38 @@ was planned, what was done, what each found and what it cannot show.
 | Second, 2026-12-02 | 5 | 3 of 5 | 5 of 5 | left off: Z79.84 on b-ophtho-001; Y92.014 and Y93.H9 on b-ed-001 | no |
 | Third, 2026-12-02 | 5 | 2 of 5 | 5 of 5 | left off: Z96.1 on b-ophtho-002; added: M54.16 on b-ortho-004; K29.01 on b-gi-001 | no |
 | Fourth, 2026-12-02 | 5 | 5 of 5 | 5 of 5 | none | on his statement |
-| All | 20 of 25 | 14 of 20 | 20 of 20 | six codes left off and two added, on six cases | one of four |
+| Fifth, 2026-12-02 | 5 | 3 of 5 | 4 of 5 | given in place: K40.9 for K40.90 on b-gi-004; added: Y92.410 and Y93.55 on b-ent-004 | on his statement |
+| All | 25 of 25 | 17 of 25 | 24 of 25 | six codes left off, four added and one given in place of the gold code, on eight cases | two of five |
 
-- The four draws share no case: each was made from the cases the earlier
-  draws had left. Five Part B cases have not been drawn.
+- The five draws share no case and together cover all 25 Part B cases:
+  each was made from the cases the earlier draws had left, and the fifth
+  took the last five.
 - In the first two re-checks every difference is a secondary code left
   off. In the third, one code is left off and two codes are given that
   the gold does not have; for both, the gold file cites an Excludes1
   note against reporting the code with the gold code. In the fourth
-  there is no difference. The first-listed code matched every time.
+  there is no difference. In the fifth, one case has a code that is not
+  a billable code in place of the gold code, and one case has two codes
+  more than the gold. The first-listed code matched on 24 of the 25
+  cases.
 - The author ruled each difference an error of the re-check. No gold
   file was changed and no run was re-scored.
 - The first three are not called blind, each for its own reason; see its
-  part below. The fourth is called blind on the author's statement that
-  its conditions were met; the one condition a script can check, that he
-  typed his codes at the script's prompts on his machine, was met. In
-  all four, how the cases were coded is the author's own statement,
-  which nothing in this record can verify.
-- The four results are not four samples of one thing: the conditions,
+  part below. The fourth and the fifth are called blind on the author's
+  statement that their conditions were met; the one condition a script
+  can check, that he typed his codes at the script's prompts on his
+  machine, was met both times. In all five, how the cases were coded is
+  the author's own statement, which nothing in this record can verify.
+- The five results are not five samples of one thing: the conditions,
   and the way the answers were handed over, differed from draw to draw.
-- The same coder made the gold and all four re-checks. Twenty cases
-  checked this way do not replace a second coder.
+- The same coder made the gold and all five re-checks. Every case has
+  now been coded twice by him. That does not replace a second coder.
 
-The records of the first three re-checks follow as they were committed:
+The records of the first four re-checks follow as they were committed:
 the first on 2026-11-30, with its headings moved one level down and one
-sentence added under "The counted answers file"; the second and the
-third on 2026-12-02, unchanged. The fourth re-check starts at "Fourth
-re-check, 2026-12-02".
+sentence added under "The counted answers file"; the second, the third
+and the fourth on 2026-12-02, unchanged. The fifth re-check starts at
+"Fifth re-check, 2026-12-02".
 
 ## First re-check, 2026-11-30
 
@@ -852,3 +857,214 @@ b-ed-004 optional:
   assistant (Claude Fable 5.2, in a design chat). The codes in the
   counted file were typed by the author at the script's prompts; the two
   statements in it are his.
+
+## Fifth re-check, 2026-12-02
+
+### In short
+
+- The last five Part B cases, one per specialty. Nothing was left to
+  draw by chance.
+- As in the fourth re-check, the script asked for the codes, one note at
+  a time, in a terminal on the author's machine, and wrote the answers
+  file. The file handed to the design chat is that file, byte for byte.
+- At the script's prompts the author stated that all the conditions were
+  met and that he coded with coding software and no AI. On that
+  statement the re-check is called blind. Nothing can verify the
+  statement.
+- His codes matched the gold exactly on 3 of the 5 cases, and the
+  first-listed code on 4.
+- On b-gi-004 he gave K40.9, which is not a billable code in the FY2027
+  order file, where the gold has K40.90. On b-ent-004 he gave two codes
+  more than the gold. He ruled both differences errors of the re-check.
+  No gold file was changed and no run was re-scored.
+
+### Rules and conditions fixed before the draw
+
+The counting rules are those of the first re-check ("Rules fixed before
+the draw" in its part).
+
+The conditions were stated in the design chat before the draw. The
+script wrote them into the file that holds the five notes and showed
+them on the screen before the first note. As written there:
+
+~~~~
+- Coded by mdzAI14 alone, in one sitting, from the notes as this script shows them.
+- No AI at any point: his coding chat, every other AI chat and the AI suggestions of his
+  coding software are closed, and no AI reads these notes or his codes or helps with them.
+  The design chat is not asked about these cases.
+- Not opened while coding: the gold files, the results, and anything else in the
+  repo or the project docs that shows codes for these cases.
+- Allowed: the code book, the Official Guidelines, plain encoder lookups, and the
+  repo's lookup command line (python -m medcode_eval.codeinfo), which prints what
+  the code set's files say about a code. The rules checker is not used.
+- He types his codes himself at the prompts of the draw script, in a terminal on the
+  machine. The script writes the answers file from what he types, once.
+- The answers are final when the script has written that file. He uploads that file to
+  the design chat. A correction made after the gold is seen is a ruling, not a result.
+- The result is reported whatever it shows. If a condition is not met, the record
+  says which one. No time of day goes into the public record.
+- What this is not: a second coder. He verified the gold of these cases in
+  November 2026, and he knows the results of the first four re-checks.
+~~~~
+
+### The draw
+
+Made by a script that read `data/cases/` only. One case per specialty
+was left, so the rule left no choice. The script wrote the conditions,
+its record and the five notes into one file. Its record, as written:
+
+~~~~
+HEAD e9eaa1aa8495c4b4a2241485db1652c1c27839ba
+Rule: one random.Random(20261001); specialties in the order
+ortho, ophtho, gi, ent, ed; ids sorted. Its first twenty rng.choice calls are the four
+earlier draws (each one per specialty over the ids not drawn before) and are
+reproduced here as a check. Its next five rng.choice calls, one per specialty over
+the one id not drawn before, are this draw: the last five cases, with no choice left.
+Python 3.12.3
+
+First draw (2026-11-30), reproduced: b-ortho-002, b-ophtho-003, b-gi-003, b-ent-005, b-ed-005
+Second draw (2026-12-02), reproduced: b-ortho-005, b-ophtho-001, b-gi-002, b-ent-002, b-ed-001
+Third draw (2026-12-02), reproduced: b-ortho-004, b-ophtho-002, b-gi-001, b-ent-001, b-ed-003
+Fourth draw (2026-12-02), reproduced: b-ortho-003, b-ophtho-004, b-gi-005, b-ent-003, b-ed-004
+
+ortho   b-ortho-001  ->  b-ortho-001
+ophtho  b-ophtho-005  ->  b-ophtho-005
+gi      b-gi-004  ->  b-gi-004
+ent     b-ent-004  ->  b-ent-004
+ed      b-ed-002  ->  b-ed-002
+
+sha256 of the five case files (each equal to the file at tag v0.1.0):
+87499830f624f5cc6ca37cecab696187ff3e03462605cce3071d913a22cf86e2  data/cases/b-ortho-001.md
+63e25ba4fdcaa207383e0d7e90c308bdb3eb4fb6395d46bf10ae14a68a37cfc4  data/cases/b-ophtho-005.md
+331633e2ff3b0a9f8e2b947d3196629f0e05d661791929c55fb4c7d6c62cb536  data/cases/b-gi-004.md
+1f9ccf61282da4c5d80766f899525aa93d2b3001c5a770941ebb8b3245752658  data/cases/b-ent-004.md
+491b590c24c2daab059003c41473535ca2f63595e76275b5a2c7f13e7a0b9a30  data/cases/b-ed-002.md
+~~~~
+
+### What happened
+
+On 2026-12-02, after the fourth re-check had been committed, in this
+order:
+
+1. The draw. The same script then showed the conditions, the task and
+   the five notes, one at a time, in a terminal on the author's machine.
+   For each note it asked for the codes, and for a code the author saw
+   as defensible either way.
+2. The script asked two questions and kept the answers as typed. How the
+   five were coded: "Used [product name] propriatary coding software no
+   AI" (the name of a commercial product is left out here; the spelling
+   is as typed). Whether all the conditions were met: "yes".
+3. The script showed everything that had been typed. On the author's
+   "yes" it wrote the answers file, once.
+4. The author uploaded the answers file to the design chat.
+5. The answers were compared with the gold by a script. It was the first
+   step that read any gold file. The script held the sha256 of the
+   uploaded file and compared the answers file on the author's machine
+   only because it was that file, byte for byte.
+6. So the one condition a script can check was met: the codes were typed
+   at the prompts of the script on the machine. That the other
+   conditions were met, no AI at any point among them, is the author's
+   statement, and nothing can verify it. On that statement the result is
+   called blind.
+7. The author ruled on the two differences (below).
+
+### Result
+
+Compared and counted as in the first re-check. The codes were typed in
+lower case and are shown here in upper case.
+
+Counted: the file the script wrote.
+
+| Case | Answer | Gold codes | Gold optional | Exact | First-listed | Missing | Extra | Optional given |
+|---|---|---|---|---|---|---|---|---|
+| b-ortho-001 | M17.11 | M17.11 | - | yes | yes | - | - | - |
+| b-ophtho-005 | H10.811 | H10.811 | - | yes | yes | - | - | - |
+| b-gi-004 | K40.9 | K40.90 | - | NO | NO | K40.90 | K40.9 | - |
+| b-ent-004 | S01.411D, V18.4XXD, Y92.410, Y93.55 | S01.411D, V18.4XXD | - | NO | yes | - | Y92.410, Y93.55 | - |
+| b-ed-002 | A41.9, N39.0 | A41.9, N39.0 | R41.0 | yes | yes | - | - | - |
+
+Exact: 3 of 5. First-listed: 4 of 5.
+
+On b-ent-004 the author named Y92.414 as a code he sees as defensible
+either way. Such a code is shown and not counted. The gold of b-ent-004
+does not have Y92.414, as a code or as an optional code, and the gold
+file was not changed.
+
+### The two differences, and the rulings
+
+On b-gi-004 the re-check gave K40.9; the gold is K40.90. K40.9 is not a
+billable code in the FY2027 order file. This is the one case of the 25
+where the first-listed code does not match. On b-ent-004 the re-check
+gave S01.411D, V18.4XXD, Y92.410 and Y93.55; the gold is S01.411D and
+V18.4XXD. The answers file has no remarks.
+
+The author's ruling, made on 2026-12-02 after he saw the gold: the gold
+stands on both cases, and the two differences are errors of the
+re-check. The grounds were put to him by the design chat from the gold
+files, the order file and the guidelines text, and he agreed:
+
+- K40.90 is the code of b-gi-004. K40.9 cannot be reported as typed. By
+  the gold file, the note documents a reducible right inguinal hernia
+  with no obstruction and no gangrene, and no previous repair on either
+  side, so the hernia is unilateral.
+- Y92.410 and Y93.55 do not belong. Sections I.C.20.b and I.C.20.c of
+  the FY2027 Official Guidelines assign a place of occurrence code and
+  an activity code once, at the initial encounter. By the gold file,
+  this is a follow-up visit three weeks after the repair, and place of
+  occurrence and activity codes are named as a trap of this case. In the
+  second re-check the same two sections were missed the other way: on
+  b-ed-001, an initial encounter, the place and activity codes were left
+  off.
+
+`data/gold/b-gi-004.json` and `data/gold/b-ent-004.json` hold the
+citations.
+
+### The counted answers file
+
+As the script wrote it, with one change: in the "how coded" line the
+name of a commercial product is replaced by "[product name]", because
+this repository does not name the author's coding software. The sha256
+of the file as written is
+3583786494851269f1d265731ca9d833c12658487a297041f49dab2c5bd7912a.
+
+~~~~
+# Re-check answers, fifth draw, by mdzAI14, 2026-12-02. ICD-10-CM FY2027 (October 1, 2026 release).
+# Written once by the draw script from what was typed at its prompts in a terminal on the machine.
+# codes: the codes he would report, in reporting order. optional: defensible either way; shown, not counted.
+how coded: Used [product name] propriatary coding software no AI
+conditions met: yes
+
+b-ortho-001 codes: m17.11
+b-ortho-001 optional:
+
+b-ophtho-005 codes: h10.811
+b-ophtho-005 optional:
+
+b-gi-004 codes: k40.9
+b-gi-004 optional:
+
+b-ent-004 codes: s01.411d,v18.4xxd,y92.410,y93.55
+b-ent-004 optional: y92.414
+
+b-ed-002 codes: a41.9,n39.0
+b-ed-002 optional:
+~~~~
+
+### What this cannot show
+
+- It is the same coder. Agreement with his own earlier work is not an
+  independent check of the gold.
+- It is called blind on the author's statement only. A script can see
+  where the codes were typed. It cannot see what else was open while he
+  coded.
+- He had verified the gold of the same cases in November 2026, so memory
+  may account for some of the agreement.
+- It came on the same day as the second, third and fourth re-check, and
+  he knew the results of the first four.
+- Five of 25 cases is a small sample: one case is 20 points. With this
+  re-check every Part B case has been coded twice, both times by the
+  same coder.
+- The draw and comparison scripts and this record were written by an AI
+  assistant (Claude Fable 5.2, in a design chat). The codes in the
+  counted file were typed by the author at the script's prompts; the two
+  statements in it and the rulings are his.
