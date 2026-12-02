@@ -123,7 +123,7 @@ class TestProtocol(ServerCase):
 
     def test_tools_list(self):
         tools = self.server.rpc("tools/list")["result"]["tools"]
-        self.assertEqual(len(tools), 1)
+        self.assertEqual([t["name"] for t in tools], ["check_codes", "code_info"])
         t = tools[0]
         self.assertEqual(t["name"], "check_codes")
         self.assertEqual(t["inputSchema"]["required"], ["codes"])

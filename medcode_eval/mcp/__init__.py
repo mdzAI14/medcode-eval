@@ -4,8 +4,9 @@ Usage (from the repo root):
     venv/bin/python -m medcode_eval.mcp [--root DIR] [--order REL] [--tabular REL]
 
 Transport: JSON-RPC 2.0 over stdin and stdout, one UTF-8 message per line;
-stdout carries responses only. One tool, check_codes, which returns
-medcode_eval.checker.report() for the codes given. Exit 0 at the end of
+stdout carries responses only. Two tools: check_codes, which returns
+medcode_eval.checker.report() for the codes given, and code_info, which
+returns medcode_eval.codeinfo.report() for them. Exit 0 at the end of
 stdin, 2 for a usage or setup problem. Code facts come from
 refdata/icd10cm_fy2027/ only, read through medcode_eval.checker; the files
 are loaded once, before the first request is read.
@@ -17,17 +18,21 @@ import os
 import sys
 from pathlib import Path
 
+from medcode_eval import codeinfo
 from medcode_eval.checker import (DEFAULT_PATHS, REPO_ROOT, SetupError, UsageError,
                                   load, report)
 
 PROTOCOL_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
-SERVER_INFO = {"name": "icd10cm-checker", "version": "0.1.0"}
+SERVER_INFO = {"name": "icd10cm-checker", "version": "0.2.0"}
 INSTRUCTIONS = (
     "check_codes checks ICD-10-CM codes in claim order against the ICD-10-CM FY2027 "
     "(October 1, 2026 release) files: codes not in the code set, headers that are not "
     "billable, a manifestation code listed first, and excludes1 and code-first pairs. "
     "It reads the notes of the code set, not the medical record: a valid code that the "
-    "record does not support is not a finding.")
+    "record does not support is not a finding. code_info looks codes up in the same "
+    "files: whether each is in the code set and billable, its title, the 7th-character "
+    "definition in scope, and the notes above it. It reports what the files say; whether "
+    "a note applies to an encounter is for the coder to judge.")
 DESCRIPTION = (
     "Check ICD-10-CM codes (FY2027, October 1, 2026 release) in claim order. Returns the "
     "code set, the codes as given and as normalised, and the findings: rule, level (error "
@@ -45,6 +50,27 @@ TOOL = {
                            "Dotted or undotted, any case."}},
         "required": ["codes"]}}
 ARGUMENT_ERROR = "codes must be a non-empty list of strings"
+INFO_LIMIT = 10
+INFO_DESCRIPTION = (
+    "Look up ICD-10-CM codes (FY2027, October 1, 2026 release) in the reference files. "
+    "For each code: whether it is in the code set, whether it is billable, its title, the "
+    "7th-character definition in scope and what the code's own 7th character means, the "
+    "child codes of a header, and every note above it (on the code, its parent codes, its "
+    "section and its chapter), by kind and in full. A code that is not in the code set "
+    "gets its longest stored prefix and no notes.")
+INFO_TOOL = {
+    "name": "code_info",
+    "description": INFO_DESCRIPTION,
+    "inputSchema": {
+        "type": "object",
+        "properties": {"codes": {
+            "type": "array", "items": {"type": "string"}, "minItems": 1,
+            "maxItems": INFO_LIMIT,
+            "description": "ICD-10-CM codes to look up, at most 10; their order carries "
+                           "no meaning. Dotted or undotted, any case."}},
+        "required": ["codes"]}}
+INFO_ARGUMENT_ERROR = "codes must be a list of 1 to 10 strings"
+TOOLS = [TOOL, INFO_TOOL]
 
 
 def _result(rid, result):
@@ -61,14 +87,21 @@ def _tool_error(message):
 
 def call_tool(params, data):
     """tools/call: a result dict, or None when the tool name is unknown."""
-    if params.get("name") != TOOL["name"]:
+    name = params.get("name")
+    if name == TOOL["name"]:
+        build, limit, problem = report, None, ARGUMENT_ERROR
+    elif name == INFO_TOOL["name"]:
+        build, limit, problem = codeinfo.report, INFO_LIMIT, INFO_ARGUMENT_ERROR
+    else:
         return None
     arguments = params.get("arguments")
     codes = arguments.get("codes") if isinstance(arguments, dict) else None
     if not (isinstance(codes, list) and codes and all(isinstance(c, str) for c in codes)):
-        return _tool_error(ARGUMENT_ERROR)
+        return _tool_error(problem)
+    if limit is not None and len(codes) > limit:
+        return _tool_error(problem)
     try:
-        doc = report(codes, data=data)
+        doc = build(codes, data=data)
     except UsageError as exc:
         return _tool_error(exc)
     return {"content": [{"type": "text", "text": json.dumps(doc, indent=2)}],
@@ -94,7 +127,7 @@ def handle(msg, data):
         if method == "ping":
             return _result(rid, {})
         if method == "tools/list":
-            return _result(rid, {"tools": [TOOL]})
+            return _result(rid, {"tools": TOOLS})
         if method == "tools/call":
             result = call_tool(params, data)
             if result is None:

@@ -64,9 +64,12 @@ class RefData:
         self.order_file = Path(paths["order"]).as_posix()
         self.tabular_file = Path(paths["tabular"]).as_posix()
         self.prefixes = tabular.prefix_set(self.records)
+        # (owner_type, owner) -> [Note, ...]: every note, in file order (for lookups)
+        self.notes_by_owner = {}
         # (owner_type, owner) -> {kind: [(note index, Note, refs inside parentheses)]}
         self.pair_notes = {}
         for i, n in enumerate(tree.notes):
+            self.notes_by_owner.setdefault((n.owner_type, n.owner), []).append(n)
             if n.kind in PAIR_RULES:
                 inside, _ = tabular.split_by_parentheses(n.text)
                 self.pair_notes.setdefault((n.owner_type, n.owner), {}) \

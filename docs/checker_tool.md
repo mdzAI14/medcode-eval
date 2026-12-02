@@ -5,16 +5,16 @@ Code set: ICD-10-CM FY2027 (October 1, 2026 release).
 The checker (`medcode_eval.checker`) is the rules checker that one of the
 tested conditions uses. `medcode_eval.mcp` serves it as an MCP server so
 that any Claude session on a machine that has this repo can call it as a
-tool.
+tool. The server has two tools: `check_codes`, the checker itself, and
+`code_info`, a lookup of what the reference files say about a code.
 
-## What the tool does
+## What check_codes does
 
-One tool, `check_codes`. Input: a list of ICD-10-CM codes in claim order
-(the first is first-listed), dotted or undotted, any case. Output: the
-same JSON object the command line prints: the code set, the codes as
-given and as normalised, and the findings. Each finding has a rule, a
-level, the codes involved, a message and the source lines in the
-reference files.
+Input: a list of ICD-10-CM codes in claim order (the first is
+first-listed), dotted or undotted, any case. Output: the same JSON object
+the command line prints: the code set, the codes as given and as
+normalised, and the findings. Each finding has a rule, a level, the codes
+involved, a message and the source lines in the reference files.
 
 Rules in v0 (unchanged from the checker):
 
@@ -34,6 +34,38 @@ medical record. A valid code that the record does not support is not a
 finding (see the Part C results in the README). Not in v0: excludes2,
 use additional code, code also, code first when the other code is absent,
 includes and inclusion terms.
+
+## What code_info does
+
+Input: a list of 1 to 10 codes, dotted or undotted, any case; their order
+carries no meaning. Output: the same JSON object the command line of
+`medcode_eval.codeinfo` prints: the code set and one entry per code.
+
+| Field | What it holds |
+|---|---|
+| given, normalised | the code as given, and without its dot in upper case |
+| in_code_set | whether the order file has the code |
+| code, billable, title | the dotted code, its billable flag and its long description; null when the code is not stored |
+| longest_stored_prefix | for a code that is not stored: the longest stored code it starts with, with that code's billable flag and title, or null |
+| seventh_character | the nearest 7th-character definition at or above the code: where it is defined, its characters with their texts, and, for a 7-character code, the meaning of its own character; null when no definition is in scope |
+| children | the codes one level below it in the tabular list, each with its title and billable flag |
+| scope | the levels whose notes are above the code, nearest first: the code's own entry in the tabular list, the entries above it, its section and its chapter; each with its notes by kind, in file order and in full |
+
+The note kinds are the element names of the tabular file: includes,
+inclusionTerm, excludes1, excludes2, codeFirst, useAdditionalCode,
+codeAlso, notes, sevenChrNote and sevenChrDef (a note inside a
+7th-character definition). A section and a chapter are given by their id
+(for example I10-I1A and 9); their titles are not in the loaded data and
+the title field is null for them.
+
+A code that is not in the code set gets no notes, so that the notes of a
+nearby code are not read as its own. `code_info` reports what the files
+say. It does not say whether a note applies to an encounter, and it does
+not say how a header becomes a billable code; `check_codes` on a header
+gives the 7th characters and the X padding it needs. No code has more
+than 57 notes above it, so nothing is cut.
+
+## Where the facts come from
 
 Every code fact comes from the two reference files in
 refdata/icd10cm_fy2027/ (the order file and the tabular XML), read through
@@ -56,10 +88,13 @@ location, in both places):
 The PYTHONPATH entry is needed because the package is not installed into
 the venv: without it the server can start only from the repo root, and
 Claude Code starts it from elsewhere. After that every Claude Code
-session on that machine can call `check_codes`; Claude Code shows the
-reply as the same JSON on one line. The command line stays as it was:
+session on that machine can call `check_codes` and `code_info`; Claude
+Code shows a reply as the same JSON on one line. A server registered
+before `code_info` was added offers it from the next session on; nothing
+is registered again. The command lines stay as they were:
 
     venv/bin/python -m medcode_eval.checker CODE [CODE ...]
+    venv/bin/python -m medcode_eval.codeinfo CODE [CODE ...]
 
 Options `--root`, `--order` and `--tabular` point the server at other
 reference files; the tests use them with an invented fixture.
