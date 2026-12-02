@@ -3,34 +3,39 @@
 Code set: ICD-10-CM FY2027 (October 1, 2026 release).
 
 The README's Limitations section says that one coder verified the gold
-and that he coded ten Part B cases a second time, five on each of two
-days. This file is the record of both re-checks: what was planned, what
-was done, what each found and what it cannot show.
+and that he coded fifteen Part B cases a second time, in three draws of
+five on two days. This file is the record of the three re-checks: what
+was planned, what was done, what each found and what it cannot show.
 
-## Both re-checks together
+## The three re-checks together
 
-| Re-check | Cases | Exact | First-listed | Gold codes left off | Blind |
+| Re-check | Cases | Exact | First-listed | Differences from the gold | Blind |
 |---|---|---|---|---|---|
-| 2026-11-30 | 5 | 4 of 5 | 5 of 5 | K31.84 and Z79.4 on b-gi-003 | no |
-| 2026-12-02 | 5 | 3 of 5 | 5 of 5 | Z79.84 on b-ophtho-001; Y92.014 and Y93.H9 on b-ed-001 | no |
-| Both | 10 of 25 | 7 of 10 | 10 of 10 | five codes on three cases | no |
+| First, 2026-11-30 | 5 | 4 of 5 | 5 of 5 | left off: K31.84 and Z79.4 on b-gi-003 | no |
+| Second, 2026-12-02 | 5 | 3 of 5 | 5 of 5 | left off: Z79.84 on b-ophtho-001; Y92.014 and Y93.H9 on b-ed-001 | no |
+| Third, 2026-12-02 | 5 | 2 of 5 | 5 of 5 | left off: Z96.1 on b-ophtho-002; added: M54.16 on b-ortho-004; K29.01 on b-gi-001 | no |
+| All | 15 of 25 | 9 of 15 | 15 of 15 | six codes left off and two added, on six cases | no |
 
-- The two draws share no case: the second was made from the 20 cases the
-  first had not drawn. Fifteen Part B cases have not been drawn.
-- Every difference is a secondary code left off. No counted answer held
-  a code outside the gold, and the first-listed code matched every time.
-- The author ruled each omission an error of the re-check. No gold file
-  was changed and no run was re-scored.
-- Neither re-check was blind, each for its own reason; see its part
-  below. In both, how the cases were coded is the author's own
+- The three draws share no case: each was made from the cases the
+  earlier draws had left. Ten Part B cases have not been drawn.
+- In the first two re-checks every difference is a secondary code left
+  off. In the third, one code is left off and two codes are given that
+  the gold does not have; for both, the gold file cites an Excludes1
+  note against reporting the code with the gold code. The first-listed
+  code matched every time.
+- The author ruled each difference an error of the re-check. No gold
+  file was changed and no run was re-scored.
+- None of the three is called blind, each for its own reason; see its
+  part below. In all three, how the cases were coded is the author's own
   statement, which nothing in this record can verify.
-- The same coder made the gold and both re-checks. Ten cases checked
-  this way do not replace a second coder.
+- The same coder made the gold and all three re-checks. Fifteen cases
+  checked this way do not replace a second coder.
 
-The record of the first re-check follows as it was committed on
-2026-11-30, with its headings moved one level down and one sentence
-added under "The counted answers file". The second re-check starts at
-"Second re-check, 2026-12-02".
+The records of the first and the second re-check follow as they were
+committed: the first on 2026-11-30, with its headings moved one level
+down and one sentence added under "The counted answers file"; the second
+on 2026-12-02, unchanged. The third re-check starts at "Third re-check,
+2026-12-02".
 
 ## First re-check, 2026-11-30
 
@@ -458,3 +463,207 @@ b-ed-001 query: none
   assistant (Claude Fable 5.2, in a design chat). By his statement the
   codes in the counted file are the author's; the rulings and the
   statement of how the cases were coded are his.
+
+## Third re-check, 2026-12-02
+
+### In short
+
+- Five more Part B cases, one per specialty, were drawn with the same
+  seed from the cases the first two draws had left.
+- The answers file holds codes only. Its "how coded" line says that the
+  author coded by hand, with the FY2027 code book, the Tabular notes and
+  the Official Guidelines and no AI draft. That is his own statement.
+- The re-check is not called blind. The answers file the draw wrote on
+  the author's machine was never filled in, so one condition stated
+  before the draw was not met, and the author did not say where the
+  uploaded file was made or whether the other conditions were met (see
+  "What happened").
+- His codes matched the gold exactly on 2 of the 5 cases, and the
+  first-listed code on all 5.
+- On b-ophtho-002 he left off one of the two gold codes. On b-ortho-004
+  and on b-gi-001 he gave one code more than the gold. He ruled all
+  three differences errors of the re-check. No gold file was changed and
+  no run was re-scored.
+
+### Rules and conditions fixed before the draw
+
+The counting rules are those of the first re-check ("Rules fixed before
+the draw" in its part).
+
+The conditions were stated in the design chat before the draw, and the
+draw script wrote them into the file that holds the five notes. As
+written there:
+
+~~~~
+- Coded by mdzAI14 alone, in one sitting, from the notes in this file.
+- Closed while coding: his coding chat, every other AI chat, and the AI suggestions
+  of his coding software. The design chat is not asked about these cases.
+- No AI reads these notes or his codes, and no AI drafts, checks, words or formats
+  any part of the answers file, before the comparison with the gold.
+- Not opened while coding: the gold files, the results, and anything else in the
+  repo or the project docs that shows codes for these cases.
+- Allowed: the code book, the Official Guidelines, plain encoder lookups, and the
+  repo's lookup command line (python -m medcode_eval.codeinfo), which prints what
+  the code set's files say about a code. The rules checker is not used.
+- He types his codes himself, in a plain text editor on the machine, into the
+  answers file this draw wrote. Only its lines are filled in; no line is added.
+- The answers are final when that file is uploaded to the design chat.
+  A correction made after the gold is seen is a ruling, not a result.
+- The result is reported whatever it shows. If a condition is not met, the record
+  says which one. No time of day goes into the public record.
+- What this is not: a second coder. He verified the gold of these cases in
+  November 2026, and he knows the results of the first two re-checks.
+~~~~
+
+### The draw
+
+Made by a script that read `data/cases/` only. It wrote the conditions,
+its record and the five notes into one file, and an empty answers file
+beside it. Its record, as written:
+
+~~~~
+HEAD c89ef105b0e0c29185bef45644fdab8280204551
+Rule: one random.Random(20261001); specialties in the order
+ortho, ophtho, gi, ent, ed; ids sorted. Its first ten rng.choice calls are the draws of
+2026-11-30 (one per specialty over all five ids) and of 2026-12-02 (one per specialty
+over the four ids left), and are reproduced here as a check. Its next five rng.choice
+calls, one per specialty over the three ids not drawn before, are this draw.
+Python 3.12.3
+
+First draw (2026-11-30), reproduced: b-ortho-002, b-ophtho-003, b-gi-003, b-ent-005, b-ed-005
+Second draw (2026-12-02), reproduced: b-ortho-005, b-ophtho-001, b-gi-002, b-ent-002, b-ed-001
+
+ortho   b-ortho-001 b-ortho-003 b-ortho-004  ->  b-ortho-004
+ophtho  b-ophtho-002 b-ophtho-004 b-ophtho-005  ->  b-ophtho-002
+gi      b-gi-001 b-gi-004 b-gi-005  ->  b-gi-001
+ent     b-ent-001 b-ent-003 b-ent-004  ->  b-ent-001
+ed      b-ed-002 b-ed-003 b-ed-004  ->  b-ed-003
+
+sha256 of the five case files (each equal to the file at tag v0.1.0):
+26b062622ae34684f0c8c8bd157850d2335211eed05884ed0c092fe2763b55eb  data/cases/b-ortho-004.md
+3182dfd5a17c397aeb13a13f50ff71fd6aa719cedc7c30ae4d09ec0628b66da7  data/cases/b-ophtho-002.md
+8463b6e3fc3f4840f49dbae4e2f26620fcad0a9b39eb526bf115f6e91151d74a  data/cases/b-gi-001.md
+b06a2538049cd4a03415f276c643d962df3ccc42c5c7070e9790b97293ac28f2  data/cases/b-ent-001.md
+e939603ba19cdc04e4c32d3ed095ebc305c4e0f0e969c94cfa6109bdd5b60b94  data/cases/b-ed-003.md
+~~~~
+
+### What happened
+
+On 2026-12-02, after the second re-check had been committed, in this
+order:
+
+1. The draw.
+2. An answers file was uploaded to the design chat. It is the template
+   with text added after the colons only: no line was added, and it has
+   no remarks. Its "how coded" line reads: "by hand with the FY2027 code
+   book, Tabular notes and Official Guidelines; no AI draft".
+3. The uploaded file was compared with the gold by a script. It was the
+   first step that read any gold file. The script held the text of the
+   uploaded file, checked by its sha256. It also read the answers file
+   the draw had written on the author's machine: that file was still the
+   empty template, unchanged since the draw. The uploaded file was made
+   somewhere else.
+4. So one condition stated before the draw was not met: that he type his
+   codes, on the machine, into the answers file the draw wrote. The
+   design chat asked, once before the comparison and once after it,
+   where the file had been filled in and whether any AI had been
+   involved at any point. The author did not say. What there is on the
+   method is the file's own "how coded" line. It is the author's
+   statement, and nothing can verify it. The result is not called blind.
+5. The author ruled on the three differences (below). The draw had been
+   made, so its result is reported as it came out.
+
+### Result
+
+Compared and counted as in the first re-check.
+
+Counted: the uploaded file.
+
+| Case | Answer | Gold codes | Gold optional | Exact | First-listed | Missing | Extra | Optional given |
+|---|---|---|---|---|---|---|---|---|
+| b-ortho-004 | M51.16, M54.16 | M51.16 | - | NO | yes | - | M54.16 | - |
+| b-ophtho-002 | H25.11 | H25.11, Z96.1 | Z98.42 | NO | yes | Z96.1 | - | - |
+| b-gi-001 | K25.4, K29.01 | K25.4 | - | NO | yes | - | K29.01 | - |
+| b-ent-001 | A40.0, J36 | A40.0, J36 | B95.0 | yes | yes | - | - | - |
+| b-ed-003 | L03.115, I10 | L03.115, I10 | Z79.899 | yes | yes | - | - | - |
+
+Exact: 2 of 5. First-listed: 5 of 5.
+
+### The three differences, and the rulings
+
+On b-ortho-004 the re-check gave M51.16 and M54.16; the gold is M51.16
+alone. On b-ophtho-002 the re-check gave H25.11; the gold has Z96.1 as
+well. On b-gi-001 the re-check gave K25.4 and K29.01; the gold is K25.4
+alone. The answers file holds codes only, so there is no remark on any
+of them.
+
+The author's ruling, made on 2026-12-02 after he saw the gold: the gold
+stands on all three cases, and the three differences are errors of the
+re-check. The grounds were put to him by the design chat from the gold
+files, and he agreed:
+
+- M54.16 does not belong. By the gold file, the provider states that the
+  radiculopathy is due to the disc herniation, one code covers a lumbar
+  disc disorder with radiculopathy, and M54.1 has an Excludes1 note for
+  radiculopathy with a lumbar disc disorder.
+- Z96.1 belongs. By the gold file, pseudophakia is the provider's stated
+  diagnosis for the left eye, and Section I.C.21.c.3 of the FY2027
+  Official Guidelines is cited for the status code of the intraocular
+  lens.
+- K29.01 does not belong. By the gold file, K25.4 and K29.01 each have
+  an Excludes1 note for the other's category, the two conditions in this
+  note are related, and Section I.A.12.a is cited: two such codes are
+  not reported together unless the conditions are unrelated. K29.01 with
+  K25.4 is also what the README reports for Claude Opus 5.5 on this
+  case, in both of its runs.
+
+`data/gold/b-ortho-004.json`, `data/gold/b-ophtho-002.json` and
+`data/gold/b-gi-001.json` hold the citations.
+
+### The counted answers file
+
+As uploaded, with trailing spaces removed. The sha256 of the file is
+e0110be99a30cccf772d4aa259505afa3f389be2b8ccbabea4571bf5d2119a8f; that
+of the empty template the draw wrote, which is the file still on the
+author's machine, is
+5a741272f6563cfb0c7e49df6e95c31510940f89dc28d5bdfd4e90e39d9574eb.
+
+~~~~
+# Re-check answers, third draw, by mdzAI14, 2026-12-02. ICD-10-CM FY2027 (October 1, 2026 release).
+# Type into this file yourself, on the machine, in a plain text editor. Fill in the lines below; add no lines.
+# codes: the codes you would report, in reporting order, separated by commas.
+# optional: a code you see as defensible either way. It is shown, not counted. Leave it empty if there is none.
+# how coded: one line in your own words on how you coded these five.
+how coded: by hand with the FY2027 code book, Tabular notes and Official Guidelines; no AI draft
+
+b-ortho-004 codes: M51.16, M54.16
+b-ortho-004 optional:
+
+b-ophtho-002 codes: H25.11
+b-ophtho-002 optional:
+
+b-gi-001 codes: K25.4, K29.01
+b-gi-001 optional:
+
+b-ent-001 codes: A40.0, J36
+b-ent-001 optional:
+
+b-ed-003 codes: L03.115, I10
+b-ed-003 optional:
+~~~~
+
+### What this cannot show
+
+- It is the same coder. Agreement with his own earlier work is not an
+  independent check of the gold.
+- It is not called blind, and how the cases were coded cannot be
+  verified, for the reasons given under "What happened".
+- He had verified the gold of the same cases in November 2026, so memory
+  may account for some of the agreement.
+- It came on the same day as the second re-check, and he knew the
+  results of the first two.
+- Five of 25 cases is a small sample: one case is 20 points. The three
+  re-checks together cover 15 of the 25.
+- The draw and comparison scripts and this record were written by an AI
+  assistant (Claude Fable 5.2, in a design chat). By his statement the
+  codes in the counted file are the author's; the rulings are his.

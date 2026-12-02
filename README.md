@@ -526,21 +526,27 @@ and unstated_link.
 ## Limitations
 
 - **One verifier.** A single coder verified the gold, with no second
-  coder. The author coded ten of the 25 Part B cases a second time
-  without opening the gold files: five on 2026-11-30 and five others on
-  2026-12-02, each time one per specialty, drawn with a fixed seed.
-  Neither re-check was blind. On 2026-11-30 he had seen an AI-drafted
-  code list for the same five cases earlier that day. On 2026-12-02 an
-  AI chat formatted his answers file before it was final, against the
-  conditions stated before the draw. That he chose the codes by hand,
-  with no AI draft, is his own statement both times and cannot be
-  verified. His codes matched the gold exactly on 7 of the 10 cases (4
-  of 5, then 3 of 5), and the first-listed code on all 10. Every
-  difference is a secondary code left off: K31.84 and Z79.4 on b-gi-003,
-  Z79.84 on b-ophtho-001, Y92.014 and Y93.H9 on b-ed-001. He ruled each
-  omission an error of the re-check, and no gold file was changed.
-  `docs/part_b_recheck.md` is the record. Ten cases checked by the same
-  coder do not replace a second coder.
+  coder. The author coded fifteen of the 25 Part B cases a second time
+  without opening the gold files, in three draws of five: one on
+  2026-11-30 and two on 2026-12-02, each one per specialty, drawn with a
+  fixed seed. None of the three is called blind. On 2026-11-30 he had
+  seen an AI-drafted code list for the same five cases earlier that day.
+  In the second draw an AI chat formatted his answers file before it was
+  final, against the conditions stated before the draw. In the third the
+  answers file on his machine was never filled in, against the
+  conditions, and he did not say where the file he handed over was made.
+  That he chose the codes by hand, with no AI draft, is his own
+  statement each time and cannot be verified. His codes matched the gold
+  exactly on 9 of the 15 cases (4, 3 and 2 of 5), and the first-listed
+  code on all 15. In the first two re-checks every difference is a
+  secondary code left off: K31.84 and Z79.4 on b-gi-003, Z79.84 on
+  b-ophtho-001, Y92.014 and Y93.H9 on b-ed-001. In the third he left off
+  Z96.1 on b-ophtho-002 and gave a code that the gold excludes on two
+  cases: M54.16 on b-ortho-004 and K29.01 on b-gi-001, the pair with
+  K25.4 that Opus also reported. He ruled each difference an error of
+  the re-check, and no gold file was changed. `docs/part_b_recheck.md`
+  is the record. Fifteen cases checked by the same coder do not replace
+  a second coder.
 - **AI-drafted gold.** The codes, explanations and citations began as AI
   drafts. Verification catches errors; it does not make the gold
   independent of those drafts.
