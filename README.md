@@ -526,16 +526,21 @@ and unstated_link.
 ## Limitations
 
 - **One verifier.** A single coder verified the gold, with no second
-  coder. On 2026-11-30 the author coded five Part B cases again by
-  hand, one per specialty, drawn with a fixed seed, without opening
-  the gold files. This re-check was not blind: earlier that day he had
-  seen an AI-drafted code list for the same five cases. His codes
-  matched the gold exactly on 4 of the 5 cases, and the first-listed
-  code on all 5. On the fifth, b-gi-003, he left off two of the three
-  gold codes (K31.84 and Z79.4); he ruled both omissions errors in the
-  re-check, and no gold file was changed. `docs/part_b_recheck.md` is
-  the record. Five cases checked by the same coder do not replace a
-  second coder.
+  coder. The author coded ten of the 25 Part B cases a second time
+  without opening the gold files: five on 2026-11-30 and five others on
+  2026-12-02, each time one per specialty, drawn with a fixed seed.
+  Neither re-check was blind. On 2026-11-30 he had seen an AI-drafted
+  code list for the same five cases earlier that day. On 2026-12-02 an
+  AI chat formatted his answers file before it was final, against the
+  conditions stated before the draw. That he chose the codes by hand,
+  with no AI draft, is his own statement both times and cannot be
+  verified. His codes matched the gold exactly on 7 of the 10 cases (4
+  of 5, then 3 of 5), and the first-listed code on all 10. Every
+  difference is a secondary code left off: K31.84 and Z79.4 on b-gi-003,
+  Z79.84 on b-ophtho-001, Y92.014 and Y93.H9 on b-ed-001. He ruled each
+  omission an error of the re-check, and no gold file was changed.
+  `docs/part_b_recheck.md` is the record. Ten cases checked by the same
+  coder do not replace a second coder.
 - **AI-drafted gold.** The codes, explanations and citations began as AI
   drafts. Verification catches errors; it does not make the gold
   independent of those drafts.
