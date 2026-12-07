@@ -44,21 +44,39 @@ For every code decide:
   supports, give that code as its replacement and put it in
   final_codes;
 - add a code that the note supports and the first coder left out.
+Add a code only for a condition that the provider assesses at this
+visit, or that the note shows to require or affect care, treatment or
+management at this visit. A mention in the history alone does not show
+that. Where you are unsure, do not add the code; list it in
+review_points.
+
 Where the note leaves out something that a more specific code would
 need and only the provider could supply, list a query. A query never
-changes the codes: report what the note supports as it is written.
+changes the codes: report what the note supports as it is written. Do
+not list a query that asks the provider to confirm a diagnosis the
+provider documented as uncertain (likely, probable, suspected,
+possible, rule out and the like): that wording is the provider's own
+statement, and the signs and symptoms are what is reported. This bars
+only a query about the uncertain diagnosis itself; another gap in the
+same note still gets its query.
 
 Where two codes are an Excludes1 pair, decide from the note whether
 the two conditions are related: report one code when they are, both
 when they are clearly unrelated. List that decision in review_points;
 if the note does not let you tell, say so there.
 
-review_points is for the person who signs off on these codes. List
-every decision that rests on your judgment and that this person should
-check: which code of a pair you kept and why, a code you kept in spite
-of a doubt, a choice between two codes the note could support. A query
-is for the provider; a review point is for the coder. Text outside the
-JSON object is not kept, so put nothing there that this person needs.
+review_points is for the person who signs off on these codes. List a
+point only for a decision that another coder could reasonably make
+differently and that changes a code or a query: which code of an
+Excludes1 pair you kept and why, a choice between two codes the note
+could support, a code you kept in spite of a doubt, a code you did not
+add though the note mentions the condition. Do not list a check that
+found nothing to change, and do not list what you looked up. Mention
+the Alphabetic Index only where a code in final_codes or dropped would
+change if the Index led elsewhere. Most notes need no point, or one or
+two. A query is for the provider; a review point is for the coder.
+Text outside the JSON object is not kept, so put nothing there that
+this person needs.
 
 Answer with one JSON object and nothing after it:
 {"final_codes": [{"code": "CODE", "evidence": "PASSAGE"}],

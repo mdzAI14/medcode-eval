@@ -39,7 +39,16 @@ What the support step is told, beyond the form of its answer:
   point;
 - to decide an Excludes1 pair from the note (one code when the conditions
   are related, both when they are clearly unrelated) and to list that
-  decision as a review point.
+  decision as a review point;
+- to add a code only for a condition the provider assesses at the visit or
+  one the note shows to require or affect care at the visit; a mention in
+  the history alone is not enough;
+- not to list a query that asks the provider to confirm a diagnosis the
+  provider documented as uncertain; another gap in the same note still
+  gets its query;
+- to list a review point only for a decision another coder could
+  reasonably make differently and that changes a code or a query, not for
+  a check that found nothing to change.
 
 A query is for the provider; a review point is for the person who signs
 off. The queries step is told to say where in the note each fact stands,

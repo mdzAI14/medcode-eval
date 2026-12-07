@@ -257,6 +257,21 @@ class PromptFileTests(unittest.TestCase):
                      "Text outside the JSON object is not kept"):
             self.assertIn(part, text)
 
+    def test_support_prompt_rules_after_the_second_trial(self):
+        text = pipeline.one_space(pipeline.load_prompts()["support"])
+        for part in ("Add a code only for a condition that the provider assesses at this visit, "
+                     "or that the note shows to require or affect care, treatment or management "
+                     "at this visit.",
+                     "A mention in the history alone does not show that.",
+                     "Do not list a query that asks the provider to confirm a diagnosis the "
+                     "provider documented as uncertain",
+                     "This bars only a query about the uncertain diagnosis itself",
+                     "List a point only for a decision that another coder could reasonably make "
+                     "differently and that changes a code or a query",
+                     "Do not list a check that found nothing to change"):
+            self.assertIn(part, text)
+        self.assertNotIn("List every decision that rests on your judgment", text)
+
     def test_queries_prompt_rules(self):
         text = pipeline.one_space(pipeline.load_prompts()["queries"])
         for part in ("for each fact say where in the note it stands",
