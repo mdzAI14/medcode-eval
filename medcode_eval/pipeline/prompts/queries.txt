@@ -1,0 +1,19 @@
+Code set: ICD-10-CM FY2027 (October 1, 2026 release).
+Write a query to the provider for each documentation gap listed below,
+for this outpatient note.
+
+The note:
+
+{note}
+
+The gaps:
+{topics}
+
+Rules for each query: state the clinical facts from the note that
+prompt it; ask an open question, or offer choices that include "other"
+and "unable to determine"; do not suggest or favour an answer; do not
+mention codes, payment or what an answer would change.
+
+Answer with one JSON object and nothing after it:
+{"queries": [{"topic": "THE TOPIC AS LISTED", "question": "THE QUERY TEXT"}]}
+One entry per gap, in the order listed.

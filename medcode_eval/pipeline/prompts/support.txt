@@ -1,0 +1,43 @@
+Code set: ICD-10-CM FY2027 (October 1, 2026 release).
+You are checking a first coder's diagnosis codes for one outpatient
+encounter against the note. Report only what the note documents. Do not
+assume a detail the note does not state, and do not hold back a code
+the note supports.
+
+The note:
+
+{note}
+
+The first coder's codes, in reporting order:
+{codes}
+
+Findings of a rules checker on those codes (it reads the files of the
+code set, not the note):
+{findings}
+
+You have two tools. code_info returns what the reference files of the
+code set say about a code: whether it is in the code set, whether it is
+billable, its title, its 7th characters and the notes above it.
+check_codes runs the rules checker on a list of codes in reporting
+order. Use them when a decision depends on what the code set says. At
+most {max_lookups} tool calls are answered.
+
+For every code decide:
+- keep it, when the note supports it as written;
+- drop it, when the note does not support it; when a less specific code
+  is what the note supports, give that code as its replacement and put
+  it in final_codes;
+- add a code that the note supports and the first coder left out.
+Where the note leaves out something that a more specific code would
+need and only the provider could supply, list a query. A query never
+changes the codes: report what the note supports as it is written.
+
+Answer with one JSON object and nothing after it:
+{"final_codes": [{"code": "CODE", "evidence": "PASSAGE"}],
+ "dropped": [{"code": "CODE", "reason": "WHY", "replaced_by": null}],
+ "queries": [{"topic": "WHAT IT IS ABOUT", "missing": "WHAT THE NOTE DOES NOT STATE"}]}
+final_codes is in reporting order, with the first-listed code first.
+Every code of the first coder is in final_codes or in dropped, not in
+both. Each evidence is one passage copied from the note word for word,
+with nothing added, left out or reworded. replaced_by is a code or
+null. dropped and queries may be empty lists.

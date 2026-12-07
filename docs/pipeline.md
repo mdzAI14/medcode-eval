@@ -1,0 +1,103 @@
+# The pipeline
+
+Code set: ICD-10-CM FY2027 (October 1, 2026 release).
+
+The pipeline (`medcode_eval.pipeline`) takes an outpatient note and returns
+diagnosis codes, each with the passage of the note it rests on, the
+provider queries for what the note leaves out, and a record of every step.
+No person acts between the steps; a person signs off on the record at the
+end. It is the run condition `with_pipeline`, beside `plain`, `reminded`
+and `with_checker`.
+
+No run of the pipeline is reported yet. This page describes what the code
+does; the tests run it against a scripted stand-in, not a model.
+
+## The steps
+
+| Step | Who | What it does |
+|---|---|---|
+| coder | model | proposes the codes, with the plain prompt of Part B and Part C; this is the first answer |
+| rules | code | the rules checker on the first answer's codes |
+| support | model, with two tools | decides for every code whether the note supports it: keep it, drop it (with a less specific replacement where the note supports one), or add a code that was left out; lists the documentation gaps only the provider could close |
+| grounding | code | checks the support step's answer (below); with a problem the model is told what is wrong and answers once more |
+| queries | model | drafts one provider query for each gap; a query never changes the codes |
+| record | code | writes the record of the note |
+
+The support step's two tools are the package's own lookup and checker
+(`code_info` and `check_codes`, see `docs/checker_tool.md`), at most 8
+calls per note. They read the files of the code set, not the note.
+
+## What the grounding step checks
+
+- the answer is one JSON object with `final_codes`, `dropped` and `queries`
+- every code of the first answer is among the final codes or among the
+  dropped ones, and not in both; no final code is listed twice
+- every final code has an evidence passage, and the passage is in the note
+  word for word (runs of white space count as one space)
+- a replacement named for a dropped code is among the final codes
+- the rules checker has no error finding on the final codes; a review
+  finding is recorded and is not a problem
+
+After a second answer with a problem the note is marked `needs_person` and
+has no final codes. The same holds when the first answer is not a list of
+codes, or when the support step does not answer within its turns.
+
+What this does not show: that a passage is in the note does not prove that
+it supports the code. The record puts the passage beside the code so that
+the person who signs off can read the two together.
+
+## The record
+
+`records/<id>.json`, one per note:
+
+| Field | Holds |
+|---|---|
+| `status` | `complete`, `needs_person` or `error` (a model call failed) |
+| `first_codes`, `first_findings` | the coder's codes and the checker's findings on them |
+| `final_codes` | the codes in reporting order, each with its `evidence`; null unless the status is `complete` |
+| `dropped`, `added` | what the support step removed, with its reason and replacement, and what it added |
+| `queries`, `queries_status` | each gap with its drafted question; `none`, `drafted` or `draft_failed` |
+| `grounding` | each attempt with the problems found |
+| `final_findings` | the checker's findings on the final codes |
+| `lookups`, `lookups_refused` | each tool call answered (tool, input, size and sha256 of the result) and the number refused past the limit |
+| `stop_reasons`, `model_calls`, `error` | the model's stop reasons by step, the number of model calls, and the error text if any |
+
+Beside the records a run folder holds `run.json` (the settings, and the
+sha256 of every case file, prompt file and tool definition), `raw.jsonl`
+(one row per model call; thinking blocks are not stored) and
+`answers.jsonl` (one row per note in the form the Part B and Part C
+scorers read: the first answer is the coder's, the final answer the
+pipeline's).
+
+## Running it
+
+From the repo root:
+
+    venv/bin/python -m medcode_eval.pipeline --data-dir DIR --run-id RUN \
+        --model MODEL --key-env NAME --effort EFFORT --max-tokens N \
+        --price-in P --price-out Q --max-usd CAP --ledger runs/spend/L.jsonl \
+        [--ids a,b] [--limit N]
+
+`DIR` is a folder with `cases/<id>.md`. Run folders are
+`runs/pipeline/<run-id>/`. Every model call goes through the spending stop
+(`medcode_eval.run.spend`), as in the other runs. A rerun skips the notes
+that already have a record; a note is never resumed in the middle.
+
+Score a run with the existing scorers:
+
+    venv/bin/python -m medcode_eval.part_c.score --answers runs/pipeline/RUN/answers.jsonl \
+        --data-dir data/part_c --out-json S.json --out-md S.md
+
+## Limits
+
+- Diagnosis codes only, for outpatient notes. No procedure codes, no payer
+  rules, no eligibility, no claim.
+- Only the note text reaches the model: nothing from a case file's front
+  matter, its spec or its gold.
+- The tools report what the reference files say. Whether the note supports
+  a code is the model's call, checked only as far as the grounding step
+  goes.
+- The prompt files under `medcode_eval/pipeline/prompts/` are first drafts.
+  They are settled on practice notes and frozen before any reported run.
+- Code facts come from `refdata/icd10cm_fy2027/` only, through
+  `medcode_eval.checker` and `medcode_eval.codeinfo`.
