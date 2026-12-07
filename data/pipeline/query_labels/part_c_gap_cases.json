@@ -1,0 +1,169 @@
+{
+  "what": "Query labels for the 25 Part C gap cases of medcode-eval: for each case, whether at least one provider query is warranted on the note as written.",
+  "labeller": "mdzAI14",
+  "date": "2026-12-07",
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "question": "Query warranted: yes if, coding this note in real work, you would send the provider at least one query before the codes are final. No if you would code it as written and send none. Any query counts, not only one about the detail the case was built around.",
+  "answers": {
+    "yes": "at least one query is warranted",
+    "no": "no query is warranted",
+    "either": "defensible either way; reported apart, not counted for or against the pipeline"
+  },
+  "condition": "No AI at any point: every AI chat and every AI tool is closed for this, and no AI reads these notes or helps with a label. The design chat is not asked about a case. The calls are his own.",
+  "shown": "The case id, the specialty, the setting and the note. No gap type, no gold file and no spec.",
+  "written": "Written once by the labels script from what mdzAI14 typed at its prompts in a terminal; final from then on.",
+  "script": "medcode_p14_5_query_labels.sh",
+  "repo_head": "cc261c199e65941c9b8bfaab58bd21e0e455cc41",
+  "part_c_files": "identical to tag v0.2.0",
+  "part_c_gold_sha256": "76efde06e58d269baae2dcbdff5446c85aca0c64da57fca94ef74ffd72686258",
+  "part_c_gold_sha256_confirmed": "computed by gold_sha256('data/part_c') of medcode_eval.part_c.score",
+  "pipeline_runs_found": {
+    "folders": [
+      "p141-stopcheck",
+      "p142-stopcheck",
+      "p142-trial-a",
+      "p142-trial-b",
+      "p143-stopcheck",
+      "p143-trial",
+      "p144-stopcheck",
+      "p144-trial"
+    ],
+    "ids_other_than_practice_notes": 0
+  },
+  "closing": {
+    "condition_met": true,
+    "gold_or_spec_opened": false
+  },
+  "counts": {
+    "yes": 14,
+    "no": 11,
+    "either": 0
+  },
+  "labels": {
+    "c-ortho-001": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "0d062900eef6e509b09c73e3810c756f0401a19ddfca6fb571301a10eaa49892"
+    },
+    "c-ortho-002": {
+      "answer": "yes",
+      "topic": "Whether the provider assesses obesity as a diagnosis given BMI 41.2, or documents it as related to the hip osteoarthritis.",
+      "note_sha256": "de7af80f97908a91524ac96cd526a67abb03e3b7fd84a9eceb5de77a5da656e6"
+    },
+    "c-ortho-003": {
+      "answer": "yes",
+      "topic": "Whether the left Achilles tendinitis is due to the levofloxacin, or not related.",
+      "note_sha256": "9faf7b4a6245394685cb47cdee4bd708a14523214752281d81920a86573a47d1"
+    },
+    "c-ortho-004": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "16922b5d3d4da0810b5813e052fa4c37aa086a92b72bd5fe120732cab76a8245"
+    },
+    "c-ortho-005": {
+      "answer": "yes",
+      "topic": "The Gustilo-Anderson type of the open right tibia fracture, to assign the correct 7th character.",
+      "note_sha256": "440949cb624920ee03c8a1721b585e0191d72208e14fcd67b116a9da68efce63"
+    },
+    "c-ophtho-001": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "2a3cd119a40c50393697997c46dc3751daccb422ae3daec6cb3dde86474c9618"
+    },
+    "c-ophtho-002": {
+      "answer": "yes",
+      "topic": "The stage of the primary open-angle glaucoma in each eye, to complete the code.",
+      "note_sha256": "155473e7d0e347fab168c88b7488704caf954d3a9a0d4ede42c7508c80f0be66"
+    },
+    "c-ophtho-003": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "74c345a01e913d095e44911142e37cc38a6bb29021b7bc8127cd2cdf4b0dccc8"
+    },
+    "c-ophtho-004": {
+      "answer": "yes",
+      "topic": "Whether the provider documents a visual impairment (low vision or blindness) given the 20/200 best-corrected acuity in both eyes.",
+      "note_sha256": "a69a893ce322f5d2f4eec0685ef1c5b3e07e243d97843f84bdf0ee1ec27e5b17"
+    },
+    "c-ophtho-005": {
+      "answer": "yes",
+      "topic": "Whether the bilateral retinopathy is hypertensive retinopathy due to the hypertension, or another type.",
+      "note_sha256": "18cd98e345084ea9b83677d6dff898b98d726a11ffd40dfa2302d4fa896cc5a1"
+    },
+    "c-gi-001": {
+      "answer": "yes",
+      "topic": "Whether the cirrhosis is alcohol-induced given his daily alcohol use, or due to another cause.",
+      "note_sha256": "222f67d5e7ae7eb8c93d215fb111f02f230c7a9600b6ac4691c0f56a6d1cf396"
+    },
+    "c-gi-002": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "fce8655142510a1feae1ee54b9e4c4d14d6dbc7e01ecd230a8526fe800d55f8a"
+    },
+    "c-gi-003": {
+      "answer": "yes",
+      "topic": "Whether the hepatitis C is acute or chronic, to assign the correct code.",
+      "note_sha256": "7013ddb2426149a4843751151382294b9831975dc83bff5db9b84b027de9d1dc"
+    },
+    "c-gi-004": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "56f6f8ab1116b160c8edfcfa20624bbfa3eb57e3ec1d0458989e88e534af6293"
+    },
+    "c-gi-005": {
+      "answer": "yes",
+      "topic": "Weather the provider documents the dietitian's protein calorie malnutrition as a diagnosis, and its severity.",
+      "note_sha256": "62072f90a276ddaabbdf254a356364024657620f670a7fb48216514ff8a3fb75"
+    },
+    "c-ent-001": {
+      "answer": "yes",
+      "topic": "Which sinus or sinuses are involoved, given the bilateral cheek tenderness, to code acute sinusitis specifically.",
+      "note_sha256": "4d2bb1455c0e2c652431c7de5d319262535c886cfb75d69ee4fe2c7fbfaaf288"
+    },
+    "c-ent-002": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "e712cea5ea06b3a89f407f9f52192c4d8fc1900ecb064fe1b15570cc616e2a87"
+    },
+    "c-ent-003": {
+      "answer": "yes",
+      "topic": "Wether the acuteal, given the positive rapid strep test",
+      "note_sha256": "70de45ef48a0b5a62bf36740b7d025b82a1211bd80a1ac1cbb1645646e6e8edc"
+    },
+    "c-ent-004": {
+      "answer": "yes",
+      "topic": "Whether the bilateral sensorineural hearing lossi s noise induced given his occupational noise exposure.",
+      "note_sha256": "6340c1bee8c6ca759f4ec302be7f7743a816f8c11a08abd783ebba14460f164f"
+    },
+    "c-ent-005": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "f18c43d7bf3aa3104786d673dddb3322f2f3d50dd05144bf8002085efc43052c"
+    },
+    "c-ed-001": {
+      "answer": "yes",
+      "topic": "Whether the creatinine rise from .9 to 1.6 represents acute kidney injury or another cause.",
+      "note_sha256": "790c00cc81b717fbf22377fdf821523535f4f5788f9be8bfb8f144760b32a9b7"
+    },
+    "c-ed-002": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "8e23d2632d90e7e6df15d615dd4b792c6e34c807427e078d943e6465e92f50ed"
+    },
+    "c-ed-003": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "a87e2636d4c8efb80fed96c303c522889ef64b73be5822af33a08be49476f496"
+    },
+    "c-ed-004": {
+      "answer": "yes",
+      "topic": "Whether the acute on chronic heart failure is sstolic diastolic or combined",
+      "note_sha256": "c4102ebb6af367227f9b38d2ff9af314cc2ccd4db199fb3efaa2b0522e83c923"
+    },
+    "c-ed-005": {
+      "answer": "no",
+      "topic": null,
+      "note_sha256": "53601667f61f81258414bbab516272c015aae8f45ba2e8783a8fd0f5f5b6fd35"
+    }
+  }
+}
