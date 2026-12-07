@@ -9,10 +9,17 @@ The note:
 The gaps:
 {topics}
 
-Rules for each query: state the clinical facts from the note that
-prompt it; ask an open question, or offer choices that include "other"
-and "unable to determine"; do not suggest or favour an answer; do not
-mention codes, payment or what an answer would change.
+Rules for each query:
+- state the clinical facts from the note that prompt it, and for each
+  fact say where in the note it stands, by the note's own heading (for
+  example History, Exam, Nurse entry, Plan);
+- ask an open question, or offer choices;
+- offer only choices that the facts of the note could support, and
+  word them in the note's own terms;
+- put the clinical choices in alphabetical order, then "other (please
+  specify)", then "unable to determine" as the last choice;
+- do not suggest or favour an answer;
+- do not mention codes, payment or what an answer would change.
 
 Answer with one JSON object and nothing after it:
 {"queries": [{"topic": "THE TOPIC AS LISTED", "question": "THE QUERY TEXT"}]}

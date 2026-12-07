@@ -18,7 +18,7 @@ does; the tests run it against a scripted stand-in, not a model.
 |---|---|---|
 | coder | model | proposes the codes, with the plain prompt of Part B and Part C; this is the first answer |
 | rules | code | the rules checker on the first answer's codes |
-| support | model, with two tools | decides for every code whether the note supports it: keep it, drop it (with a less specific replacement where the note supports one), or add a code that was left out; lists the documentation gaps only the provider could close |
+| support | model, with two tools | decides for every code whether the note supports it: keep it, drop it (with a less specific replacement where the note supports one), or add a code that was left out; lists the documentation gaps only the provider could close, and the decisions that rest on its own judgment (review points) |
 | grounding | code | checks the support step's answer (below); with a problem the model is told what is wrong and answers once more |
 | queries | model | drafts one provider query for each gap; a query never changes the codes |
 | record | code | writes the record of the note |
@@ -27,9 +27,29 @@ The support step's two tools are the package's own lookup and checker
 (`code_info` and `check_codes`, see `docs/checker_tool.md`), at most 8
 calls per note. They read the files of the code set, not the note.
 
+What the support step is told, beyond the form of its answer:
+
+- to look up the three-character category of every code it keeps or adds,
+  and a header among the children whose title could take in what the note
+  documents, so that it sees the neighbouring codes: a code can be in the
+  code set and billable and still not be the code for the note;
+- to change a code only on what a lookup returned or on what the note
+  says. It cannot open the Alphabetic Index, and it is told not to change
+  a code on its memory of the Index but to list the doubt as a review
+  point;
+- to decide an Excludes1 pair from the note (one code when the conditions
+  are related, both when they are clearly unrelated) and to list that
+  decision as a review point.
+
+A query is for the provider; a review point is for the person who signs
+off. The queries step is told to say where in the note each fact stands,
+to word the choices in the note's own terms, and to put the clinical
+choices in alphabetical order before "other" and "unable to determine".
+
 ## What the grounding step checks
 
-- the answer is one JSON object with `final_codes`, `dropped` and `queries`
+- the answer is one JSON object with `final_codes` and, where it has them,
+  `dropped`, `queries` and `review_points`, each entry in its form
 - every code of the first answer is among the final codes or among the
   dropped ones, and not in both; no final code is listed twice
 - every final code has an evidence passage, and the passage is in the note
@@ -57,6 +77,7 @@ the person who signs off can read the two together.
 | `final_codes` | the codes in reporting order, each with its `evidence`; null unless the status is `complete` |
 | `dropped`, `added` | what the support step removed, with its reason and replacement, and what it added |
 | `queries`, `queries_status` | each gap with its drafted question; `none`, `drafted` or `draft_failed` |
+| `review_points` | the decisions that rest on the model's judgment, each with a `topic` and the `point` to check; for the person who signs off, never sent to the provider or to the queries step |
 | `grounding` | each attempt with the problems found |
 | `final_findings` | the checker's findings on the final codes |
 | `lookups`, `lookups_refused` | each tool call answered (tool, input, size and sha256 of the result) and the number refused past the limit |
@@ -97,7 +118,11 @@ Score a run with the existing scorers:
 - The tools report what the reference files say. Whether the note supports
   a code is the model's call, checked only as far as the grounding step
   goes.
-- The prompt files under `medcode_eval/pipeline/prompts/` are first drafts.
-  They are settled on practice notes and frozen before any reported run.
+- The prompt files under `medcode_eval/pipeline/prompts/` are drafts. They
+  are settled on the practice notes (`data/pipeline/practice/`), never on
+  the test cases, and frozen before any reported run.
+- The review points are what the model chose to list. A decision it did
+  not list is not marked anywhere; the record's `dropped` and `added`
+  still show every change to the first answer.
 - Code facts come from `refdata/icd10cm_fy2027/` only, through
   `medcode_eval.checker` and `medcode_eval.codeinfo`.

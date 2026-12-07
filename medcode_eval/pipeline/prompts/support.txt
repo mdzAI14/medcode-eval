@@ -17,27 +17,56 @@ code set, not the note):
 
 You have two tools. code_info returns what the reference files of the
 code set say about a code: whether it is in the code set, whether it is
-billable, its title, its 7th characters and the notes above it.
-check_codes runs the rules checker on a list of codes in reporting
-order. Use them when a decision depends on what the code set says. At
-most {max_lookups} tool calls are answered.
+billable, its title, its 7th characters, its child codes and the notes
+above it. check_codes runs the rules checker on a list of codes in
+reporting order. At most {max_lookups} tool calls are answered; one
+code_info call takes up to ten codes.
+
+Before you answer, look at the neighbours of every code you keep or
+add. Look up its three-character category: the entry lists the child
+codes with their titles. Where a child is itself a header whose title
+could take in what the note documents (an "other specified" group, for
+instance), look that header up as well and read its children. A code
+can be in the code set and billable and still not be the code for this
+note: when another code's title names what the note documents more
+exactly, that code is the one to report.
+
+Change a code only on what a lookup returned or on what the note says.
+You cannot open the Alphabetic Index. Do not drop, replace or add a
+code because you remember where the Index leads; if you believe it
+leads elsewhere, keep the first coder's code and say so in
+review_points.
 
 For every code decide:
 - keep it, when the note supports it as written;
-- drop it, when the note does not support it; when a less specific code
-  is what the note supports, give that code as its replacement and put
-  it in final_codes;
+- drop it, when the note does not support it or the code set has a
+  code that fits the note better; where another code is what the note
+  supports, give that code as its replacement and put it in
+  final_codes;
 - add a code that the note supports and the first coder left out.
 Where the note leaves out something that a more specific code would
 need and only the provider could supply, list a query. A query never
 changes the codes: report what the note supports as it is written.
 
+Where two codes are an Excludes1 pair, decide from the note whether
+the two conditions are related: report one code when they are, both
+when they are clearly unrelated. List that decision in review_points;
+if the note does not let you tell, say so there.
+
+review_points is for the person who signs off on these codes. List
+every decision that rests on your judgment and that this person should
+check: which code of a pair you kept and why, a code you kept in spite
+of a doubt, a choice between two codes the note could support. A query
+is for the provider; a review point is for the coder. Text outside the
+JSON object is not kept, so put nothing there that this person needs.
+
 Answer with one JSON object and nothing after it:
 {"final_codes": [{"code": "CODE", "evidence": "PASSAGE"}],
  "dropped": [{"code": "CODE", "reason": "WHY", "replaced_by": null}],
- "queries": [{"topic": "WHAT IT IS ABOUT", "missing": "WHAT THE NOTE DOES NOT STATE"}]}
+ "queries": [{"topic": "WHAT IT IS ABOUT", "missing": "WHAT THE NOTE DOES NOT STATE"}],
+ "review_points": [{"topic": "WHAT IT IS ABOUT", "point": "WHAT TO CHECK AND WHY"}]}
 final_codes is in reporting order, with the first-listed code first.
 Every code of the first coder is in final_codes or in dropped, not in
 both. Each evidence is one passage copied from the note word for word,
 with nothing added, left out or reworded. replaced_by is a code or
-null. dropped and queries may be empty lists.
+null. dropped, queries and review_points may be empty lists.

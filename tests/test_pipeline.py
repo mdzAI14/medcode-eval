@@ -48,13 +48,17 @@ def step_of(messages):
     return "support" if SUPPORT_MARK in first else "queries" if QUERY_MARK in first else "coder"
 
 
-def final(codes, dropped=(), queries=()):
+def final(codes, dropped=(), queries=(), review=None):
     """A support answer: codes is [(code, evidence)], dropped [(code, reason,
-    replaced_by)], queries [(topic, missing)]."""
-    return json.dumps({
+    replaced_by)], queries [(topic, missing)], review [(topic, point)]; with
+    review None the answer has no review_points list."""
+    answer = {
         "final_codes": [{"code": c, "evidence": e} for c, e in codes],
         "dropped": [{"code": c, "reason": r, "replaced_by": b} for c, r, b in dropped],
-        "queries": [{"topic": t, "missing": m} for t, m in queries]})
+        "queries": [{"topic": t, "missing": m} for t, m in queries]}
+    if review is not None:
+        answer["review_points"] = [{"topic": t, "point": q} for t, q in review]
+    return json.dumps(answer)
 
 
 def use(uid, name="code_info", codes=("U96",)):
@@ -173,16 +177,19 @@ class HelperTests(unittest.TestCase):
 
     def test_read_support_normalises(self):
         answer, problems = pipeline.read_support(
-            final([("u91.0", "x")], [("U96", "why", "u91.0")], [(" topic ", " gap ")]))
+            final([("u91.0", "x")], [("U96", "why", "u91.0")], [(" topic ", " gap ")],
+                  [(" the pair ", " kept one code ")]))
         self.assertEqual(problems, [])
         self.assertEqual(answer, {
             "final": [{"code": "U910", "evidence": "x"}],
             "dropped": [{"code": "U96", "reason": "why", "replaced_by": "U910"}],
-            "queries": [{"topic": "topic", "missing": "gap"}]})
+            "queries": [{"topic": "topic", "missing": "gap"}],
+            "review": [{"topic": "the pair", "point": "kept one code"}]})
 
     def test_read_support_lists_may_be_left_out_except_final_codes(self):
         answer, problems = pipeline.read_support('{"final_codes": []}')
-        self.assertEqual((answer, problems), ({"final": [], "dropped": [], "queries": []}, []))
+        self.assertEqual((answer, problems),
+                         ({"final": [], "dropped": [], "queries": [], "review": []}, []))
         self.assertEqual(pipeline.read_support('{"dropped": []}'),
                          (None, ["final_codes must be a list"]))
 
@@ -198,6 +205,17 @@ class HelperTests(unittest.TestCase):
         self.assertTrue(problems[0].startswith("final_codes entry 1 "))
         self.assertTrue(problems[3].startswith("dropped entry 1 "))
         self.assertTrue(problems[5].startswith("queries entry 1 "))
+
+    def test_read_support_review_points_problems(self):
+        self.assertEqual(pipeline.read_support('{"final_codes": [], "review_points": "none"}'),
+                         (None, ["review_points must be a list"]))
+        bad = json.dumps({"final_codes": [], "review_points": [
+            "a point", {"topic": "t"}, {"topic": " ", "point": "p"}, {"topic": "t", "point": ""},
+            {"topic": "t", "point": 3}, {"topic": "kept", "point": "ok"}]})
+        answer, problems = pipeline.read_support(bad)
+        self.assertIsNone(answer)
+        self.assertEqual(problems, [f"review_points entry {i} must be an object with a topic "
+                                    "and a point" for i in range(1, 6)])
 
 
 class PromptFileTests(unittest.TestCase):
@@ -220,6 +238,33 @@ class PromptFileTests(unittest.TestCase):
                 "Code set: ICD-10-CM FY2027 (October 1, 2026 release).\n"))
         self.assertIn(SUPPORT_MARK, p["support"])
         self.assertIn(QUERY_MARK, p["queries"])
+
+    def test_support_prompt_names_every_list_of_the_answer(self):
+        text = pipeline.load_prompts()["support"]
+        form = text[text.index("Answer with one JSON object"):]
+        for key in ("final_codes", "dropped", "queries", "review_points"):
+            self.assertIn(f'"{key}": [', form)
+        obj = pipeline.parse_object(form)
+        self.assertEqual(sorted(obj), ["dropped", "final_codes", "queries", "review_points"])
+        self.assertEqual(sorted(obj["review_points"][0]), ["point", "topic"])
+
+    def test_support_prompt_rules(self):
+        text = pipeline.one_space(pipeline.load_prompts()["support"])
+        for part in ("Look up its three-character category",
+                     "Change a code only on what a lookup returned or on what the note says.",
+                     "You cannot open the Alphabetic Index.",
+                     "Where two codes are an Excludes1 pair",
+                     "Text outside the JSON object is not kept"):
+            self.assertIn(part, text)
+
+    def test_queries_prompt_rules(self):
+        text = pipeline.one_space(pipeline.load_prompts()["queries"])
+        for part in ("for each fact say where in the note it stands",
+                     "word them in the note's own terms",
+                     "put the clinical choices in alphabetical order",
+                     '"unable to determine" as the last choice',
+                     "do not mention codes, payment or what an answer would change"):
+            self.assertIn(part, text)
 
     def test_prompt_files_do_not_change_the_runs_folder(self):
         self.assertNotEqual(pipeline.PROMPT_DIR, runner.PROMPT_DIR)
@@ -273,7 +318,7 @@ class StepTests(Base):
         self.assertIn(CASES["b-t-001"][1], text)
         self.assertIn('\n["U90.012", "U95"]\n', text)
         self.assertIn("Rule: header_not_billable", text)
-        self.assertIn("At\nmost 8 tool calls are answered.", text)
+        self.assertIn("At most 8 tool calls are answered;", text)
         self.assertEqual(self.record()["first_findings"][0]["rule"], "header_not_billable")
 
     def test_support_prompt_says_none_without_findings(self):
@@ -364,6 +409,7 @@ class StepTests(Base):
         self.assertEqual(rec["status"], "needs_person")
         self.assertIsNone(rec["final_codes"])
         self.assertEqual(len(rec["grounding"]), 2)
+        self.assertEqual(rec["review_points"], [])
         self.assertEqual(len(s.calls("support")), 2)
         self.assertEqual(s.calls("queries"), [])
         a = self.answers()["b-t-001"]
@@ -413,6 +459,40 @@ class StepTests(Base):
         self.assertEqual(rec["added"], ["U93.0"])
         a = self.answers()["b-t-001"]
         self.assertEqual((a["first_answer"], a["final_answer"]), (["U96", "U95"], ["U95", "U930"]))
+        self.assertEqual(rec["review_points"], [])
+
+    def test_review_points_are_recorded_and_stay_out_of_the_queries(self):
+        answer = final([("U95", E1)], [("U96", "an excludes1 pair with U95", None)],
+                       [("the side", "left or right is not stated")],
+                       [(" the pair U95 and U96 ", " kept U95: the note names it first "),
+                        ("the Index", "I recall another code; I could not check it")])
+        drafts = json.dumps({"queries": [{"topic": "the side", "question": "Which side?"}]})
+        s = Script('["U96", "U95"]', [answer], queries=drafts)
+        self.go(s)
+        rec = self.record()
+        self.assertEqual((rec["status"], rec["queries_status"]), ("complete", "drafted"))
+        self.assertEqual(rec["review_points"], [
+            {"topic": "the pair U95 and U96", "point": "kept U95: the note names it first"},
+            {"topic": "the Index", "point": "I recall another code; I could not check it"}])
+        text = s.calls("queries")[0][1][0]["content"]
+        self.assertNotIn("kept U95", text)
+        self.assertNotIn("the Index", text)
+        a = self.answers()["b-t-001"]
+        self.assertEqual(a["final_answer"], ["U95"])
+        self.assertNotIn("review_points", a)
+
+    def test_a_bad_review_point_is_a_problem_the_model_is_told(self):
+        bad = json.dumps({"final_codes": [{"code": "U95", "evidence": E1}],
+                          "review_points": [{"topic": "the pair"}]})
+        s = Script('["U95"]', [bad, final([("U95", E1)], review=[("the pair", "kept U95")])])
+        self.go(s)
+        rec = self.record()
+        self.assertEqual(rec["status"], "complete")
+        self.assertEqual(rec["grounding"][0]["problems"],
+                         ["review_points entry 1 must be an object with a topic and a point"])
+        self.assertEqual(rec["grounding"][1]["problems"], [])
+        self.assertEqual(rec["review_points"], [{"topic": "the pair", "point": "kept U95"}])
+        self.assertIn("- review_points entry 1 must be", s.calls("support")[1][1][-1]["content"])
 
     def test_review_finding_on_the_final_codes_is_recorded_not_a_problem(self):
         s = Script('["U91.0", "U92.1"]',

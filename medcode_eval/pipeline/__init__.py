@@ -13,7 +13,9 @@ off on the record at the end.
              it. It may call two tools (medcode_eval.pipeline.tools: the
              code lookup and the rules checker), at most MAX_LOOKUPS calls
              per note. It answers with one JSON object: final_codes (each
-             with an evidence passage from the note), dropped and queries.
+             with an evidence passage from the note), dropped, queries and
+             review_points (decisions that rest on the model's judgment,
+             for the person who signs off).
   grounding  plain code checks that answer: its form; every code of the
              first answer is kept or dropped, not both; every evidence
              passage is in the note word for word (runs of white space
@@ -26,8 +28,8 @@ off on the record at the end.
              drafts one provider query for each. A query never changes the
              codes.
   record     records/<id>.json: the first and the final codes, the
-             evidence, what was dropped and why, the queries, the grounding
-             attempts, the tool calls and the status.
+             evidence, what was dropped and why, the queries, the review
+             points, the grounding attempts, the tool calls and the status.
 
 The grounding step proves that a passage is in the note. It does not prove
 that the passage supports the code; that is what the person who signs off
@@ -161,19 +163,20 @@ def _norm(code):
 def read_support(text):
     """(answer, problems) from the support step's reply. answer is
     {"final": [{code, evidence}], "dropped": [{code, reason, replaced_by}],
-    "queries": [{topic, missing}]} with normalised codes, or None."""
+    "queries": [{topic, missing}], "review": [{topic, point}]} with
+    normalised codes, or None. Every list but final_codes may be left out."""
     obj = parse_object(text)
     if obj is None:
         return None, ["the answer is not one JSON object in the form asked for"]
     problems = []
     lists = {}
-    for key in ("final_codes", "dropped", "queries"):
+    for key in ("final_codes", "dropped", "queries", "review_points"):
         value = obj.get(key, [] if key != "final_codes" else None)
         if not isinstance(value, list):
             problems.append(f"{key} must be a list")
             value = []
         lists[key] = value
-    final, dropped, queries = [], [], []
+    final, dropped, queries, review = [], [], [], []
     for i, e in enumerate(lists["final_codes"], start=1):
         code = _norm(e.get("code")) if isinstance(e, dict) else None
         if code is None or not isinstance(e.get("evidence"), str):
@@ -199,9 +202,17 @@ def read_support(text):
                             "is missing")
             continue
         queries.append({"topic": e["topic"].strip(), "missing": e["missing"].strip()})
+    for i, e in enumerate(lists["review_points"], start=1):
+        ok = (isinstance(e, dict) and isinstance(e.get("topic"), str) and e["topic"].strip()
+              and isinstance(e.get("point"), str) and e["point"].strip())
+        if not ok:
+            problems.append(f"review_points entry {i} must be an object with a topic and "
+                            "a point")
+            continue
+        review.append({"topic": e["topic"].strip(), "point": e["point"].strip()})
     if problems:
         return None, problems
-    return {"final": final, "dropped": dropped, "queries": queries}, []
+    return {"final": final, "dropped": dropped, "queries": queries, "review": review}, []
 
 
 def ground(answer, first, note, data):
@@ -260,7 +271,8 @@ def run_case(case, call, data, prompts):
     note = case["note"]
     rec = {"id": case["id"], "code_set": CODE_SET, "status": "error", "error": None,
            "first_codes": None, "first_findings": [], "final_codes": None, "dropped": [],
-           "added": [], "queries": [], "queries_status": "none", "grounding": [],
+           "added": [], "queries": [], "queries_status": "none", "review_points": [],
+           "grounding": [],
            "final_findings": [], "lookups": [], "lookups_refused": 0, "stop_reasons": {}}
 
     def step(name, messages, tool_defs=None):
@@ -333,6 +345,7 @@ def run_case(case, call, data, prompts):
     rec["added"] = [show(c) for c in codes if c not in first]
     rec["final_findings"] = _brief(checker.check(codes, data=data)) if codes else []
     rec["queries"] = [dict(q, question=None) for q in answer["queries"]]
+    rec["review_points"] = answer["review"]
     rec["status"] = "complete"
     if rec["queries"]:
         _draft_queries(rec, note, prompts, step)
