@@ -1,9 +1,10 @@
 """Rebuild and check every reported figure from the stored run results
 for ICD-10-CM FY2027 (October 1, 2026 release).
 
-Reads only results/part_a/, results/part_b/ and results/part_c/ (the
-reported runs, byte-for-byte copies of what each run wrote), data/ and
-refdata/. Never runs/, never results/review/, no network and no model call.
+Reads only results/part_a/, results/part_b/, results/part_c/ and
+results/pipeline/ (the reported runs, byte-for-byte copies of what each run
+wrote), data/, refdata/ and, for the pipeline's runs, docs/pipeline_plan.md.
+Never runs/, never results/review/, no network and no model call.
 Standard library only; the package's own readers, scorers and checker do
 the work.
 
@@ -14,6 +15,12 @@ a reported score). The kind comes from run.json: part "c" and condition
 plain, reminded or with_checker; anything else raises ValueError. Sections
 S0 to S8 are computed from the Part A and Part B runs alone; S9 to S13 from
 the Part C runs. A results folder without part_c/ has no Part C runs.
+
+Pipeline runs: every folder in results/pipeline/ is a reported run of
+medcode_eval.pipeline; medcode_eval.results_pipeline reads, checks and
+tabulates them (checks 1, 2 and 4 below, sections S14 to S18). A results
+folder without pipeline/ has no pipeline runs: no line of the check, no
+section of RESULTS.md and no key of results.json is added for them.
 
     venv/bin/python -m medcode_eval.results --write
         writes results/RESULTS.md and results/results.json
@@ -33,6 +40,9 @@ the Part C runs. A results folder without part_c/ has no Part C runs.
            data/part_c in the same way, the checker run with
            part_a_checker.score_run
         3  RESULTS.md and results.json equal what --write would produce
+        4  every pipeline run is what docs/pipeline_plan.md fixed before it
+           (see medcode_eval.results_pipeline); checked after 1 and 2 and
+           printed before 3
 
 Figures that come from a pattern (the refusal openings) or from a reading
 made after the results were seen (the lenient reading) are labelled so in
@@ -47,7 +57,7 @@ import tempfile
 from collections import Counter
 from pathlib import Path
 
-from medcode_eval import checker
+from medcode_eval import checker, results_pipeline
 from medcode_eval.part_a import score as part_a_score
 from medcode_eval.part_a.generate import CODE_SET, REPO_ROOT
 from medcode_eval.part_a.score import _norm_answer, load_jsonl, parse_response
@@ -257,6 +267,8 @@ def _copy(run, tmp, names=("run.json", "raw.jsonl")):
 
 
 def _check_reading(run, results_dir, tmp, data):
+    if run["part"] == results_pipeline.PART:
+        return results_pipeline.check_reading(run, tmp)
     if run["kind"] in ("a_lite", "a_changes"):
         readers = _readers(run)
         if len(readers) != 1:
@@ -279,6 +291,8 @@ def _check_reading(run, results_dir, tmp, data):
 
 
 def _check_score(run, results_dir, tmp, data):
+    if run["part"] == results_pipeline.PART:
+        return results_pipeline.check_score(run, tmp, data)
     t = Path(tmp) / (run["id"] + "-score")
     t.mkdir()
     if run["kind"] in ("a_lite", "a_changes"):
@@ -317,6 +331,7 @@ def check(results_dir=RESULTS_DIR, log=print):
     failures = 0
     runs = load_runs(results_dir)
     c_runs, c_repeats = load_part_c_runs(results_dir)
+    p_runs = results_pipeline.load_runs(results_dir)
     data = checker.default_data()
 
     def report(num, what, problem):
@@ -329,7 +344,7 @@ def check(results_dir=RESULTS_DIR, log=print):
 
     with tempfile.TemporaryDirectory() as tmp:
         for num, fn in ((1, _check_reading), (2, _check_score)):
-            for run in runs + c_runs + c_repeats:
+            for run in runs + c_runs + c_repeats + p_runs:
                 what = run["dir"].relative_to(results_dir).as_posix()
                 sub = Path(tmp) / f"{num}"
                 sub.mkdir(exist_ok=True)
@@ -338,8 +353,14 @@ def check(results_dir=RESULTS_DIR, log=print):
                 except (ValueError, OSError, KeyError) as exc:
                     problem = f"{type(exc).__name__}: {exc}"
                 report(num, what, problem)
+    for run in p_runs:
+        try:
+            problem = results_pipeline.check_plan(run)
+        except (ValueError, OSError, KeyError) as exc:
+            problem = f"{type(exc).__name__}: {exc}"
+        report(4, run["dir"].relative_to(results_dir).as_posix(), problem)
     try:
-        md, js = build(results_dir, runs, data, (c_runs, c_repeats))
+        md, js = build(results_dir, runs, data, (c_runs, c_repeats), p_runs)
         for name, text in ((MD_NAME, md), (JSON_NAME, js)):
             p = results_dir / name
             report(3, name, None if p.is_file() and p.read_bytes() == text.encode("ascii")
@@ -792,13 +813,15 @@ def _s13(reported, repeats):
     return [{**u, "repeat": flags[u["run"]]} for u in _s8(reported + repeats)]
 
 
-def figures(results_dir=RESULTS_DIR, runs=None, data=None, part_c=None):
+def figures(results_dir=RESULTS_DIR, runs=None, data=None, part_c=None, pipeline=None):
     results_dir = Path(results_dir)
     runs = runs if runs is not None else load_runs(results_dir)
     c_runs, c_repeats = part_c if part_c is not None else load_part_c_runs(results_dir)
+    p_runs = pipeline if pipeline is not None else results_pipeline.load_runs(results_dir)
     data = data or checker.default_data()
     by = {k: [r for r in runs if r["kind"] == k] for k in KIND_ORDER}
     return {
+        **results_pipeline.figures(p_runs, runs, c_runs, c_repeats, _show),
         "code_set": CODE_SET,
         "S0_runs": _s0(runs),
         "S1_part_a_lite": [_part_a_basic(r) for r in by["a_lite"]],
@@ -1054,6 +1077,7 @@ def to_markdown(fig):
                     + [["total", "", sum(u["replies"] for u in fig["S8_usage"]),
                         f"{sum(u['cost_usd'] for u in fig['S8_usage']):.4f}", "", ""]]))
     o.append(_part_c_markdown(fig))
+    o.append(results_pipeline.to_markdown(fig))
     return "".join(o)
 
 
@@ -1229,9 +1253,9 @@ def _part_c_markdown(fig):
     return "".join(o)
 
 
-def build(results_dir=RESULTS_DIR, runs=None, data=None, part_c=None):
+def build(results_dir=RESULTS_DIR, runs=None, data=None, part_c=None, pipeline=None):
     """(RESULTS.md text, results.json text)."""
-    fig = figures(results_dir, runs, data, part_c)
+    fig = figures(results_dir, runs, data, part_c, pipeline)
     return to_markdown(fig), json.dumps(fig, sort_keys=True, indent=2) + "\n"
 
 

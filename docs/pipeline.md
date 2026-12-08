@@ -10,7 +10,8 @@ end. It is the run condition `with_pipeline`, beside `plain`, `reminded`
 and `with_checker`.
 
 No run of the pipeline is reported yet. This page describes what the code
-does; the tests run it against a scripted stand-in, not a model.
+does; the tests run it against a scripted stand-in, not a model. What is
+fixed before its one run on the test cases is in `docs/pipeline_plan.md`.
 
 ## The steps
 
@@ -118,6 +119,30 @@ Score a run with the existing scorers:
     venv/bin/python -m medcode_eval.part_c.score --answers runs/pipeline/RUN/answers.jsonl \
         --data-dir data/part_c --out-json S.json --out-md S.md
 
+## How a run is reported
+
+A reported run is a byte-for-byte copy of its run folder under
+`results/pipeline/<run-id>/` (`run.json`, `raw.jsonl`, `answers.jsonl`,
+`records/`), with the `score.json` and `score.md` that the scorer of its
+part makes from `answers.jsonl` and the `usage.json` of
+`medcode_eval.run.usage`. `medcode_eval.results` then covers it, through
+`medcode_eval.results_pipeline`:
+
+- `--check` reproduces `answers.jsonl` from the records and the score files
+  from `answers.jsonl` and the gold. It also checks that the run is what
+  `docs/pipeline_plan.md` fixed before it: the prompt hashes, the tools
+  hash, the limits, the model and its settings that the run recorded, the
+  gold hash, the case files, that every evidence passage stands in its
+  note, and the query labels.
+- `--write` adds sections S14 to S18 to `results/RESULTS.md`: the runs; the
+  codes of the first and of the final answer beside the released runs of
+  the same model, with the cases repaired and the cases damaged; every
+  case; the queries against the author's labels
+  (`data/pipeline/query_labels/`); counts, usage and cost.
+
+Until a run is stored there, `results/` holds nothing of the pipeline, and
+`RESULTS.md` and `results.json` are what they are without it.
+
 ## Limits
 
 - Diagnosis codes only, for outpatient notes. No procedure codes, no payer
@@ -127,9 +152,9 @@ Score a run with the existing scorers:
 - The tools report what the reference files say. Whether the note supports
   a code is the model's call, checked only as far as the grounding step
   goes.
-- The prompt files under `medcode_eval/pipeline/prompts/` are drafts. They
-  are settled on the practice notes (`data/pipeline/practice/`), never on
-  the test cases, and frozen before any reported run.
+- The prompt files under `medcode_eval/pipeline/prompts/` were settled on
+  the practice notes (`data/pipeline/practice/`), never on the test cases,
+  and are frozen; `docs/pipeline_plan.md` gives their hashes.
 - The review points are what the model chose to list. A decision it did
   not list is not marked anywhere; the record's `dropped` and `added`
   still show every change to the first answer.
