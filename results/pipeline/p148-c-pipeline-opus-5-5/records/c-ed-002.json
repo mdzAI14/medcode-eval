@@ -1,0 +1,68 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "R33.9",
+      "evidence": "Diagnosis: Urinary retention."
+    },
+    {
+      "code": "Z90.49",
+      "evidence": "Two days ago she had a laparoscopic cholecystectomy under general anesthesia and went home the same day."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "R33.9",
+    "Z90.49"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ed-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "R33",
+          "Z90.4",
+          "N99.8",
+          "Z48.81",
+          "Z98.89"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 12289,
+      "result_sha256": "65fe5423c21d3763bf16a87f52b9d86a963023448721db6224c7a097a78007c4",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The note says she had a laparoscopic cholecystectomy under general anesthesia two days ago. It does not say whether the urinary retention is a postprocedural complication of that surgery (N99.89) or caused by an anesthetic or other drug (R33.0). The provider also does not say the retention is unrelated. The final diagnosis is only 'Urinary retention.'",
+      "question": "The following is documented in this emergency department note:\n- History: 44-year-old woman unable to pass urine since last night, with pressure in the lower abdomen. Two days ago she had a laparoscopic cholecystectomy under general anesthesia and went home the same day. She takes acetaminophen for pain and no other medicines. No fever, no burning on urination before this, no back pain, no leg weakness or numbness. No other medical problems.\n- Examination: Fullness and tenderness above the pubic bone. Port sites clean and dry. Strength and sensation in the legs normal.\n- Emergency department course: Bladder scan showed 720 mL. A urinary catheter was placed and drained 750 mL of clear urine, with relief. Urinalysis showed no white cells, no nitrite and no blood.\n- Diagnosis: Urinary retention.\n\nThe note does not say whether the urinary retention is related to the recent surgery or anesthesia. Based on your clinical judgment, please clarify the cause of the urinary retention:\n- Urinary retention due to the general anesthesia\n- Urinary retention due to the laparoscopic cholecystectomy\n- Urinary retention unrelated to the laparoscopic cholecystectomy and the general anesthesia\n- Other (please specify)\n- Unable to determine",
+      "topic": "Cause of urinary retention"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "I kept Z90.49 for the cholecystectomy two days ago because the ED weighed it in care: the port sites were examined and the surgery is the obvious context for the retention. Another coder could leave out this status code because the gallbladder's absence did not itself change management. If so, drop it rather than replace it with Z98.890.",
+      "topic": "Z90.49 status code"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H25.11",
+      "evidence": "Nuclear sclerotic cataract, right eye. Visually significant."
+    },
+    {
+      "code": "Z96.1",
+      "evidence": "Pseudophakia, left eye."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H25.11",
+    "Z96.1"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ophtho-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H25",
+          "H25.1",
+          "H25.11",
+          "Z96",
+          "Z96.1",
+          "Z98.4",
+          "Z98.42"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 12731,
+      "result_sha256": "3d0c66f95144c0e860084e09ca2eb12a5c8edaeb48f1adb728ccfe72a65323be",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "Not added. The note says the left eye had cataract surgery in 2019 and assesses pseudophakia, left eye. Z98.4- has a 'use additional code' note for Z96.1, so another coder could report Z98.42 with Z96.1 to show the left eye. I reported Z96.1 alone because its inclusion term 'Presence of pseudophakia' matches the documented diagnosis. Add Z98.42 if your facility reports the extraction status along with the lens status.",
+      "topic": "Cataract extraction status, left eye (Z98.42)"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

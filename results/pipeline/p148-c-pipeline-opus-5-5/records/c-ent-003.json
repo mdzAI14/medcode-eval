@@ -1,0 +1,62 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "J03.90",
+      "evidence": "Assessment: Acute tonsillitis."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "J03.90"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ent-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "J03",
+          "J03.9",
+          "J03.0",
+          "J03.8"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 8922,
+      "result_sha256": "621c2004823b1732286f464f136bb7ae2065a183e03584a4ab90f80967f9e1cd",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The nurse recorded a positive rapid streptococcal antigen test, and amoxicillin was prescribed. The provider's assessment says only 'Acute tonsillitis' and does not say whether the tonsillitis is streptococcal. If the provider documents streptococcal tonsillitis, the code would be J03.00 (Acute streptococcal tonsillitis, unspecified). The note says this is her first episode, so the recurrent code does not apply.",
+      "question": "The following facts appear in this ear, nose and throat clinic note:\n- Vital signs (recorded by the nurse): temperature 38.6 C.\n- Point-of-care test (done and recorded by the nurse): rapid streptococcal antigen test positive.\n- History: two days of sore throat, pain on swallowing and fever.\n- Examination: both tonsils are red and enlarged with white exudate.\n- Assessment: acute tonsillitis.\n- Plan: amoxicillin for ten days.\n\nThe Assessment does not state the cause of the acute tonsillitis. Based on your clinical judgment, please clarify the cause of the acute tonsillitis:\n- Acute streptococcal tonsillitis\n- Acute tonsillitis, not streptococcal\n- Other (please specify)\n- Unable to determine",
+      "topic": "Cause of the acute tonsillitis"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "Another coder might report J03.00 because of the positive rapid strep test and the amoxicillin. J03.90 was kept because the test was done and recorded by the nurse, and the provider's assessment does not name strep as the cause. An abnormal test result is not coded unless the provider documents what it means. If the provider confirms streptococcal tonsillitis in answer to the query, change the code to J03.00.",
+      "topic": "J03.90 kept instead of J03.00"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

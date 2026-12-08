@@ -1,0 +1,68 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "S82.251E",
+      "evidence": "Open displaced comminuted fracture of the shaft of the right tibia, six weeks after intramedullary nailing. Healing as expected."
+    },
+    {
+      "code": "W11.XXXD",
+      "evidence": "seen six weeks after he fell from a ladder"
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "S82.251E",
+    "W11.XXXD"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ortho-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "S82",
+          "S82.25",
+          "S82.251E",
+          "W11",
+          "W11.XXXD"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 15390,
+      "result_sha256": "d18a144dd35dee6d7fd65577aabbedc4f66f552b37d922587790cbf65feeab48",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The note describes a 12 cm wound with extensive damage to the skin and muscle that needed a muscle flap, but it does not name the Gustilo type of the open fracture (I, II, IIIA, IIIB or IIIC). That type decides whether the 7th character is E (type I or II) or F (type IIIA, IIIB or IIIC).",
+      "question": "The following is documented for this patient:\n- History: a 46-year-old man fell from a ladder six weeks ago and sustained an open, displaced comminuted fracture of the shaft of the right tibia. The fibula was not broken.\n- History: the same day, the wound was cleaned and debrided and the fracture was fixed with an intramedullary nail.\n- History: the wound over the shin was about 12 cm long with extensive damage to the skin and muscle. It could not be closed directly and was covered with a muscle flap five days after the injury.\n- Examination: sensation and pulses in the foot are normal.\n- Assessment: open displaced comminuted fracture of the shaft of the right tibia, six weeks after intramedullary nailing.\n\nThe note does not state the Gustilo type of this open fracture. Based on your clinical judgment, please document the Gustilo type of the open fracture of the shaft of the right tibia:\n- Gustilo type IIIA open fracture\n- Gustilo type IIIB open fracture\n- Other (please specify)\n- Unable to determine",
+      "topic": "Gustilo type of the open right tibial shaft fracture"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "I kept E because the provider did not state a Gustilo type, and by coding convention an open fracture with no type given is coded as type I or II. The wound description (12 cm, extensive soft tissue damage, flap coverage) suggests type IIIB, but only the provider can assign the type. If the provider answers the query with type IIIA, IIIB or IIIC, change the code to S82.251F.",
+      "topic": "7th character E versus F on S82.251"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

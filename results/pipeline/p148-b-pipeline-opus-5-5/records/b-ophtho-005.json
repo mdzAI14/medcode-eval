@@ -1,0 +1,67 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H10.811",
+      "evidence": "1. Pingueculitis, right eye."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H10.811"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ophtho-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H10.811",
+          "H10",
+          "H10.8",
+          "H11.151",
+          "H11.15"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 8430,
+      "result_sha256": "41cd319ffb304ceacf6b924694ed85ed4d8ea72141c9d24766ed4cd8dd922d03",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "H10.81"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 1830,
+      "result_sha256": "c139596e4d28774dce1f988594f66e771fca509e65b089d524b5a25cf38317f1",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "Diagnosis 2, 'Pinguecula, right eye', is not added as H11.151. Each code's entry excludes the other (Excludes1), and the note says the two are the same lesion: 'The pinguecula is inflamed.' Because they are related, only one code is reported. H10.811 is the one kept, since pingueculitis is what is being treated with the steroid drops.",
+      "topic": "Excludes1 pair: pingueculitis H10.81- and pinguecula H11.15-"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

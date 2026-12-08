@@ -1,0 +1,63 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H40.1112",
+      "evidence": "Primary open-angle glaucoma, right eye, moderate stage."
+    },
+    {
+      "code": "Z83.511",
+      "evidence": "Her mother had glaucoma."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H40.1112",
+    "Z83.511"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ophtho-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H40",
+          "H40.11",
+          "H40.111",
+          "H40.1112",
+          "Z83.5",
+          "Z83.51",
+          "Z83.511"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 13772,
+      "result_sha256": "b3eb733e3b9ec7747035f89d26b524857ff2031136379d7149f61a18918eac69",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "I kept Z83.511, but the note gives the mother's glaucoma only in the history. The assessment does not say it affected care at this visit. I kept it because it is a known risk factor tied to the condition being followed here. Another coder could drop it because it appears in the history only.",
+      "topic": "Family history of glaucoma (Z83.511)"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

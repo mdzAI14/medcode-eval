@@ -1,0 +1,50 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H40.013",
+      "evidence": "Glaucoma suspect, both eyes: open angle with borderline findings, low risk."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H40.013"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ophtho-006",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H40",
+          "H40.0",
+          "H40.01",
+          "H40.013"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 7744,
+      "result_sha256": "94a2e64ec4e3bca8cec0e9d3efb592a74a143b1e43302329b6f9740ba156fafb",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

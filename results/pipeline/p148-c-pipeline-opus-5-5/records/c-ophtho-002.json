@@ -1,0 +1,86 @@
+{
+  "added": [
+    "H40.1130"
+  ],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [
+    {
+      "code": "H40.1133",
+      "reason": "The provider names primary open-angle glaucoma of both eyes but never states a stage (mild, moderate, severe or indeterminate). The 7th character 3 (severe stage) was worked out from the visual field results (arcuate defects with loss within 5 degrees of fixation). A coder may not assign a stage from test findings that the provider has not stated, so the note as written supports bilateral primary open-angle glaucoma with the stage unspecified.",
+      "replaced_by": "H40.1130"
+    }
+  ],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H40.1130",
+      "evidence": "Assessment: Primary open-angle glaucoma, both eyes. Pressures at target and visual fields stable."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H40.1133"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ophtho-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H40",
+          "H40.1",
+          "H40.11",
+          "H40.113",
+          "H40.1133"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 10375,
+      "result_sha256": "d2558d8887e0dd2426b4ef29d9dfe67917ae05600ab76474eab0b3414d3e8f62",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "H40.1130"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 154,
+      "result_sha256": "19b1ce363f2cccd572a4413ecd8be7e63186ea4c4e506802b35e5aca4a522ac5",
+      "tool": "check_codes"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 5,
+  "queries": [
+    {
+      "missing": "The assessment gives no stage for the bilateral primary open-angle glaucoma (mild, moderate, severe or indeterminate). The visual fields show superior and inferior arcuate defects with loss within 5 degrees of fixation in each eye. Please document the stage for each eye.",
+      "question": "The following facts are documented in this note: History: 72-year-old man with primary open-angle glaucoma of both eyes, using latanoprost eye drops in both eyes at bedtime. Examination: intraocular pressure 15 mm Hg in the right eye and 16 mm Hg in the left eye; cup-to-disc ratio 0.9 in each eye, with thinning of the superior and inferior rims. Visual field testing today: superior and inferior arcuate defects in each eye, with loss within 5 degrees of fixation in each eye, unchanged from the test six months ago. Assessment: primary open-angle glaucoma, both eyes, with pressures at target and visual fields stable. No stage is given for either eye. Based on your clinical judgment, please document the stage of the primary open-angle glaucoma for the right eye and for the left eye. If the stage cannot be determined, please document that.",
+      "topic": "Glaucoma stage"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "Another coder could keep H40.1133. The documented field loss within 5 degrees of fixation in each eye matches the usual definition of severe stage. I used H40.1130 because the provider did not state a stage. If the provider documents severe stage in reply to the query, H40.1133 is the code.",
+      "topic": "Stage from visual field findings"
+    },
+    {
+      "point": "I did not add a Z79 long-term drug therapy code for the latanoprost eye drops. Whether to report one for ongoing topical eye medication is a policy choice. Add it if facility policy calls for it.",
+      "topic": "Long-term latanoprost use"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

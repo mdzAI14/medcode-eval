@@ -1,0 +1,78 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "E11.3511",
+      "evidence": "Right eye shows proliferative diabetic retinopathy with neovascularization of the disc, and macular edema involving the center of the macula."
+    },
+    {
+      "code": "E11.3292",
+      "evidence": "Left eye shows mild nonproliferative diabetic retinopathy without macular edema."
+    },
+    {
+      "code": "Z79.4",
+      "evidence": "managed with metformin and insulin"
+    },
+    {
+      "code": "Z79.84",
+      "evidence": "managed with metformin and insulin"
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "E11.3511",
+    "E11.3292",
+    "Z79.4",
+    "Z79.84"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ophtho-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "E11",
+          "E11.35",
+          "E11.351",
+          "E11.32",
+          "E11.329",
+          "E11.3511",
+          "E11.3292",
+          "Z79.4",
+          "Z79.84",
+          "Z79"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 23805,
+      "result_sha256": "33a98e03aee77a23c5671211fddd7aa4e4eb1749b6098db3345ffdc4fd8a9128",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "HbA1c is 8.9% today, but the provider does not say whether the type 2 diabetes is with hyperglycemia (poorly controlled or out of control). That statement would support an added hyperglycemia code (E11.65).",
+      "question": "The following facts are documented in this ophthalmology clinic note:\n- History: 58-year-old male with a 12-year history of type 2 diabetes mellitus, managed with metformin and insulin.\n- Laboratory: HbA1c 8.9% today.\n- Assessment: Type 2 diabetes mellitus with proliferative diabetic retinopathy and macular edema in the right eye, and mild nonproliferative diabetic retinopathy without macular edema in the left eye.\n- Plan: Continue diabetes management.\n\nBased on your clinical judgment, can you clarify the status of this patient's type 2 diabetes mellitus at this visit? Please select one of the following or document your own response:\n- Type 2 diabetes mellitus with hyperglycemia\n- Type 2 diabetes mellitus without hyperglycemia\n- Other (please specify)\n- Unable to determine",
+      "topic": "Diabetes control / hyperglycemia"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

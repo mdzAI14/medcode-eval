@@ -1,0 +1,49 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "K40.90",
+      "evidence": "Diagnosis: Right inguinal hernia, reducible."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "K40.90"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-gi-004",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "K40",
+          "K40.90",
+          "K40.9"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 5297,
+      "result_sha256": "d8980e353d12f926b664deb115663d625a5d602c912bdf39de1e9002fcb5d49b",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

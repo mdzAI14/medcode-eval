@@ -1,0 +1,77 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "R10.13",
+      "evidence": "Assessment: Epigastric pain. Working diagnosis: peptic ulcer disease."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "R10.13"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-gi-004",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "R10",
+          "R10.1",
+          "R10.13"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 10309,
+      "result_sha256": "48bc3c5823bef970d49cde6fcfad3b00445e1a09a09d884d24579830f8d96156",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "R10.8",
+          "R10.81"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 7507,
+      "result_sha256": "b6b714491035581c2a844df725a7c939d992fadd77332d5cbad5011f639ab795",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "R10.13"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 150,
+      "result_sha256": "e664e51a5fb0a2686900bb93cb023260a18af174b3654949e324ddb8313c33cf",
+      "tool": "check_codes"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 5,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "The exam found 'Mild tenderness in the epigastrium.' The code set has R10.816 (Epigastric abdominal tenderness). Its Excludes2 note against R10.1- means it may be reported alongside R10.13. I did not add it because the provider's assessment names only epigastric pain and does not treat the tenderness as a separate problem. Another coder could reasonably add R10.816 as a second code.",
+      "topic": "Epigastric tenderness on examination not added"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

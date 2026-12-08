@@ -1,0 +1,57 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H66.011",
+      "evidence": "Perforation of the tympanic membrane, right ear. The perforation resulted from the ear infection; it is not traumatic."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H66.011"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ent-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H66",
+          "H66.0",
+          "H66.01",
+          "H66.011",
+          "H72",
+          "H72.0"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 12225,
+      "result_sha256": "deafa2415f989d7698971a021070417f036dd2fb8d5813770506d7cce35b946d",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "The note documents a central perforation of the right eardrum, so H72.01 (central perforation of tympanic membrane, right ear) could look like an add. I did not add it. H72 has an Excludes1 note for acute suppurative otitis media with rupture of the tympanic membrane (H66.01-). The provider says the perforation came from this ear infection and is not traumatic, so the two conditions are related. H66.011 (acute suppurative otitis media with spontaneous rupture of the eardrum, right ear) already includes the rupture, so only H66.011 is reported.",
+      "topic": "No separate perforation code (H72.01)"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

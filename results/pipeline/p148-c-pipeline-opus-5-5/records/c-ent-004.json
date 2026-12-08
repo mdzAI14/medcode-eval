@@ -1,0 +1,62 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H90.3",
+      "evidence": "Assessment: Sensorineural hearing loss, bilateral."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H90.3"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ent-004",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H90",
+          "H90.3",
+          "H83.3",
+          "Z57.0"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 6511,
+      "result_sha256": "87ea0f6618d6cd0dca6f99c19dc1d1ec2480399a0cb6fcac1fbb2d4b48b9ffa1",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The note gives thirty years of loud machinery noise at work, hearing protection worn only some of the time, and a notch at 4000 hertz on the audiogram. But the assessment does not say whether the provider thinks the hearing loss is caused by noise. Noise-induced hearing loss is coded in H83.3- (Noise effects on inner ear), and H90 has an Excludes1 note for it. Only the provider can state that cause.",
+      "question": "Dr., please clarify the cause of the bilateral sensorineural hearing loss documented in this visit.\n\nClinical facts in the note:\n- History: 63-year-old man with trouble hearing in both ears that has come on slowly over several years.\n- History: worked for thirty years in a metal stamping plant with loud machinery; wore hearing protection only some of the time; retired two years ago.\n- History: no ear pain, discharge, ringing in the ears or dizziness; no ear surgery; no other medical problems and no regular medicines.\n- Examination: ear canals and eardrums normal in both ears; Weber test in the midline; air conduction better than bone conduction in both ears.\n- Audiogram: sensorineural hearing loss in both ears, symmetric, with a notch at 4000 hertz reaching 55 decibels; word recognition 88 percent in each ear.\n- Assessment: sensorineural hearing loss, bilateral, with no cause stated.\n\nBased on your clinical judgment, which of the following best describes the bilateral sensorineural hearing loss?\n- Bilateral sensorineural hearing loss due to noise exposure from loud machinery at work\n- Bilateral sensorineural hearing loss not due to noise exposure from loud machinery at work\n- Other (please specify)\n- Unable to determine\n\nPlease document your response in the medical record.",
+      "topic": "Cause of the bilateral sensorineural hearing loss"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "I did not add Z57.0 (Occupational exposure to noise). The noise exposure appears only in the history, the patient retired two years ago, and the provider does not link it to the assessment. If the provider confirms the hearing loss is noise-induced, recode H90.3 to the H83.3- code for both ears. At that point, also decide whether an external cause code or Z57.0 should be added.",
+      "topic": "Occupational noise exposure not coded"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

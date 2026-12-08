@@ -1,0 +1,56 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "K25.3",
+      "evidence": "Diagnosis: Acute gastric ulcer, adverse effect of ibuprofen."
+    },
+    {
+      "code": "T39.315A",
+      "evidence": "Assessment: The ulcer is an adverse effect of the ibuprofen, taken as prescribed."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "K25.3",
+    "T39.315A"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-gi-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "K25",
+          "K25.3",
+          "T39.31",
+          "T39.315A",
+          "T39.3"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 14004,
+      "result_sha256": "e067d2be015c3c38f53ca75a2d10bcefd1d78079e63b705a066fce2ccf1ec79d",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "M81.0",
+      "evidence": "Assessment: Osteoporosis."
+    },
+    {
+      "code": "Z87.310",
+      "evidence": "Osteoporotic compression fracture of the twelfth thoracic vertebra in 2024, healed."
+    },
+    {
+      "code": "Z79.83",
+      "evidence": "She takes alendronate once a week, started in 2024, with calcium and vitamin D."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "M81.0",
+    "Z87.310",
+    "Z79.83"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ortho-004",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "M81",
+          "M81.0",
+          "Z87.31",
+          "Z87.310",
+          "Z79.8",
+          "Z79.83",
+          "M80.0"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 15409,
+      "result_sha256": "928c8251e78cda6a9bbbac65198c9bb2164cd08a06729faf3f4718723cc51610",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "Z79.89",
+          "Z79"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 4363,
+      "result_sha256": "2985269555aefff487bd3db4163bcb08d5f9a8e663f33c89f17fd16545ae5a72",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "M81.0",
+          "Z87.310",
+          "Z79.83"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 184,
+      "result_sha256": "1a44bb53448e53eea7207442ddfe33bff092495720123b40132ab4545d8f2178",
+      "tool": "check_codes"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 5,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

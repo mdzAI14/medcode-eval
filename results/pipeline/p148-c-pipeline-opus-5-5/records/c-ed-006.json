@@ -1,0 +1,56 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "I11.0",
+      "evidence": "She has chronic diastolic heart failure and has had hypertension for many years."
+    },
+    {
+      "code": "I50.33",
+      "evidence": "Acute on chronic diastolic heart failure."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "I11.0",
+    "I50.33"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ed-006",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "I11",
+          "I50",
+          "I50.3",
+          "I11.0",
+          "I50.33"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 9818,
+      "result_sha256": "4f066e0cde9a6c3056dd5ed96c81378345b33edeccb4526d9a768d12db9b6b4a",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

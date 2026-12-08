@@ -1,0 +1,48 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H90.42",
+      "evidence": "Audiogram shows moderate sensorineural hearing loss in the left ear. Hearing in the right ear is within normal limits."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H90.42"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ent-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H90",
+          "H90.42"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 4156,
+      "result_sha256": "f8956d1ac187641b830b6cace1237795aceba8dd02896713007576a0c6438454",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

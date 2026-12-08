@@ -1,0 +1,70 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "K74.60",
+      "evidence": "Cirrhosis of liver."
+    },
+    {
+      "code": "F10.20",
+      "evidence": "Alcohol dependence, drinking daily."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "K74.60",
+    "F10.20"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-gi-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "K74",
+          "K74.6",
+          "K74.60",
+          "F10",
+          "F10.2",
+          "F10.20",
+          "K70"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 10555,
+      "result_sha256": "36561e267355f1b457f4dab1348fbc27d932b4469292adec816fe2e2fb928631",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The note documents cirrhosis and long-standing heavy alcohol dependence, with negative hepatitis B and C tests, but does not state the cause of the cirrhosis or whether it is alcoholic. If the provider documents alcoholic cirrhosis, it would be coded in K70.3- rather than K74.60.",
+      "question": "The note for this gastroenterology follow-up visit documents the following:\n- History: cirrhosis of the liver, diagnosed last year by ultrasound and elastography.\n- History: hepatitis B and hepatitis C testing was negative.\n- History: alcohol dependence, drinking about six beers a day for many years and unable to cut down.\n- Assessment: 1. Cirrhosis of liver. 2. Alcohol dependence, drinking daily.\n\nThe cause of the cirrhosis is not stated. Based on your clinical judgment, can you clarify the cause of this patient's cirrhosis of the liver?\n- Alcoholic cirrhosis of liver\n- Other (please specify)\n- Unable to determine",
+      "topic": "Etiology of cirrhosis"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "Another coder might be tempted to use K70.3- because of the heavy drinking. The provider never links the cirrhosis to alcohol, so K74.60 is kept, pending the provider's answer to the query. K74 has an Excludes1 note for alcoholic cirrhosis (K70.3), so if the provider confirms alcohol as the cause, K74.60 would be replaced, not reported alongside it.",
+      "topic": "Alcoholic vs unspecified cirrhosis"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

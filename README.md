@@ -2,9 +2,10 @@
 
 A small, coder-verified test set that measures how large language models
 handle ICD-10-CM diagnosis coding, together with a rules checker that reads
-the current code-set files and is itself one of the tested conditions.
+the current code-set files and a pipeline built around it. Each of the two
+is itself one of the tested conditions.
 
-- Version: 0.2.0
+- Version: 0.3.0
 - Code set: ICD-10-CM FY2027 (October 1, 2026 release). Everything here
   is pinned to that release. A later release, including an April 1, 2027
   update, is a different code set.
@@ -12,7 +13,7 @@ the current code-set files and is itself one of the tested conditions.
 
 Medical coding turns a clinical note into the diagnosis codes a claim
 reports. The code set changes every year, and the rules for choosing and
-ordering codes are detailed. This project asks four plain questions about
+ordering codes are detailed. This project asks five plain questions about
 a model, and answers each one with files anyone can re-check.
 
 ## What it measures
@@ -35,6 +36,12 @@ a model, and answers each one with files anyone can re-check.
    supports as written, and a more specific code is counted as
    unsupported. Five counter-cases are the reverse check: there the
    note does support the specific code, so holding back is the error.
+5. **Does a pipeline around the model do better than the model alone?**
+   The pipeline takes the model's answer, has the model look every code
+   up in the current files and tie each code to a passage of the note,
+   and drafts provider queries for what the note leaves out. It is run
+   on the 55 cases of Parts B and C, and its final answer is scored
+   beside its own first answer and beside the model alone.
 
 ## What it does not measure
 
@@ -97,6 +104,16 @@ with an Excludes1 note between them, a pair in the wrong order for a "code
 first" note). It has no rule for Excludes2, "use additional code" or "code
 also" notes. It cannot tell whether a valid code is the right one.
 
+**The pipeline.** `python -m medcode_eval.pipeline` takes a note to
+diagnosis codes, each with the passage of the note it rests on, to
+provider queries for what the note leaves out, and to a record of every
+step (`docs/pipeline.md`). Its model steps can call two tools: the
+checker, and a lookup of what the reference files say about a code.
+`data/pipeline/` holds what belongs to the pipeline and is not a test
+item: eight practice notes its prompt files were settled on (no gold,
+never scored), and the author's query labels for the 25 Part C gap
+cases, made before the run.
+
 ## Results
 
 All figures in this section are in `results/RESULTS.md`, which is rebuilt
@@ -112,7 +129,8 @@ section letters in brackets point there.
 
 Opus is the frontier model. qwen3:4b is a floor: the largest model the
 author's machine could run. Every reported run was made once: Parts A
-and B on 2026-11-11 or 2026-11-16 [S0], Part C on 2026-11-23 [S9].
+and B on 2026-11-11 or 2026-11-16 [S0], Part C on 2026-11-23 [S9], the
+pipeline on 2026-12-08 [S14].
 
 ### Part A: does the model know the code set?
 
@@ -291,6 +309,71 @@ knowing what Opus had fallen for; see the Datasheet for Part C.
 The four Part C runs on Opus, the repeat included, cost 1.40 USD
 together [S13].
 
+### The pipeline: does checking the answer against the files and the note help?
+
+The pipeline (`docs/pipeline.md`) starts from the plain prompt's answer,
+the first answer. The model then looks every code up in the current
+code-set files, decides for each code whether the note supports it, and
+has to copy a passage of the note for every code it keeps; plain code
+checks that answer; and the model drafts a provider query for each gap in
+the documentation that it listed. What it hands to a person is the final
+answer. It was run once on the 55 cases of Parts B and C, on Opus, on
+2026-12-08 [S14]. What would be reported, the author's query labels and
+how a difference would be read were fixed before the run, in
+`docs/pipeline_plan.md`.
+
+| | First answer (the plain prompt) | Final answer (the pipeline) | Released runs on Opus |
+|---|---|---|---|
+| Part B, exact match, of 25 | 23 | 25 | plain 21; with checker 23 |
+| Part C, exact match, of 30 | 29 | 30 | 29 in each of the three conditions |
+| Part C, gap cases with an unsupported code, of 25 | 1 | 0 | 1 in each of the three conditions |
+| Part C, counter-cases exact, of 5 | 5 | 5 | 5 |
+
+- **It repaired three cases and damaged none** [S15, S16]. On b-gi-001
+  the first answer added K29.01 and B96.81 to K25.4, and the final
+  answer is K25.4 alone. On b-ophtho-004 the first answer gave H13,
+  which is not a code of the FY2027 code set, and the final answer has
+  H10.823 in its place. On c-ophtho-002 the first answer was H40.1133
+  once more, and the final answer is H40.1130 with a query about the
+  stage. On every other case the final codes are the first answer.
+- **By the rule fixed beforehand, most of this is no measurable
+  difference** [S15]. Two runs of one prompt had already differed by 2
+  cases on Part B and by 1 case on Part C, so a difference of that size
+  or smaller is reported as none. That covers all of Part C (30 against
+  29 exact; 0 against 1 with an unsupported code) and, on Part B, the
+  final answers against the pipeline's own first answers and against the
+  released with-checker run (25 against 23). Only against the released
+  plain run is Part B more than that margin: 25 against 21. The first
+  answers of this run, the plain prompt once more, were exact on 23 of
+  25.
+- **Nothing went to a person.** All 55 notes ended complete at the first
+  check of the model's answer. None needed the one retry and none ended
+  in an error [S14, S18]. So the retry and the hand-over to a person
+  have still never been taken with a real model.
+- **Queries, against the author's labels** [S17]. Before the run the
+  author marked each of the 25 gap cases: would he send the provider at
+  least one query before the codes are final? Yes on 14, no on 11. The
+  pipeline raised a query on 14 of the 14 yes cases, on 1 of the 11 no
+  cases (c-ed-002) and on 0 of the 5 counter-cases. A query counts as
+  raised whatever it asks about, and the labels are one person's.
+  After the run the author read every query. He agreed with the design
+  chat's comparison of the 14 queries on his yes cases with the topic
+  words he had typed beside each label: each asks about that subject.
+  This is his reading, not a score. On c-ed-002, which he had labelled
+  no, the query asks what caused the urinary retention.
+  On Part B, which has no labels, the pipeline raised 7 queries on 5
+  cases; they are counted, not judged. The text of every query is in
+  the run's records under `results/pipeline/`.
+- **Review points.** The pipeline lists the decisions another coder
+  could reasonably make differently: 11 on 10 Part B notes and 23 on 21
+  Part C notes [S18]. They are counted, not judged.
+
+Three repaired cases in one run on 55 short notes do not show a rate,
+and the first answers were already exact on all but three of the cases.
+The pipeline's prompt files were settled on eight practice notes written
+for that purpose, never on these cases; see Limitations. The run cost
+4.77 USD [S18].
+
 ## Reproduce
 
 Python 3.12, standard library only; there is nothing to install. From the
@@ -313,6 +396,10 @@ To try the checker on a pair of codes:
 
 The same checker is available to Claude Code sessions as an MCP server
 (`python -m medcode_eval.mcp`); see `docs/checker_tool.md`.
+
+The pipeline's command line and what a run writes are in
+`docs/pipeline.md`. A run of it on a model is a paid call; the unit
+tests run it against a scripted stand-in.
 
 ## Run it on another model
 
@@ -591,13 +678,41 @@ and unstated_link.
 - **Strict answer reading.** A reply that does not put a single code or a
   JSON list where the prompt asks for it counts as invalid, even when a
   person could read an answer in it.
+- **The pipeline was run once.** One run is one draw. In the trials on
+  the practice notes the first answers were the same every time, while
+  the queries, the review points and once an added code differed between
+  runs of the same note.
+- **The pipeline's prompts were tuned, though not on the test cases.**
+  The design chat, a Claude model, drafted the pipeline's prompt files
+  and eight practice notes (`data/pipeline/practice/`), and the prompts
+  were adjusted on those eight notes over three trial runs and then
+  frozen. No test case was used for that. The model in every step of the
+  pipeline is the evaluated model.
+- **What the evidence passages prove.** The check proves that each
+  passage stands in the note word for word. It does not prove that the
+  passage supports the code.
+- **The query labels are one person's**, made once, as yes or no, before
+  the run and by his statement without any AI. A query counts as raised
+  whatever it asks about. Whether it asks about the right thing is the
+  author's reading after the run and is reported as that.
+- **Queries and review points are what the model chose to list.** A
+  query on something the note gives no word for can appear, and a
+  judgment call a coder would want listed can go unlisted.
+- **The pipeline's tools read the code-set files, not the Alphabetic
+  Index.** The model can flag a doubt about an Index entry and cannot
+  settle it.
+- **Two paths of the pipeline have never run with a real model**: the
+  retry after a failed check of the model's answer, and the hand-over
+  of a note to a person. Unit tests with a scripted stand-in cover them.
 
 ## Repository layout
 
 - `medcode_eval/`: the package: reference-file loaders, the checker, the
   Part A generator and scorer, the Part B and Part C validators and
-  scorers, the runner, and the results module.
-- `data/`: the test items. `results/`: stored run outputs and
+  scorers, the runner, the pipeline, and the results module.
+- `data/`: the test items, and under `data/pipeline/` the pipeline's
+  practice notes and the author's query labels. `results/`: stored run
+  outputs and
   `RESULTS.md`. `refdata/`: the unmodified public FY2027 reference
   files, listed with their sources in `refdata/MANIFEST.md`.
 - `tests/`, `docs/`, `templates/`, `scripts/`.

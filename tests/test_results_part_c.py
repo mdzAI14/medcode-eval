@@ -65,7 +65,7 @@ class PartCCheckTests(unittest.TestCase):
             for run in REPORTED:
                 self.assertIn(f"ok {num} part_c/{run}", lines)
             self.assertIn(f"ok {num} part_c/repeat/{REPEAT}", lines)
-        self.assertEqual(len(lines), 35, out)
+        self.assertEqual(len(lines), 41, out)
         self.assertEqual(lines[-1], "checks failed: 0")
 
     def test_altered_answers_fail_check_1(self):

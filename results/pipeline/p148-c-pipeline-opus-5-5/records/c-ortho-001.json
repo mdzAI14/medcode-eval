@@ -1,0 +1,54 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "M25.561",
+      "evidence": "Assessment: Right knee pain, consistent with medial meniscus tear."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "M25.561"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ortho-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "M25",
+          "M25.56",
+          "M25.561"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 6135,
+      "result_sha256": "f92213f7f9dae8697e22808f2edb947a95e5b081be874909b6a0bb686f88dfbd",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "M25.561 is kept and no meniscus code is added. In outpatient coding, 'consistent with' counts as uncertain wording, so the knee pain (the symptom) is reported. The tear is planned for confirmation by MRI. Another coder could read 'consistent with' as a confirmed diagnosis and report a meniscus tear code instead. No query was listed because the only open question is whether the tear is confirmed, and the rules bar a query about an uncertain diagnosis. If the MRI confirms a tear, the code should be revisited at the follow-up visit.",
+      "topic": "Medial meniscus tear documented as 'consistent with'"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

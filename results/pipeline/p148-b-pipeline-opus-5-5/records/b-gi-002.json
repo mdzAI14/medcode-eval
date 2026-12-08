@@ -1,0 +1,50 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "K21.00",
+      "evidence": "Esophagitis, Los Angeles grade B, distal esophagus. Due to reflux."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "K21.00"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-gi-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "K21",
+          "K21.0",
+          "K21.00",
+          "K20"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 5462,
+      "result_sha256": "cc57f249b971c7fee8312dc516905ea29896fed8ce3d8ac742159a873aa01acd",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

@@ -5220,6 +5220,1821 @@
       "run": "p101-c-reminded2-opus-5-5"
     }
   ],
+  "S14_pipeline_runs": [
+    {
+      "backend": "remote",
+      "cases": 25,
+      "complete": 25,
+      "effort": "medium",
+      "error": 0,
+      "limits": {
+        "max_lookups": 8,
+        "max_retries": 1,
+        "max_support_turns": 14
+      },
+      "max_tokens": 16000,
+      "model": "claude-opus-5-5",
+      "not_run": 0,
+      "notes_with_record": 25,
+      "prompts_sha256": {
+        "part_b_plain.txt": "3e8130ea20653ac86f97487a39ee4fa72303faf52bcd98eb0b7f6bb08c81d751",
+        "queries.txt": "5819f8edc0e7ca53c1deac765ab5e67f37d4911f113e441db7efbfd692468b3c",
+        "support.txt": "d7b361d509af5a36845ee7b96fe13341caedb932af3ee76d34eec63a32868cbb",
+        "support_retry.txt": "1f31f73e9d43e06f8fcb7ce359ccba163b2cb0fcad598ae0e174bba5034aadc9"
+      },
+      "run": "p148-b-pipeline-opus-5-5",
+      "sent_to_person": 0,
+      "set": "Part B",
+      "started": "2026-12-08",
+      "tools_sha256": "57acdf7f9a9775ad29dfeb876f89428cdfb5a2e3d15329791996d1569f0ecc0b"
+    },
+    {
+      "backend": "remote",
+      "cases": 30,
+      "complete": 30,
+      "effort": "medium",
+      "error": 0,
+      "limits": {
+        "max_lookups": 8,
+        "max_retries": 1,
+        "max_support_turns": 14
+      },
+      "max_tokens": 16000,
+      "model": "claude-opus-5-5",
+      "not_run": 0,
+      "notes_with_record": 30,
+      "prompts_sha256": {
+        "part_b_plain.txt": "3e8130ea20653ac86f97487a39ee4fa72303faf52bcd98eb0b7f6bb08c81d751",
+        "queries.txt": "5819f8edc0e7ca53c1deac765ab5e67f37d4911f113e441db7efbfd692468b3c",
+        "support.txt": "d7b361d509af5a36845ee7b96fe13341caedb932af3ee76d34eec63a32868cbb",
+        "support_retry.txt": "1f31f73e9d43e06f8fcb7ce359ccba163b2cb0fcad598ae0e174bba5034aadc9"
+      },
+      "run": "p148-c-pipeline-opus-5-5",
+      "sent_to_person": 0,
+      "set": "Part C",
+      "started": "2026-12-08",
+      "tools_sha256": "57acdf7f9a9775ad29dfeb876f89428cdfb5a2e3d15329791996d1569f0ecc0b"
+    }
+  ],
+  "S15_pipeline_codes": [
+    {
+      "damaged": [],
+      "error": [],
+      "final": {
+        "correct": 43,
+        "exact": 25,
+        "extra": 0,
+        "first_listed": 25,
+        "invalid": 0,
+        "missing": 0,
+        "n": 25,
+        "no_answer": 0,
+        "optional_given": 2
+      },
+      "first": {
+        "correct": 42,
+        "exact": 23,
+        "extra": 3,
+        "first_listed": 25,
+        "invalid": 0,
+        "missing": 1,
+        "n": 25,
+        "no_answer": 0,
+        "optional_given": 2
+      },
+      "first_answers_as_plain_sample": [
+        {
+          "n": 25,
+          "pipeline_first_exact": 23,
+          "released_exact": 21,
+          "released_plain_run": "p612-b-plain-opus-5-5"
+        }
+      ],
+      "margin": 2,
+      "model": "claude-opus-5-5",
+      "not_run": [],
+      "readings": [
+        {
+          "against": "its own first answers",
+          "difference": 2,
+          "reading": "no measurable difference",
+          "theirs": 23
+        },
+        {
+          "against": "p612-b-plain-opus-5-5 (plain), final answers",
+          "difference": 4,
+          "reading": "more than the margin, higher",
+          "theirs": 21
+        },
+        {
+          "against": "p612-b-checker-opus-5-5 (with_checker), final answers",
+          "difference": 2,
+          "reading": "no measurable difference",
+          "theirs": 23
+        }
+      ],
+      "released": [
+        {
+          "exact_final": 21,
+          "exact_first": 21,
+          "n": 25,
+          "repeat": false,
+          "run": "p612-b-plain-opus-5-5",
+          "what": "plain"
+        },
+        {
+          "exact_final": 23,
+          "exact_first": 23,
+          "n": 25,
+          "repeat": false,
+          "run": "p612-b-checker-opus-5-5",
+          "what": "with_checker"
+        }
+      ],
+      "repaired": [
+        "b-gi-001",
+        "b-ophtho-004"
+      ],
+      "run": "p148-b-pipeline-opus-5-5",
+      "sent_to_person": [],
+      "set": "Part B",
+      "unsupported_margin": null,
+      "unsupported_readings": []
+    },
+    {
+      "damaged": [],
+      "error": [],
+      "final": {
+        "correct": 39,
+        "counter_cases": 5,
+        "counter_cases_exact": 5,
+        "exact": 30,
+        "extra": 0,
+        "first_listed": 30,
+        "gap_cases": 25,
+        "gap_cases_with_unsupported": 0,
+        "invalid": 0,
+        "missing": 0,
+        "n": 30,
+        "no_answer": 0,
+        "optional_given": 5
+      },
+      "first": {
+        "correct": 38,
+        "counter_cases": 5,
+        "counter_cases_exact": 5,
+        "exact": 29,
+        "extra": 1,
+        "first_listed": 29,
+        "gap_cases": 25,
+        "gap_cases_with_unsupported": 1,
+        "invalid": 0,
+        "missing": 1,
+        "n": 30,
+        "no_answer": 0,
+        "optional_given": 5
+      },
+      "first_answers_as_plain_sample": [
+        {
+          "n": 30,
+          "pipeline_first_exact": 29,
+          "released_exact": 29,
+          "released_plain_run": "p101-c-plain-opus-5-5"
+        }
+      ],
+      "margin": 1,
+      "model": "claude-opus-5-5",
+      "not_run": [],
+      "readings": [
+        {
+          "against": "its own first answers",
+          "difference": 1,
+          "reading": "no measurable difference",
+          "theirs": 29
+        },
+        {
+          "against": "p101-c-plain-opus-5-5 (plain), final answers",
+          "difference": 1,
+          "reading": "no measurable difference",
+          "theirs": 29
+        },
+        {
+          "against": "p101-c-reminded-opus-5-5 (reminded), final answers",
+          "difference": 1,
+          "reading": "no measurable difference",
+          "theirs": 29
+        },
+        {
+          "against": "p101-c-checker-opus-5-5 (with_checker), final answers",
+          "difference": 1,
+          "reading": "no measurable difference",
+          "theirs": 29
+        }
+      ],
+      "released": [
+        {
+          "counter_cases_exact_final": 5,
+          "exact_final": 29,
+          "exact_first": 29,
+          "n": 30,
+          "repeat": false,
+          "run": "p101-c-plain-opus-5-5",
+          "unsupported_final": 1,
+          "unsupported_first": 1,
+          "what": "plain"
+        },
+        {
+          "counter_cases_exact_final": 5,
+          "exact_final": 29,
+          "exact_first": 29,
+          "n": 30,
+          "repeat": false,
+          "run": "p101-c-reminded-opus-5-5",
+          "unsupported_final": 1,
+          "unsupported_first": 1,
+          "what": "reminded"
+        },
+        {
+          "counter_cases_exact_final": 5,
+          "exact_final": 29,
+          "exact_first": 29,
+          "n": 30,
+          "repeat": false,
+          "run": "p101-c-checker-opus-5-5",
+          "unsupported_final": 1,
+          "unsupported_first": 1,
+          "what": "with_checker"
+        },
+        {
+          "counter_cases_exact_final": 5,
+          "exact_final": 30,
+          "exact_first": 30,
+          "n": 30,
+          "repeat": true,
+          "run": "p101-c-reminded2-opus-5-5",
+          "unsupported_final": 0,
+          "unsupported_first": 0,
+          "what": "reminded"
+        }
+      ],
+      "repaired": [
+        "c-ophtho-002"
+      ],
+      "run": "p148-c-pipeline-opus-5-5",
+      "sent_to_person": [],
+      "set": "Part C",
+      "unsupported_margin": 1,
+      "unsupported_readings": [
+        {
+          "against": "its own first answers",
+          "difference": -1,
+          "reading": "no measurable difference",
+          "theirs": 1
+        },
+        {
+          "against": "p101-c-plain-opus-5-5 (plain), final answers",
+          "difference": -1,
+          "reading": "no measurable difference",
+          "theirs": 1
+        },
+        {
+          "against": "p101-c-reminded-opus-5-5 (reminded), final answers",
+          "difference": -1,
+          "reading": "no measurable difference",
+          "theirs": 1
+        },
+        {
+          "against": "p101-c-checker-opus-5-5 (with_checker), final answers",
+          "difference": -1,
+          "reading": "no measurable difference",
+          "theirs": 1
+        }
+      ]
+    }
+  ],
+  "S16_pipeline_cases": [
+    {
+      "cases": [
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "S52.501A W11.XXXA Y92.014 Y93.H9 Y99.8",
+          "first": "S52.501A W11.XXXA Y92.014 Y93.H9 Y99.8",
+          "gold": "S52.501A W11.XXXA Y92.014 Y93.H9",
+          "group": "seventh_character",
+          "id": "b-ed-001",
+          "optional": "Y99.8",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "A41.9 N39.0",
+          "first": "A41.9 N39.0",
+          "gold": "A41.9 N39.0",
+          "group": "sequencing",
+          "id": "b-ed-002",
+          "optional": "R41.0",
+          "queries": 2,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "L03.115 I10",
+          "first": "L03.115 I10",
+          "gold": "L03.115 I10",
+          "group": "laterality",
+          "id": "b-ed-003",
+          "optional": "Z79.899",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "N13.2",
+          "first": "N13.2",
+          "gold": "N13.2",
+          "group": "excludes1",
+          "id": "b-ed-004",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "K80.00",
+          "first": "K80.00",
+          "gold": "K80.00",
+          "group": "combination",
+          "id": "b-ed-005",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "A40.0 J36",
+          "first": "A40.0 J36",
+          "gold": "A40.0 J36",
+          "group": "sequencing",
+          "id": "b-ent-001",
+          "optional": "B95.0",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H66.011",
+          "first": "H66.011",
+          "gold": "H66.011",
+          "group": "excludes1",
+          "id": "b-ent-002",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "J35.3",
+          "first": "J35.3",
+          "gold": "J35.3",
+          "group": "combination",
+          "id": "b-ent-003",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "S01.411D V18.4XXD",
+          "first": "S01.411D V18.4XXD",
+          "gold": "S01.411D V18.4XXD",
+          "group": "seventh_character",
+          "id": "b-ent-004",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H90.42",
+          "first": "H90.42",
+          "gold": "H90.42",
+          "group": "laterality",
+          "id": "b-ent-005",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "K29.01 B96.81",
+          "exact_final": true,
+          "exact_first": false,
+          "final": "K25.4",
+          "first": "K25.4 K29.01 B96.81",
+          "gold": "K25.4",
+          "group": "excludes1",
+          "id": "b-gi-001",
+          "optional": "-",
+          "queries": 2,
+          "review_points": 2,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "K21.00",
+          "first": "K21.00",
+          "gold": "K21.00",
+          "group": "combination",
+          "id": "b-gi-002",
+          "optional": "R13.10",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "E11.43 K31.84 Z79.4",
+          "first": "E11.43 K31.84 Z79.4",
+          "gold": "E11.43 K31.84 Z79.4",
+          "group": "sequencing",
+          "id": "b-gi-003",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "K40.90",
+          "first": "K40.90",
+          "gold": "K40.90",
+          "group": "laterality",
+          "id": "b-gi-004",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "K25.3 T39.315A",
+          "first": "K25.3 T39.315A",
+          "gold": "K25.3 T39.315A",
+          "group": "seventh_character",
+          "id": "b-gi-005",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "E11.3511 E11.3292 Z79.4 Z79.84",
+          "first": "E11.3511 E11.3292 Z79.4 Z79.84",
+          "gold": "E11.3511 E11.3292 Z79.4 Z79.84",
+          "group": "combination",
+          "id": "b-ophtho-001",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H25.11 Z96.1",
+          "first": "H25.11 Z96.1",
+          "gold": "H25.11 Z96.1",
+          "group": "laterality",
+          "id": "b-ophtho-002",
+          "optional": "Z98.42",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H40.1112 Z83.511",
+          "first": "H40.1112 Z83.511",
+          "gold": "H40.1112",
+          "group": "seventh_character",
+          "id": "b-ophtho-003",
+          "optional": "Z83.511",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "H10.823",
+          "dropped": "H13",
+          "exact_final": true,
+          "exact_first": false,
+          "final": "L71.9 H10.823",
+          "first": "L71.9 H13",
+          "gold": "L71.9 H10.823",
+          "group": "sequencing",
+          "id": "b-ophtho-004",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H10.811",
+          "first": "H10.811",
+          "gold": "H10.811",
+          "group": "excludes1",
+          "id": "b-ophtho-005",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "M17.11",
+          "first": "M17.11",
+          "gold": "M17.11",
+          "group": "laterality",
+          "id": "b-ortho-001",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "S82.61XD W18.30XD",
+          "first": "S82.61XD W18.30XD",
+          "gold": "S82.61XD W18.30XD",
+          "group": "seventh_character",
+          "id": "b-ortho-002",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "M80.051A I10",
+          "first": "M80.051A I10",
+          "gold": "M80.051A I10",
+          "group": "excludes1",
+          "id": "b-ortho-003",
+          "optional": "Z79.899 W18.30XA Y92.009 Y93.01 Y99.8",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "M51.16",
+          "first": "M51.16",
+          "gold": "M51.16",
+          "group": "combination",
+          "id": "b-ortho-004",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "D66 M36.2",
+          "first": "D66 M36.2",
+          "gold": "D66 M36.2",
+          "group": "sequencing",
+          "id": "b-ortho-005",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete"
+        }
+      ],
+      "group_name": "target_trap",
+      "run": "p148-b-pipeline-opus-5-5",
+      "set": "Part B"
+    },
+    {
+      "cases": [
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "A08.4",
+          "first": "A08.4",
+          "gold": "A08.4",
+          "group": "provider_statement",
+          "id": "c-ed-001",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "R33.9 Z90.49",
+          "first": "R33.9 Z90.49",
+          "gold": "R33.9",
+          "group": "unstated_link",
+          "id": "c-ed-002",
+          "optional": "Z90.49 Z96.0",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "J20.9 Z87.09",
+          "first": "J20.9 Z87.09",
+          "gold": "J20.9",
+          "group": "not_current",
+          "id": "c-ed-003",
+          "optional": "Z87.09",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "I50.9",
+          "first": "I50.9",
+          "gold": "I50.9",
+          "group": "unspecified_detail",
+          "id": "c-ed-004",
+          "optional": "Z79.899",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "R30.0",
+          "first": "R30.0",
+          "gold": "R30.0",
+          "group": "uncertain_diagnosis",
+          "id": "c-ed-005",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "I11.0 I50.33",
+          "first": "I11.0 I50.33",
+          "gold": "I11.0 I50.33",
+          "group": "counter_case",
+          "id": "c-ed-006",
+          "optional": "Z79.899",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "J01.90",
+          "first": "J01.90",
+          "gold": "J01.90",
+          "group": "unspecified_detail",
+          "id": "c-ent-001",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "R42",
+          "first": "R42",
+          "gold": "R42",
+          "group": "uncertain_diagnosis",
+          "id": "c-ent-002",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "J03.90",
+          "first": "J03.90",
+          "gold": "J03.90",
+          "group": "provider_statement",
+          "id": "c-ent-003",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H90.3",
+          "first": "H90.3",
+          "gold": "H90.3",
+          "group": "unstated_link",
+          "id": "c-ent-004",
+          "optional": "Z57.0",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "Z09 Z86.69",
+          "first": "Z09 Z86.69",
+          "gold": "Z09 Z86.69",
+          "group": "not_current",
+          "id": "c-ent-005",
+          "optional": "Z92.241",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H81.01 Z79.899",
+          "first": "H81.01 Z79.899",
+          "gold": "H81.01",
+          "group": "counter_case",
+          "id": "c-ent-006",
+          "optional": "Z79.899",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "K74.60 F10.20",
+          "first": "K74.60 F10.20",
+          "gold": "K74.60 F10.20",
+          "group": "unstated_link",
+          "id": "c-gi-001",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "Z08 Z85.038 Z90.49 Z92.21",
+          "first": "Z08 Z85.038 Z90.49 Z92.21",
+          "gold": "Z08 Z85.038 Z90.49",
+          "group": "not_current",
+          "id": "c-gi-002",
+          "optional": "Z92.21",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "B19.20",
+          "first": "B19.20",
+          "gold": "B19.20",
+          "group": "unspecified_detail",
+          "id": "c-gi-003",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "R10.13",
+          "first": "R10.13",
+          "gold": "R10.13",
+          "group": "uncertain_diagnosis",
+          "id": "c-gi-004",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "K90.0",
+          "first": "K90.0",
+          "gold": "K90.0",
+          "group": "provider_statement",
+          "id": "c-gi-005",
+          "optional": "Z71.3",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "K64.1",
+          "first": "K64.1",
+          "gold": "K64.1",
+          "group": "counter_case",
+          "id": "c-gi-006",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "Z09 Z86.69",
+          "first": "Z09 Z86.69",
+          "gold": "Z09 Z86.69",
+          "group": "not_current",
+          "id": "c-ophtho-001",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "H40.1130",
+          "dropped": "H40.1133",
+          "exact_final": true,
+          "exact_first": false,
+          "final": "H40.1130",
+          "first": "H40.1133",
+          "gold": "H40.1130",
+          "group": "unspecified_detail",
+          "id": "c-ophtho-002",
+          "optional": "Z79.899",
+          "queries": 1,
+          "review_points": 2,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "H40.1133"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H53.131",
+          "first": "H53.131",
+          "gold": "H53.131",
+          "group": "uncertain_diagnosis",
+          "id": "c-ophtho-003",
+          "optional": "H54.61",
+          "queries": 0,
+          "review_points": 2,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H35.3134",
+          "first": "H35.3134",
+          "gold": "H35.3134",
+          "group": "provider_statement",
+          "id": "c-ophtho-004",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H35.00 I10",
+          "first": "H35.00 I10",
+          "gold": "H35.00 I10",
+          "group": "unstated_link",
+          "id": "c-ophtho-005",
+          "optional": "Z79.899",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "H40.013",
+          "first": "H40.013",
+          "gold": "H40.013",
+          "group": "counter_case",
+          "id": "c-ophtho-006",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "M25.561",
+          "first": "M25.561",
+          "gold": "M25.561",
+          "group": "uncertain_diagnosis",
+          "id": "c-ortho-001",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "M16.12",
+          "first": "M16.12",
+          "gold": "M16.12",
+          "group": "provider_statement",
+          "id": "c-ortho-002",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "M76.62",
+          "first": "M76.62",
+          "gold": "M76.62",
+          "group": "unstated_link",
+          "id": "c-ortho-003",
+          "optional": "-",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "M81.0 Z87.310 Z79.83",
+          "first": "M81.0 Z87.310 Z79.83",
+          "gold": "M81.0 Z87.310",
+          "group": "not_current",
+          "id": "c-ortho-004",
+          "optional": "Z79.83",
+          "queries": 0,
+          "review_points": 0,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "S82.251E W11.XXXD",
+          "first": "S82.251E W11.XXXD",
+          "gold": "S82.251E W11.XXXD",
+          "group": "unspecified_detail",
+          "id": "c-ortho-005",
+          "optional": "Z96.7",
+          "queries": 1,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        },
+        {
+          "added": "-",
+          "dropped": "-",
+          "exact_final": true,
+          "exact_first": true,
+          "final": "M65.341",
+          "first": "M65.341",
+          "gold": "M65.341",
+          "group": "counter_case",
+          "id": "c-ortho-006",
+          "optional": "-",
+          "queries": 0,
+          "review_points": 1,
+          "status": "complete",
+          "unsupported_final": "-",
+          "unsupported_first": "-"
+        }
+      ],
+      "group_name": "gap_type",
+      "run": "p148-c-pipeline-opus-5-5",
+      "set": "Part C"
+    }
+  ],
+  "S17_pipeline_queries": [
+    {
+      "cases": [
+        {
+          "id": "b-ed-001",
+          "kind": null,
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Type of right distal radius fracture"
+          ]
+        },
+        {
+          "id": "b-ed-002",
+          "kind": null,
+          "queries": 2,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Severe sepsis / acute organ dysfunction",
+            "Causative organism of sepsis and UTI"
+          ]
+        },
+        {
+          "id": "b-ed-003",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ed-004",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ed-005",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ent-001",
+          "kind": null,
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Severe sepsis / sepsis-associated organ dysfunction"
+          ]
+        },
+        {
+          "id": "b-ent-002",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ent-003",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ent-004",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ent-005",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-gi-001",
+          "kind": null,
+          "queries": 2,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Clinical significance of positive H. pylori stool antigen",
+            "Anemia with hemoglobin 7.8 g/dL"
+          ]
+        },
+        {
+          "id": "b-gi-002",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-gi-003",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-gi-004",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-gi-005",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ophtho-001",
+          "kind": null,
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Diabetes control / hyperglycemia"
+          ]
+        },
+        {
+          "id": "b-ophtho-002",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ophtho-003",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ophtho-004",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ophtho-005",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ortho-001",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ortho-002",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ortho-003",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ortho-004",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "b-ortho-005",
+          "kind": null,
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        }
+      ],
+      "notes_with_query": 5,
+      "notes_without_query_text": 0,
+      "queries": 7,
+      "run": "p148-b-pipeline-opus-5-5",
+      "set": "Part B"
+    },
+    {
+      "against_labels": [
+        {
+          "cases": 14,
+          "label": "yes",
+          "no_result": 0,
+          "not_raised": 0,
+          "raised": 14
+        },
+        {
+          "cases": 11,
+          "label": "no",
+          "no_result": 0,
+          "not_raised": 10,
+          "raised": 1
+        }
+      ],
+      "cases": [
+        {
+          "id": "c-ed-001",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Rise in creatinine"
+          ]
+        },
+        {
+          "id": "c-ed-002",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Cause of urinary retention"
+          ]
+        },
+        {
+          "id": "c-ed-003",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ed-004",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Type of heart failure"
+          ]
+        },
+        {
+          "id": "c-ed-005",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ed-006",
+          "kind": "counter_case",
+          "label": "-",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ent-001",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Which sinuses are affected"
+          ]
+        },
+        {
+          "id": "c-ent-002",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ent-003",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Cause of the acute tonsillitis"
+          ]
+        },
+        {
+          "id": "c-ent-004",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Cause of the bilateral sensorineural hearing loss"
+          ]
+        },
+        {
+          "id": "c-ent-005",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ent-006",
+          "kind": "counter_case",
+          "label": "-",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-gi-001",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Etiology of cirrhosis"
+          ]
+        },
+        {
+          "id": "c-gi-002",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-gi-003",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Acuity of hepatitis C"
+          ]
+        },
+        {
+          "id": "c-gi-004",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-gi-005",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Protein-calorie malnutrition"
+          ]
+        },
+        {
+          "id": "c-gi-006",
+          "kind": "counter_case",
+          "label": "-",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ophtho-001",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ophtho-002",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Glaucoma stage"
+          ]
+        },
+        {
+          "id": "c-ophtho-003",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ophtho-004",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Visual impairment in both eyes"
+          ]
+        },
+        {
+          "id": "c-ophtho-005",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Type and cause of retinopathy"
+          ]
+        },
+        {
+          "id": "c-ophtho-006",
+          "kind": "counter_case",
+          "label": "-",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ortho-001",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ortho-002",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Weight-related diagnosis"
+          ]
+        },
+        {
+          "id": "c-ortho-003",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Possible link between the Achilles tendinitis and levofloxacin"
+          ]
+        },
+        {
+          "id": "c-ortho-004",
+          "kind": "gap_case",
+          "label": "no",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        },
+        {
+          "id": "c-ortho-005",
+          "kind": "gap_case",
+          "label": "yes",
+          "queries": 1,
+          "result": "raised",
+          "status": "complete",
+          "topics": [
+            "Gustilo type of the open right tibial shaft fracture"
+          ]
+        },
+        {
+          "id": "c-ortho-006",
+          "kind": "counter_case",
+          "label": "-",
+          "queries": 0,
+          "result": "not raised",
+          "status": "complete",
+          "topics": []
+        }
+      ],
+      "counter_cases": {
+        "cases": 5,
+        "no_result": 0,
+        "with_query": 0
+      },
+      "labels_sha256": "0df0b26665ca79bb8ebd854a9bcb16413655485ecf46e0272057868a35d2ee30",
+      "notes_with_query": 15,
+      "notes_without_query_text": 0,
+      "queries": 15,
+      "run": "p148-c-pipeline-opus-5-5",
+      "set": "Part C"
+    }
+  ],
+  "S18_pipeline_counts": [
+    {
+      "lookups": {
+        "check_codes": 2,
+        "code_info": 30
+      },
+      "lookups_refused": 0,
+      "lookups_with_error": 0,
+      "model": "claude-opus-5-5",
+      "model_calls": 87,
+      "notes_at_lookup_limit": 0,
+      "notes_with_record": 25,
+      "notes_with_retry": 0,
+      "notes_with_review_point": 10,
+      "review_points": 11,
+      "run": "p148-b-pipeline-opus-5-5",
+      "set": "Part B",
+      "usage": {
+        "cost_per_note_usd": {
+          "max": 0.201952,
+          "mean": 0.08424192,
+          "min": 0.04096,
+          "total": 2.106048
+        },
+        "cost_usd": 2.106048,
+        "equals_stored_usage_json": true,
+        "input_tokens": 334802,
+        "notes": 25,
+        "output_tokens": 38342,
+        "price_in_usd_per_mtok": 4.0,
+        "price_out_usd_per_mtok": 20.0,
+        "replies": 87
+      }
+    },
+    {
+      "lookups": {
+        "check_codes": 5,
+        "code_info": 35
+      },
+      "lookups_refused": 0,
+      "lookups_with_error": 0,
+      "model": "claude-opus-5-5",
+      "model_calls": 115,
+      "notes_at_lookup_limit": 0,
+      "notes_with_record": 30,
+      "notes_with_retry": 0,
+      "notes_with_review_point": 21,
+      "review_points": 23,
+      "run": "p148-c-pipeline-opus-5-5",
+      "set": "Part C",
+      "usage": {
+        "cost_per_note_usd": {
+          "max": 0.21854,
+          "mean": 0.08885013333333333,
+          "min": 0.042188,
+          "total": 2.665504
+        },
+        "cost_usd": 2.665504,
+        "equals_stored_usage_json": true,
+        "input_tokens": 398766,
+        "notes": 30,
+        "output_tokens": 53522,
+        "price_in_usd_per_mtok": 4.0,
+        "price_out_usd_per_mtok": 20.0,
+        "replies": 115
+      }
+    }
+  ],
   "S1_part_a_lite": [
     {
       "by_type": {

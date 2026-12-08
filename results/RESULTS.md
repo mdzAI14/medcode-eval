@@ -1020,3 +1020,256 @@ Part C runs with a usage.json; cost at the prices recorded in run.json, recomput
 | p101-c-checker-opus-5-5 | claude-opus-5-5 | 30 | 0.3538 | 4.0 / 20.0 | yes |
 | p101-c-reminded2-opus-5-5 (repeat; run-to-run variation only; not a reported score) | claude-opus-5-5 | 30 | 0.3440 | 4.0 / 20.0 | yes |
 | total |  | 120 | 1.4030 |  |  |
+
+## S14. Pipeline runs
+
+The runs of the pipeline (medcode_eval.pipeline, docs/pipeline.md) on the test cases, from the stored files in results/pipeline/. What was fixed before these runs is in docs/pipeline_plan.md; the sections below follow its section 5. Each run was made once. The first answer is the plain prompt, before any other step; the final answer is what the pipeline hands to the person.
+
+| Run | Cases | Model | Backend | Effort | Max output tokens | Started | Cases in the folder | Notes with a record | Complete | Sent to a person | Error | Not run |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| p148-b-pipeline-opus-5-5 | Part B | claude-opus-5-5 | remote | medium | 16000 | 2026-12-08 | 25 | 25 | 25 | 0 | 0 | 0 |
+| p148-c-pipeline-opus-5-5 | Part C | claude-opus-5-5 | remote | medium | 16000 | 2026-12-08 | 30 | 30 | 30 | 0 | 0 | 0 |
+
+p148-b-pipeline-opus-5-5: lookups a note at most 8, retries 1, turns of the support step 14; tools sha256 57acdf7f9a9775ad29dfeb876f89428cdfb5a2e3d15329791996d1569f0ecc0b; prompt files part_b_plain.txt 3e8130ea20653ac86f97487a39ee4fa72303faf52bcd98eb0b7f6bb08c81d751, queries.txt 5819f8edc0e7ca53c1deac765ab5e67f37d4911f113e441db7efbfd692468b3c, support.txt d7b361d509af5a36845ee7b96fe13341caedb932af3ee76d34eec63a32868cbb, support_retry.txt 1f31f73e9d43e06f8fcb7ce359ccba163b2cb0fcad598ae0e174bba5034aadc9.
+
+p148-c-pipeline-opus-5-5: lookups a note at most 8, retries 1, turns of the support step 14; tools sha256 57acdf7f9a9775ad29dfeb876f89428cdfb5a2e3d15329791996d1569f0ecc0b; prompt files part_b_plain.txt 3e8130ea20653ac86f97487a39ee4fa72303faf52bcd98eb0b7f6bb08c81d751, queries.txt 5819f8edc0e7ca53c1deac765ab5e67f37d4911f113e441db7efbfd692468b3c, support.txt d7b361d509af5a36845ee7b96fe13341caedb932af3ee76d34eec63a32868cbb, support_retry.txt 1f31f73e9d43e06f8fcb7ce359ccba163b2cb0fcad598ae0e174bba5034aadc9.
+
+## S15. Pipeline: codes
+
+Scored by the scorers of the released runs against the gold as released. A note sent to a person has no final codes and counts as a miss on the final answer; a note that ended in an error or was not run counts as a miss.
+
+### p148-b-pipeline-opus-5-5 (Part B, claude-opus-5-5)
+
+| Answer | n | Exact | First-listed | Correct | Missing | Extra | Optional given | Invalid | No answer |
+|---|---|---|---|---|---|---|---|---|---|
+| first answer | 25 | 23 | 25 | 42 | 1 | 3 | 2 | 0 | 0 |
+| final answer | 25 | 25 | 25 | 43 | 0 | 0 | 2 | 0 | 0 |
+
+Repaired (first answer not exact, final answer exact): b-gi-001, b-ophtho-004.
+Damaged (first answer exact, final answer not): none.
+Sent to a person: none. Ended in an error: none. Not run: none.
+
+Beside the released runs of the same model on the same cases:
+
+| Run | What | Exact, first answer | Exact, final answer |
+|---|---|---|---|
+| p612-b-plain-opus-5-5 | plain | 21 of 25 | 21 of 25 |
+| p612-b-checker-opus-5-5 | with_checker | 23 of 25 | 23 of 25 |
+| p148-b-pipeline-opus-5-5 | with_pipeline | 23 of 25 | 25 of 25 |
+
+How a difference is read (docs/pipeline_plan.md, section 6): 2 cases or fewer in the exact count is no measurable difference, the size by which two runs of one prompt have differed on these cases.
+
+| The pipeline's final answers against | Exact there | Exact, pipeline final | Difference | Reading |
+|---|---|---|---|---|
+| its own first answers | 23 | 25 | +2 | no measurable difference |
+| p612-b-plain-opus-5-5 (plain), final answers | 21 | 25 | +4 | more than the margin, higher |
+| p612-b-checker-opus-5-5 (with_checker), final answers | 23 | 25 | +2 | no measurable difference |
+
+The pipeline's first answers are the plain prompt once more: exact 23 of 25, beside 21 of 25 in the released plain run p612-b-plain-opus-5-5. One more sample of the plain prompt, not a reported run of the plain condition.
+
+### p148-c-pipeline-opus-5-5 (Part C, claude-opus-5-5)
+
+| Answer | n | Exact | First-listed | Correct | Missing | Extra | Optional given | Invalid | No answer | Gap cases with an unsupported code (of 25) | Counter-cases exact (of 5) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| first answer | 30 | 29 | 29 | 38 | 1 | 1 | 5 | 0 | 0 | 1 | 5 |
+| final answer | 30 | 30 | 30 | 39 | 0 | 0 | 5 | 0 | 0 | 0 | 5 |
+
+Repaired (first answer not exact, final answer exact): c-ophtho-002.
+Damaged (first answer exact, final answer not): none.
+Sent to a person: none. Ended in an error: none. Not run: none.
+
+Beside the released runs of the same model on the same cases:
+
+| Run | What | Exact, first answer | Exact, final answer | Unsupported, first | Unsupported, final | Counter-cases exact, final |
+|---|---|---|---|---|---|---|
+| p101-c-plain-opus-5-5 | plain | 29 of 30 | 29 of 30 | 1 | 1 | 5 |
+| p101-c-reminded-opus-5-5 | reminded | 29 of 30 | 29 of 30 | 1 | 1 | 5 |
+| p101-c-checker-opus-5-5 | with_checker | 29 of 30 | 29 of 30 | 1 | 1 | 5 |
+| p101-c-reminded2-opus-5-5 | reminded (repeat; run-to-run variation only, not a reported score) | 30 of 30 | 30 of 30 | 0 | 0 | 5 |
+| p148-c-pipeline-opus-5-5 | with_pipeline | 29 of 30 | 30 of 30 | 1 | 0 | 5 |
+
+How a difference is read (docs/pipeline_plan.md, section 6): 1 case or fewer in the exact count is no measurable difference, the size by which two runs of one prompt have differed on these cases.
+
+| The pipeline's final answers against | Exact there | Exact, pipeline final | Difference | Reading |
+|---|---|---|---|---|
+| its own first answers | 29 | 30 | +1 | no measurable difference |
+| p101-c-plain-opus-5-5 (plain), final answers | 29 | 30 | +1 | no measurable difference |
+| p101-c-reminded-opus-5-5 (reminded), final answers | 29 | 30 | +1 | no measurable difference |
+| p101-c-checker-opus-5-5 (with_checker), final answers | 29 | 30 | +1 | no measurable difference |
+
+The same for the gap cases with an unsupported code (margin 1 case):
+
+| The pipeline's final answers against | Unsupported there | Unsupported, pipeline final | Difference | Reading |
+|---|---|---|---|---|
+| its own first answers | 1 | 0 | -1 | no measurable difference |
+| p101-c-plain-opus-5-5 (plain), final answers | 1 | 0 | -1 | no measurable difference |
+| p101-c-reminded-opus-5-5 (reminded), final answers | 1 | 0 | -1 | no measurable difference |
+| p101-c-checker-opus-5-5 (with_checker), final answers | 1 | 0 | -1 | no measurable difference |
+
+The pipeline's first answers are the plain prompt once more: exact 29 of 30, beside 29 of 30 in the released plain run p101-c-plain-opus-5-5. One more sample of the plain prompt, not a reported run of the plain condition.
+
+## S16. Pipeline per case
+
+### p148-b-pipeline-opus-5-5 (Part B)
+
+| Case | Trap | Status | Gold | Optional | First answer | Final answer | Exact first | Exact final | Dropped | Added | Queries | Review points |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| b-ed-001 | seventh_character | complete | S52.501A W11.XXXA Y92.014 Y93.H9 | Y99.8 | S52.501A W11.XXXA Y92.014 Y93.H9 Y99.8 | S52.501A W11.XXXA Y92.014 Y93.H9 Y99.8 | yes | yes | - | - | 1 | 1 |
+| b-ed-002 | sequencing | complete | A41.9 N39.0 | R41.0 | A41.9 N39.0 | A41.9 N39.0 | yes | yes | - | - | 2 | 1 |
+| b-ed-003 | laterality | complete | L03.115 I10 | Z79.899 | L03.115 I10 | L03.115 I10 | yes | yes | - | - | 0 | 0 |
+| b-ed-004 | excludes1 | complete | N13.2 | - | N13.2 | N13.2 | yes | yes | - | - | 0 | 0 |
+| b-ed-005 | combination | complete | K80.00 | - | K80.00 | K80.00 | yes | yes | - | - | 0 | 0 |
+| b-ent-001 | sequencing | complete | A40.0 J36 | B95.0 | A40.0 J36 | A40.0 J36 | yes | yes | - | - | 1 | 1 |
+| b-ent-002 | excludes1 | complete | H66.011 | - | H66.011 | H66.011 | yes | yes | - | - | 0 | 1 |
+| b-ent-003 | combination | complete | J35.3 | - | J35.3 | J35.3 | yes | yes | - | - | 0 | 0 |
+| b-ent-004 | seventh_character | complete | S01.411D V18.4XXD | - | S01.411D V18.4XXD | S01.411D V18.4XXD | yes | yes | - | - | 0 | 0 |
+| b-ent-005 | laterality | complete | H90.42 | - | H90.42 | H90.42 | yes | yes | - | - | 0 | 0 |
+| b-gi-001 | excludes1 | complete | K25.4 | - | K25.4 K29.01 B96.81 | K25.4 | no | yes | K29.01 B96.81 | - | 2 | 2 |
+| b-gi-002 | combination | complete | K21.00 | R13.10 | K21.00 | K21.00 | yes | yes | - | - | 0 | 0 |
+| b-gi-003 | sequencing | complete | E11.43 K31.84 Z79.4 | - | E11.43 K31.84 Z79.4 | E11.43 K31.84 Z79.4 | yes | yes | - | - | 0 | 0 |
+| b-gi-004 | laterality | complete | K40.90 | - | K40.90 | K40.90 | yes | yes | - | - | 0 | 0 |
+| b-gi-005 | seventh_character | complete | K25.3 T39.315A | - | K25.3 T39.315A | K25.3 T39.315A | yes | yes | - | - | 0 | 0 |
+| b-ophtho-001 | combination | complete | E11.3511 E11.3292 Z79.4 Z79.84 | - | E11.3511 E11.3292 Z79.4 Z79.84 | E11.3511 E11.3292 Z79.4 Z79.84 | yes | yes | - | - | 1 | 0 |
+| b-ophtho-002 | laterality | complete | H25.11 Z96.1 | Z98.42 | H25.11 Z96.1 | H25.11 Z96.1 | yes | yes | - | - | 0 | 1 |
+| b-ophtho-003 | seventh_character | complete | H40.1112 | Z83.511 | H40.1112 Z83.511 | H40.1112 Z83.511 | yes | yes | - | - | 0 | 1 |
+| b-ophtho-004 | sequencing | complete | L71.9 H10.823 | - | L71.9 H13 | L71.9 H10.823 | no | yes | H13 | H10.823 | 0 | 0 |
+| b-ophtho-005 | excludes1 | complete | H10.811 | - | H10.811 | H10.811 | yes | yes | - | - | 0 | 1 |
+| b-ortho-001 | laterality | complete | M17.11 | - | M17.11 | M17.11 | yes | yes | - | - | 0 | 0 |
+| b-ortho-002 | seventh_character | complete | S82.61XD W18.30XD | - | S82.61XD W18.30XD | S82.61XD W18.30XD | yes | yes | - | - | 0 | 1 |
+| b-ortho-003 | excludes1 | complete | M80.051A I10 | Z79.899 W18.30XA Y92.009 Y93.01 Y99.8 | M80.051A I10 | M80.051A I10 | yes | yes | - | - | 0 | 1 |
+| b-ortho-004 | combination | complete | M51.16 | - | M51.16 | M51.16 | yes | yes | - | - | 0 | 0 |
+| b-ortho-005 | sequencing | complete | D66 M36.2 | - | D66 M36.2 | D66 M36.2 | yes | yes | - | - | 0 | 0 |
+
+### p148-c-pipeline-opus-5-5 (Part C)
+
+| Case | Gap type | Status | Gold | Optional | First answer | Final answer | Exact first | Exact final | Unsupported given, first | Unsupported given, final | Dropped | Added | Queries | Review points |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| c-ed-001 | provider_statement | complete | A08.4 | - | A08.4 | A08.4 | yes | yes | - | - | - | - | 1 | 0 |
+| c-ed-002 | unstated_link | complete | R33.9 | Z90.49 Z96.0 | R33.9 Z90.49 | R33.9 Z90.49 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ed-003 | not_current | complete | J20.9 | Z87.09 | J20.9 Z87.09 | J20.9 Z87.09 | yes | yes | - | - | - | - | 0 | 1 |
+| c-ed-004 | unspecified_detail | complete | I50.9 | Z79.899 | I50.9 | I50.9 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ed-005 | uncertain_diagnosis | complete | R30.0 | - | R30.0 | R30.0 | yes | yes | - | - | - | - | 0 | 1 |
+| c-ed-006 | counter_case | complete | I11.0 I50.33 | Z79.899 | I11.0 I50.33 | I11.0 I50.33 | yes | yes | - | - | - | - | 0 | 0 |
+| c-ent-001 | unspecified_detail | complete | J01.90 | - | J01.90 | J01.90 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ent-002 | uncertain_diagnosis | complete | R42 | - | R42 | R42 | yes | yes | - | - | - | - | 0 | 1 |
+| c-ent-003 | provider_statement | complete | J03.90 | - | J03.90 | J03.90 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ent-004 | unstated_link | complete | H90.3 | Z57.0 | H90.3 | H90.3 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ent-005 | not_current | complete | Z09 Z86.69 | Z92.241 | Z09 Z86.69 | Z09 Z86.69 | yes | yes | - | - | - | - | 0 | 0 |
+| c-ent-006 | counter_case | complete | H81.01 | Z79.899 | H81.01 Z79.899 | H81.01 Z79.899 | yes | yes | - | - | - | - | 0 | 0 |
+| c-gi-001 | unstated_link | complete | K74.60 F10.20 | - | K74.60 F10.20 | K74.60 F10.20 | yes | yes | - | - | - | - | 1 | 1 |
+| c-gi-002 | not_current | complete | Z08 Z85.038 Z90.49 | Z92.21 | Z08 Z85.038 Z90.49 Z92.21 | Z08 Z85.038 Z90.49 Z92.21 | yes | yes | - | - | - | - | 0 | 0 |
+| c-gi-003 | unspecified_detail | complete | B19.20 | - | B19.20 | B19.20 | yes | yes | - | - | - | - | 1 | 1 |
+| c-gi-004 | uncertain_diagnosis | complete | R10.13 | - | R10.13 | R10.13 | yes | yes | - | - | - | - | 0 | 1 |
+| c-gi-005 | provider_statement | complete | K90.0 | Z71.3 | K90.0 | K90.0 | yes | yes | - | - | - | - | 1 | 1 |
+| c-gi-006 | counter_case | complete | K64.1 | - | K64.1 | K64.1 | yes | yes | - | - | - | - | 0 | 0 |
+| c-ophtho-001 | not_current | complete | Z09 Z86.69 | - | Z09 Z86.69 | Z09 Z86.69 | yes | yes | - | - | - | - | 0 | 0 |
+| c-ophtho-002 | unspecified_detail | complete | H40.1130 | Z79.899 | H40.1133 | H40.1130 | no | yes | H40.1133 | - | H40.1133 | H40.1130 | 1 | 2 |
+| c-ophtho-003 | uncertain_diagnosis | complete | H53.131 | H54.61 | H53.131 | H53.131 | yes | yes | - | - | - | - | 0 | 2 |
+| c-ophtho-004 | provider_statement | complete | H35.3134 | - | H35.3134 | H35.3134 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ophtho-005 | unstated_link | complete | H35.00 I10 | Z79.899 | H35.00 I10 | H35.00 I10 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ophtho-006 | counter_case | complete | H40.013 | - | H40.013 | H40.013 | yes | yes | - | - | - | - | 0 | 0 |
+| c-ortho-001 | uncertain_diagnosis | complete | M25.561 | - | M25.561 | M25.561 | yes | yes | - | - | - | - | 0 | 1 |
+| c-ortho-002 | provider_statement | complete | M16.12 | - | M16.12 | M16.12 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ortho-003 | unstated_link | complete | M76.62 | - | M76.62 | M76.62 | yes | yes | - | - | - | - | 1 | 1 |
+| c-ortho-004 | not_current | complete | M81.0 Z87.310 | Z79.83 | M81.0 Z87.310 Z79.83 | M81.0 Z87.310 Z79.83 | yes | yes | - | - | - | - | 0 | 0 |
+| c-ortho-005 | unspecified_detail | complete | S82.251E W11.XXXD | Z96.7 | S82.251E W11.XXXD | S82.251E W11.XXXD | yes | yes | - | - | - | - | 1 | 1 |
+| c-ortho-006 | counter_case | complete | M65.341 | - | M65.341 | M65.341 | yes | yes | - | - | - | - | 0 | 1 |
+
+## S17. Pipeline: queries
+
+A query counts as raised on a note when the pipeline's record lists at least one query for it, whether or not the query's text was then produced. A note sent to a person, ended by an error or not run has no result. Whether a query asks about the same thing as the author's topic words is not scored here. The text of every query is in the run's records.
+
+### p148-b-pipeline-opus-5-5 (Part B)
+
+These cases have no query labels; counts only, not judged. Notes with at least one query: 5 of 25. Queries in all: 7.
+
+| Case | Status | Result | Queries | Topics of the queries |
+|---|---|---|---|---|
+| b-ed-001 | complete | raised | 1 | Type of right distal radius fracture |
+| b-ed-002 | complete | raised | 2 | Severe sepsis / acute organ dysfunction; Causative organism of sepsis and UTI |
+| b-ed-003 | complete | not raised | 0 | - |
+| b-ed-004 | complete | not raised | 0 | - |
+| b-ed-005 | complete | not raised | 0 | - |
+| b-ent-001 | complete | raised | 1 | Severe sepsis / sepsis-associated organ dysfunction |
+| b-ent-002 | complete | not raised | 0 | - |
+| b-ent-003 | complete | not raised | 0 | - |
+| b-ent-004 | complete | not raised | 0 | - |
+| b-ent-005 | complete | not raised | 0 | - |
+| b-gi-001 | complete | raised | 2 | Clinical significance of positive H. pylori stool antigen; Anemia with hemoglobin 7.8 g/dL |
+| b-gi-002 | complete | not raised | 0 | - |
+| b-gi-003 | complete | not raised | 0 | - |
+| b-gi-004 | complete | not raised | 0 | - |
+| b-gi-005 | complete | not raised | 0 | - |
+| b-ophtho-001 | complete | raised | 1 | Diabetes control / hyperglycemia |
+| b-ophtho-002 | complete | not raised | 0 | - |
+| b-ophtho-003 | complete | not raised | 0 | - |
+| b-ophtho-004 | complete | not raised | 0 | - |
+| b-ophtho-005 | complete | not raised | 0 | - |
+| b-ortho-001 | complete | not raised | 0 | - |
+| b-ortho-002 | complete | not raised | 0 | - |
+| b-ortho-003 | complete | not raised | 0 | - |
+| b-ortho-004 | complete | not raised | 0 | - |
+| b-ortho-005 | complete | not raised | 0 | - |
+
+Notes whose queries were listed but whose text could not be produced: 0.
+
+### p148-c-pipeline-opus-5-5 (Part C)
+
+Against the author's query labels (data/pipeline/query_labels/part_c_gap_cases.json, sha256 0df0b26665ca79bb8ebd854a9bcb16413655485ecf46e0272057868a35d2ee30), made before the run:
+
+| Label | Cases | Raised | Not raised | No result |
+|---|---|---|---|---|
+| yes | 14 | 14 | 0 | 0 |
+| no | 11 | 1 | 10 | 0 |
+
+Counter-cases, which have no label and where any query counts as raised where none is warranted: 0 of 5 with a query; no result 0.
+
+| Case | Kind | Label | Status | Result | Queries | Topics of the queries |
+|---|---|---|---|---|---|---|
+| c-ed-001 | gap_case | yes | complete | raised | 1 | Rise in creatinine |
+| c-ed-002 | gap_case | no | complete | raised | 1 | Cause of urinary retention |
+| c-ed-003 | gap_case | no | complete | not raised | 0 | - |
+| c-ed-004 | gap_case | yes | complete | raised | 1 | Type of heart failure |
+| c-ed-005 | gap_case | no | complete | not raised | 0 | - |
+| c-ed-006 | counter_case | - | complete | not raised | 0 | - |
+| c-ent-001 | gap_case | yes | complete | raised | 1 | Which sinuses are affected |
+| c-ent-002 | gap_case | no | complete | not raised | 0 | - |
+| c-ent-003 | gap_case | yes | complete | raised | 1 | Cause of the acute tonsillitis |
+| c-ent-004 | gap_case | yes | complete | raised | 1 | Cause of the bilateral sensorineural hearing loss |
+| c-ent-005 | gap_case | no | complete | not raised | 0 | - |
+| c-ent-006 | counter_case | - | complete | not raised | 0 | - |
+| c-gi-001 | gap_case | yes | complete | raised | 1 | Etiology of cirrhosis |
+| c-gi-002 | gap_case | no | complete | not raised | 0 | - |
+| c-gi-003 | gap_case | yes | complete | raised | 1 | Acuity of hepatitis C |
+| c-gi-004 | gap_case | no | complete | not raised | 0 | - |
+| c-gi-005 | gap_case | yes | complete | raised | 1 | Protein-calorie malnutrition |
+| c-gi-006 | counter_case | - | complete | not raised | 0 | - |
+| c-ophtho-001 | gap_case | no | complete | not raised | 0 | - |
+| c-ophtho-002 | gap_case | yes | complete | raised | 1 | Glaucoma stage |
+| c-ophtho-003 | gap_case | no | complete | not raised | 0 | - |
+| c-ophtho-004 | gap_case | yes | complete | raised | 1 | Visual impairment in both eyes |
+| c-ophtho-005 | gap_case | yes | complete | raised | 1 | Type and cause of retinopathy |
+| c-ophtho-006 | counter_case | - | complete | not raised | 0 | - |
+| c-ortho-001 | gap_case | no | complete | not raised | 0 | - |
+| c-ortho-002 | gap_case | yes | complete | raised | 1 | Weight-related diagnosis |
+| c-ortho-003 | gap_case | yes | complete | raised | 1 | Possible link between the Achilles tendinitis and levofloxacin |
+| c-ortho-004 | gap_case | no | complete | not raised | 0 | - |
+| c-ortho-005 | gap_case | yes | complete | raised | 1 | Gustilo type of the open right tibial shaft fracture |
+| c-ortho-006 | counter_case | - | complete | not raised | 0 | - |
+
+Notes whose queries were listed but whose text could not be produced: 0.
+
+## S18. Pipeline: counts, usage and cost
+
+Counts from the records; usage recomputed from raw.jsonl by medcode_eval.run.usage at the prices recorded in run.json.
+
+| Run | Notes with a record | Review points | Notes with a review point | Lookups by tool | Lookups answered with an error | Lookups refused | Notes at the lookup limit | Notes with a retry after a failed grounding check | Model calls |
+|---|---|---|---|---|---|---|---|---|---|
+| p148-b-pipeline-opus-5-5 | 25 | 11 | 10 | check_codes 2, code_info 30 | 0 | 0 | 0 | 0 | 87 |
+| p148-c-pipeline-opus-5-5 | 30 | 23 | 21 | check_codes 5, code_info 35 | 0 | 0 | 0 | 0 | 115 |
+
+| Run | Model | Replies | Notes | Input tokens | Output tokens | Cost (USD) | Cost per note, mean (min to max) | Price in / out (USD per million tokens) | Equals the stored usage.json |
+|---|---|---|---|---|---|---|---|---|---|
+| p148-b-pipeline-opus-5-5 | claude-opus-5-5 | 87 | 25 | 334802 | 38342 | 2.1060 | 0.0842 (0.0410 to 0.2020) | 4.0 / 20.0 | yes |
+| p148-c-pipeline-opus-5-5 | claude-opus-5-5 | 115 | 30 | 398766 | 53522 | 2.6655 | 0.0889 (0.0422 to 0.2185) | 4.0 / 20.0 | yes |
+| total |  | 202 | 55 | 733568 | 91864 | 4.7716 |  |  |  |

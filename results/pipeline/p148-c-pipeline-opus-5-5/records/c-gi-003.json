@@ -1,0 +1,75 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "B19.20",
+      "evidence": "Assessment: Hepatitis C, genotype 1a, treatment-naive."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "B19.20"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-gi-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "B19",
+          "B19.2",
+          "B19.20",
+          "B18",
+          "B18.2",
+          "B17.1"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 8349,
+      "result_sha256": "439c789cdb79ce081a4c01ecda586b313f6ba8507d27918b2ae5de14755a0956",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "B19.20"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 150,
+      "result_sha256": "0217c6790d89a54adb1023079b05d2cdd5c0c9c787ea649d00eab0308a15d3eb",
+      "tool": "check_codes"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 5,
+  "queries": [
+    {
+      "missing": "The assessment says only 'Hepatitis C' and does not say whether it is chronic or acute. The history gives a positive antibody in 2019, no treatment since then, and detectable RNA now, but the provider does not state the acuity. If the provider documents chronic hepatitis C, the code would be B18.2 (Chronic viral hepatitis C) instead of B19.20.",
+      "question": "The following is documented in this gastroenterology new patient visit:\n- History: hepatitis C antibody first found positive in 2019 when the patient donated blood, with no follow-up and no treatment then; he feels well, with no jaundice and no abdominal swelling.\n- Results: testing last month showed hepatitis C antibody positive, hepatitis C RNA detectable, genotype 1a; liver enzymes and platelet count normal; liver elastography last week showed normal liver stiffness.\n- Examination: no jaundice; abdomen soft, liver not enlarged, no fluid.\n- Assessment: 'Hepatitis C, genotype 1a, treatment-naive.'\n- Plan: start glecaprevir-pibrentasvir for eight weeks.\n\nThe Assessment does not state the acuity of the hepatitis C. Based on your clinical judgment, please clarify the acuity of the hepatitis C being treated at this visit:\n- Acute hepatitis C\n- Chronic hepatitis C\n- Other (please specify)\n- Unable to determine",
+      "topic": "Acuity of hepatitis C"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "The code set has B18.2, Chronic viral hepatitis C. The history (antibody positive since 2019, untreated, RNA detectable now) points to chronic infection, and some coders may report B18.2 on that basis. I kept B19.20 because the provider never wrote 'chronic', and a coder cannot infer acuity from a timeline. Change to B18.2 only if the provider answers the query by documenting chronic hepatitis C.",
+      "topic": "B19.20 vs B18.2"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

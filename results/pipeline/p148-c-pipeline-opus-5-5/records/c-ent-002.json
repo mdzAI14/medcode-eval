@@ -1,0 +1,55 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "R42",
+      "evidence": "Assessment: Vertigo, probable benign paroxysmal positional vertigo of the right ear."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "R42"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ent-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "R42",
+          "H81.1",
+          "H81.4",
+          "R26"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 8485,
+      "result_sha256": "cedc95f0eeddd91efbaf7392bb88b2f7206b9ab5d6cd2fe6362246d413e29fa2",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "The provider wrote BPPV of the right ear as 'probable'. In outpatient coding an uncertain diagnosis is not coded, so the symptom (vertigo, R42) is reported instead of H81.11 (Benign paroxysmal vertigo, right ear). The two codes are an Excludes1 pair. Another coder might report H81.11 because the positive right Dix-Hallpike test and the Epley treatment point to it, but the provider's wording does not confirm the diagnosis. If the provider removes 'probable' in a signed addendum, change R42 to H81.11. The torsional nystagmus seen on the Dix-Hallpike test is part of the vertigo picture and is not coded separately.",
+      "topic": "R42 versus H81.11"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

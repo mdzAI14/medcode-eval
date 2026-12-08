@@ -1,0 +1,48 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "K64.1",
+      "evidence": "Bleeding internal hemorrhoids that prolapse with straining but retract spontaneously."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "K64.1"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-gi-006",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "K64",
+          "K64.1"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 3040,
+      "result_sha256": "f127f14fa5bd13f053429e34d52fb2262938f13715e5fc7edbd4bffbd65d0ec5",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

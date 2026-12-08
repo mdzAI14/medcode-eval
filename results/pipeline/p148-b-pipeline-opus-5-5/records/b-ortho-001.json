@@ -1,0 +1,49 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "M17.11",
+      "evidence": "Diagnosis: Primary osteoarthritis of the right knee."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "M17.11"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ortho-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "M17",
+          "M17.11",
+          "M17.1"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 5059,
+      "result_sha256": "27aa138bdc68b79a4d3c5c942e6eff6e63be2ae743879dc7b8f0812ca98a7e36",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

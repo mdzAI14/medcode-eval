@@ -1,0 +1,98 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "S52.501A",
+      "evidence": "Closed displaced fracture of the distal radius, right wrist, after a fall from a ladder."
+    },
+    {
+      "code": "W11.XXXA",
+      "evidence": "he fell from a ladder, approximately 8 feet, onto the home's concrete driveway"
+    },
+    {
+      "code": "Y92.014",
+      "evidence": "he fell from a ladder, approximately 8 feet, onto the home's concrete driveway"
+    },
+    {
+      "code": "Y93.H9",
+      "evidence": "painting the outside of his own single-family home"
+    },
+    {
+      "code": "Y99.8",
+      "evidence": "painting the outside of his own single-family home"
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "S52.501A",
+    "W11.XXXA",
+    "Y92.014",
+    "Y93.H9",
+    "Y99.8"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ed-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "S52",
+          "S52.5",
+          "S52.50",
+          "W11",
+          "Y92.01",
+          "Y93.H",
+          "Y99"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 22668,
+      "result_sha256": "ee66b6f99c869f7eddecfaf635d5d6355557cdb86cd200b7ac39da19d6746307",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "S52.501A",
+          "S52.59",
+          "Y93.E"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 11953,
+      "result_sha256": "643ee55f7bbe2e91b665913c470fcaa78b78a528dc29f0d2766e87ee74adcff4",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 5,
+  "queries": [
+    {
+      "missing": "The note says only that the fracture is closed and displaced. It does not name a fracture pattern (Colles', Smith's, Barton's, radial styloid, or other extraarticular or intraarticular). Category S52.5 has more specific codes for each of these patterns.",
+      "question": "The following is documented for this encounter:\n- History of present illness: 29-year-old male who fell approximately 8 feet from a ladder onto a concrete driveway, landing on his right arm, with immediate pain and swelling of the right wrist.\n- Examination: right wrist deformity with tenderness over the distal radius; no open wound.\n- Imaging: X-ray of the right wrist shows a closed, displaced fracture of the distal radius; no ulnar fracture, no carpal fracture, no dislocation.\n- Emergency department course: closed reduction performed and splint placed.\n- Impression: closed displaced fracture of the distal radius, right wrist, after a fall from a ladder.\n\nThe documentation describes the fracture as closed and displaced but does not state its type or pattern. Based on your clinical judgment, please clarify the type of the right distal radius fracture:\n- Colles' fracture\n- Extraarticular fracture of the distal radius, other than Colles' or Smith's\n- Intraarticular fracture of the distal radius, other than radial styloid\n- Radial styloid fracture\n- Smith's fracture\n- Other (please specify)\n- Unable to determine\n\nPlease document your response in the medical record.",
+      "topic": "Type of right distal radius fracture"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "I kept Y99.8 because the patient was painting his own home. The note does not say directly that the work was unpaid, so if a coder reads it as leisure or non-work it may be worth confirming.",
+      "topic": "Y99.8 status"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

@@ -9,9 +9,11 @@ No person acts between the steps; a person signs off on the record at the
 end. It is the run condition `with_pipeline`, beside `plain`, `reminded`
 and `with_checker`.
 
-No run of the pipeline is reported yet. This page describes what the code
-does; the tests run it against a scripted stand-in, not a model. What is
-fixed before its one run on the test cases is in `docs/pipeline_plan.md`.
+The pipeline was run once on the 55 test cases, on 2026-12-08. The run is
+stored under `results/pipeline/` and reported in the README and in
+`results/RESULTS.md`, sections S14 to S18. What was fixed before that run
+is in `docs/pipeline_plan.md`. This page describes what the code does; the
+tests run it against a scripted stand-in, not a model.
 
 ## The steps
 
@@ -140,8 +142,9 @@ part makes from `answers.jsonl` and the `usage.json` of
   case; the queries against the author's labels
   (`data/pipeline/query_labels/`); counts, usage and cost.
 
-Until a run is stored there, `results/` holds nothing of the pipeline, and
-`RESULTS.md` and `results.json` are what they are without it.
+The one run on the test cases is stored there in two folders,
+`p148-b-pipeline-opus-5-5` (the Part B cases) and
+`p148-c-pipeline-opus-5-5` (the Part C cases).
 
 ## Limits
 

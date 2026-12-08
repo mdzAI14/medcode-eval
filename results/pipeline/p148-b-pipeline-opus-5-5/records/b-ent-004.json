@@ -1,0 +1,56 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "S01.411D",
+      "evidence": "Diagnosis: Healing laceration of the right cheek, follow-up visit."
+    },
+    {
+      "code": "V18.4XXD",
+      "evidence": "he fell from a bicycle he was riding on a street"
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "S01.411D",
+    "V18.4XXD"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ent-004",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "S01",
+          "S01.41",
+          "S01.411D",
+          "V18",
+          "V18.4XXD"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 13271,
+      "result_sha256": "91f69c80167a53a5d37c9e6ba5ae9e929f4961f7c50b159442659d1da5849cc4",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

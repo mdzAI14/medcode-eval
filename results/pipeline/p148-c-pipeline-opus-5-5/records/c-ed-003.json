@@ -1,0 +1,61 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "J20.9",
+      "evidence": "Diagnosis: Acute bronchitis."
+    },
+    {
+      "code": "Z87.09",
+      "evidence": "He had asthma as a child and has had no symptoms and used no inhalers since age 12."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "J20.9",
+    "Z87.09"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ed-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "J20",
+          "Z87.0",
+          "Z87.09",
+          "J20.9",
+          "J45"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 12319,
+      "result_sha256": "97dbc93a0020f5a2a1c87b4ab929b1fbea7221fc5a156c1b60b3d5d6026ceb63",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "I kept Z87.09. The note says the asthma ended at age 12, with no symptoms or inhalers since, so it is history and not current asthma (J45). The official guidelines allow personal history codes on any record whatever the reason for the visit. However, the provider does not link this history to today's care: the wheeze and albuterol come under the acute bronchitis diagnosis. A coder who reports history codes only when they affect care at the visit could drop Z87.09.",
+      "topic": "Z87.09 for childhood asthma"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

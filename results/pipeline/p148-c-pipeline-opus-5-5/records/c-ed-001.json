@@ -1,0 +1,57 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "A08.4",
+      "evidence": "Diagnosis: Viral gastroenteritis."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "A08.4"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ed-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "A08",
+          "A08.3",
+          "A08.4",
+          "A08.39"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 5464,
+      "result_sha256": "a404a5c626bcb161f9ac790cb112e86351386309f443053967ad6a4cc7ee9c61",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "Creatinine is 1.6 mg/dL now and was 0.9 mg/dL three months ago. The note does not say whether this result is clinically significant or what condition, if any, it shows (for example acute kidney injury).",
+      "question": "The following facts are recorded in this emergency department note:\n- Laboratory results: creatinine 1.6 mg/dL. The last result on file, three months ago, was 0.9 mg/dL.\n- Laboratory results: sodium 138 mmol/L, potassium 4.0 mmol/L, bicarbonate 22 mmol/L.\n- History: two days of vomiting and watery diarrhea. He is drinking fluids and keeping most of them down. No medical problems and no regular medicines.\n- Examination: mucous membranes moist. Blood pressure 122/76, heart rate 88.\n- Emergency department course: he drank fluids without vomiting. No signs of dehydration.\n- Diagnosis: viral gastroenteritis. The creatinine result is not addressed.\n\nBased on your clinical judgment, can you clarify the clinical significance of the creatinine result, if any? For example:\n- Acute kidney injury\n- Elevated creatinine without a further diagnosis\n- Not clinically significant\n- Other (please specify)\n- Unable to determine\n\nPlease document your response in the medical record.",
+      "topic": "Rise in creatinine"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

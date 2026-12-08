@@ -1,0 +1,54 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "R30.0",
+      "evidence": "Diagnosis: Dysuria. Suspected urinary tract infection."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "R30.0"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ed-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "R30",
+          "R30.0",
+          "R82.9"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 8609,
+      "result_sha256": "8e911bde42ccf2e8ce675deee0de255286cccb956646c9c33230ce80fd6c7618",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "The nurse recorded a positive leukocyte esterase and a positive nitrite. The provider did not list these findings in the diagnosis or say they were clinically significant, so no abnormal urine finding code from R82 was added. The suspected urinary tract infection is an uncertain diagnosis, so it is not coded, and dysuria (R30.0) is reported as the symptom. A coder who reads the treatment decision as the provider relying on the dipstick might add an R82 finding code. Without a provider statement, it stays out.",
+      "topic": "Urine dipstick findings not coded"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

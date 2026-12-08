@@ -1,0 +1,88 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H35.3134",
+      "evidence": "Nonexudative age-related macular degeneration, both eyes, advanced atrophic with subfoveal involvement."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H35.3134"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ophtho-004",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H35.3134",
+          "H35.31",
+          "H35",
+          "H54.2",
+          "H54"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 11001,
+      "result_sha256": "b95877e96c2249baff5f7c3d137e34eec0b80e6530d837336a6e29eccd68ea06",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "H54.2X",
+          "H35.3",
+          "H54.8",
+          "H54.2X11"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 8399,
+      "result_sha256": "6d100e61c3457caed529b631ac5e3d26c2a88a03e46006667b1fe755fb897035",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "H35.3134"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 154,
+      "result_sha256": "260a7b01ad4506d31dcf328e126e1f829464b7837d99dfe4ca4af1707129cb28",
+      "tool": "check_codes"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 6,
+  "queries": [
+    {
+      "missing": "The ophthalmic technician recorded best corrected acuity of 20/200 in each eye, and the history says she reads with a hand magnifier. The provider's assessment does not state any diagnosis of low vision or visual impairment, or its category in each eye. A low vision code (H54.-) needs that statement from the provider.",
+      "question": "Clinical facts in the note:\n- Visual acuity (measured and recorded by the ophthalmic technician): best corrected acuity is 20/200 in the right eye and 20/200 in the left eye.\n- History: the patient 'reads with a hand magnifier.'\n- Examination: dilated fundus examination shows geographic atrophy involving the center of the fovea in both eyes. Optical coherence tomography shows atrophy of the outer retina under the fovea in both eyes.\n- Assessment: 'Nonexudative age-related macular degeneration, both eyes, advanced atrophic with subfoveal involvement.' The assessment does not address the patient's visual function.\n\nBased on your clinical judgment, can you clarify whether this patient has a diagnosis related to her visual function? Please choose one of the following:\n- Low vision / visual impairment of both eyes (please state the category of visual impairment in the right eye and in the left eye)\n- No diagnosis of low vision or visual impairment\n- Other (please specify)\n- Unable to determine\n\nPlease document your response in the medical record.",
+      "topic": "Visual impairment in both eyes"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "I did not add H54.2X11 (low vision, category 1 in both eyes). The acuity (20/200 in each eye) was measured and recorded by the technician, and the provider never diagnoses low vision. Visual acuity is not one of the items a coder may take from another clinician's documentation. If the provider confirms the impairment, add H54.2X11 after H35.3134, which follows the code-first note at H54. Note that 20/200 also meets the U.S. definition of legal blindness (H54.8), but H54.8 has an Excludes1 note against legal blindness coded with a specified impairment level (H54.0-H54.7). So only one of the two would be reported.",
+      "topic": "Low vision code not added"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

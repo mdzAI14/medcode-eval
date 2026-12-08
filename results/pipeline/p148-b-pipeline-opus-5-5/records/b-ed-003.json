@@ -1,0 +1,55 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "L03.115",
+      "evidence": "Diagnosis: Cellulitis of the right lower extremity."
+    },
+    {
+      "code": "I10",
+      "evidence": "Plan: Hydrochlorothiazide continued for hypertension."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "L03.115",
+    "I10"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ed-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "L03",
+          "L03.11",
+          "L03.115",
+          "I10"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 9703,
+      "result_sha256": "c2f29390139ee1f4c3a508784c392aaa81cbf742d4ada15d61df191ccbc4f242",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "M65.341",
+      "evidence": "Assisted with a corticosteroid injection into the tendon sheath of the right ring finger."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "M65.341"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ortho-006",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "M65",
+          "M65.3",
+          "M65.34",
+          "M65.341"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 7393,
+      "result_sha256": "4f963035514a6e5c38872c40211b1c3aa36a86d0c016310275b22bbab4207133",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "The provider's note says 'Trigger finger of the ring finger' but never says which hand. Only the clinic nurse's entry from the same visit says 'right ring finger'. The guidelines (I.B.14) let laterality come from a clinician other than the provider, and nothing in the provider's note conflicts with it, so M65.341 (right ring finger) is kept. A coder who uses only the provider's documentation would report M65.349 (unspecified ring finger) or query the provider for the side.",
+      "topic": "Laterality taken from the nurse's entry"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

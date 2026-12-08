@@ -1,0 +1,62 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "M16.12",
+      "evidence": "Assessment: Primary osteoarthritis of the left hip."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "M16.12"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ortho-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "M16",
+          "M16.1",
+          "M16.12",
+          "Z68.41"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 6948,
+      "result_sha256": "3ae9e352d29809bbcf028fe12b52196f5db77d72d5c1af0f4771cc6fef067c0a",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The medical assistant recorded a BMI of 41.2 (height 160 cm, weight 105.5 kg), and the patient is being prepared for a total hip arthroplasty. The provider does not document a weight-related diagnosis such as obesity or severe obesity, or say whether one affects care at this visit.",
+      "question": "Clinical facts in this note: (1) Vital signs, recorded by the medical assistant: height 160 cm, weight 105.5 kg, body mass index 41.2. (2) History: 'No other medical problems.' (3) Assessment: 'Primary osteoarthritis of the left hip' is the only diagnosis. (4) Plan: total hip arthroplasty discussed, the patient wishes to proceed, and a preoperative medical evaluation was requested. Based on your clinical judgment, can you clarify whether a weight-related diagnosis applies to this patient at this visit? Choices: (a) No weight-related diagnosis that is clinically pertinent to this visit; (b) Obesity; (c) Severe obesity; (d) Other (please specify); (e) Unable to determine. If you document a weight-related diagnosis, please also state whether it was considered in the evaluation or plan at this visit, and how.",
+      "topic": "Weight-related diagnosis"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "I did not add Z68.41 (BMI 40.0-44.9, adult). The BMI comes only from the medical assistant's vital signs, and the provider gives no related weight diagnosis. A BMI code needs a provider-documented weight diagnosis that goes with it. If the provider answers the query with such a diagnosis, add that diagnosis code and Z68.41.",
+      "topic": "BMI code not added"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

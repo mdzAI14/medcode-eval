@@ -1,0 +1,61 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "K90.0",
+      "evidence": "Assessment: Celiac disease, well controlled on a gluten-free diet."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "K90.0"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-gi-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "K90",
+          "K90.0",
+          "E44"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 4226,
+      "result_sha256": "4306597f38c26f44796b76244c1cc9c840cf018bcd05a4fa52e45f0b2b0903ed",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The registered dietitian documents 'moderate protein-calorie malnutrition' and reports intake of about half of usual for three months. The gastroenterologist's assessment does not mention malnutrition, and that note says blood count and iron studies are normal. Please state whether you agree with the dietitian's diagnosis and how severe it is, or whether it does not apply. If it does apply, please also state whether it is related to the celiac disease.",
+      "question": "Clinical facts from this visit:\n- Dietitian's note: 'She reports eating about half of her usual intake for the past three months.'\n- Dietitian's note: 'Nutrition diagnosis: moderate protein-calorie malnutrition.'\n- Dietitian's note (plan): 'an oral nutrition supplement twice a day. Diet review in six weeks.'\n- History: celiac disease diagnosed by biopsy two years ago; 'She keeps a strict gluten-free diet. No diarrhea, no abdominal pain and no bloating.'\n- Results: 'Tissue transglutaminase antibody is now in the normal range. Blood count and iron studies normal.'\n- Assessment: 'Celiac disease, well controlled on a gluten-free diet.' Malnutrition is not mentioned in the Assessment.\n\nBased on your clinical judgment, please document which of the following applies to this patient:\n- Moderate protein-calorie malnutrition\n- No protein-calorie malnutrition\n- Other (please specify, including a different severity if applicable)\n- Unable to determine\n\nIf you document protein-calorie malnutrition, please also state its relationship to the celiac disease:\n- Not related to the celiac disease\n- Related to the celiac disease\n- Other (please specify)\n- Unable to determine",
+      "topic": "Protein-calorie malnutrition"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "E44.0 (Moderate protein-calorie malnutrition) was not added. Only the dietitian makes this diagnosis. The guidelines let codes such as BMI be taken from a dietitian's note, but the malnutrition diagnosis itself has to come from the provider, and the provider's assessment says only well-controlled celiac disease. If the provider confirms it, add E44.0. Also check the Excludes1 note at E40-E46 ('intestinal malabsorption (K90.-)'): if the provider links the malnutrition to the celiac disease, decide whether to report one code or both.",
+      "topic": "Malnutrition not added (E44.0)"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

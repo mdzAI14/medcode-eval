@@ -1,0 +1,63 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "M76.62",
+      "evidence": "Achilles tendinitis, left."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "M76.62"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ortho-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "M76",
+          "M76.6",
+          "M76.62",
+          "M76.8",
+          "M76.89"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 8865,
+      "result_sha256": "708bf2274c88e2215862dc56ae82e404850240b938ed954309c7813b19b6c038",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The note says the patient finished a ten-day course of levofloxacin six days ago and that there was no injury or change in activity. The assessment does not say whether the provider thinks the left Achilles tendinitis is an adverse effect of levofloxacin. If the provider states that link, an adverse-effect code for the drug would follow M76.62. If the provider does not, M76.62 stays as the only code.",
+      "question": "The following facts are documented in this orthopedic new patient note:\n- History: the patient finished a ten-day course of levofloxacin six days ago, prescribed by his primary care physician.\n- History: he takes no other medicines and has no chronic medical problems.\n- History: he has had one week of pain and swelling at the back of the left ankle, with no injury, no fall and no change in his activity.\n- Examination: the left Achilles tendon is thickened and tender about 4 cm above the heel, and the right Achilles tendon is normal.\n- Imaging: ultrasound of the left Achilles tendon shows thickening of the tendon without a tear.\n- Assessment: Achilles tendinitis, left.\n\nBased on your clinical judgment, can you clarify whether the left Achilles tendinitis is related to the levofloxacin? Please document your response in the medical record.\n- Achilles tendinitis, left, due to levofloxacin\n- Achilles tendinitis, left, not related to levofloxacin\n- Other (please specify)\n- Unable to determine",
+      "topic": "Possible link between the Achilles tendinitis and levofloxacin"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "Levofloxacin is a known cause of Achilles tendinopathy, and the timing fits. Another coder might add an adverse-effect code (T36.8X5A, adverse effect of other systemic antibiotics, initial encounter, by memory only; I did not look it up). The provider only records the drug in the history and does not connect it to the diagnosis, so I did not add it. A query is open. If the provider confirms the drug caused the tendinitis, add the adverse-effect code after M76.62, check the exact code in the Table of Drugs, and look the code up.",
+      "topic": "No adverse-effect code added for levofloxacin"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

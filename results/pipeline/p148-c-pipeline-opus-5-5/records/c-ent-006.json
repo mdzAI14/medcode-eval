@@ -1,0 +1,68 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H81.01",
+      "evidence": "Meniere's disease of the right ear, well controlled on current treatment."
+    },
+    {
+      "code": "Z79.899",
+      "evidence": "He keeps a low-salt diet and takes hydrochlorothiazide with triamterene every day."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H81.01",
+    "Z79.899"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ent-006",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H81",
+          "H81.0",
+          "H81.01",
+          "Z79",
+          "Z79.89",
+          "Z79.899"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 10861,
+      "result_sha256": "f270141d35e892852ccc00ba88dbe188eb47558832feb38616c4300367b5025f",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "Z79.8"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 2314,
+      "result_sha256": "8946aa03d2b70eed2eb6a4667dbb8dac268c83ee0828e49a7da8237cb2e49def",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H35.00",
+      "evidence": "1. Retinopathy, both eyes."
+    },
+    {
+      "code": "I10",
+      "evidence": "2. Hypertension. Blood pressure high today."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H35.00",
+    "I10"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ophtho-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H35",
+          "H35.0",
+          "H35.00",
+          "H35.03",
+          "I10",
+          "H35.6"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 11689,
+      "result_sha256": "90ca074c8a39f6a5f84fc05a12c30a4d85b36e126ed4b049f8efb3788f182b80",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The assessment says only 'Retinopathy, both eyes'. It does not name the type or say whether it is caused by the patient's hypertension. The exam found narrowed arterioles, AV nicking, flame-shaped hemorrhages and cotton wool spots in a man with hypertension and no diabetes. If the provider documents that this is hypertensive retinopathy of both eyes, H35.033 (Hypertensive retinopathy, bilateral) would replace H35.00.",
+      "question": "The following facts are documented in this eye clinic follow-up note:\n- History: 58-year-old man seen for follow-up of retinopathy of both eyes, first found at an eye examination one year ago.\n- History: hypertension for ten years, takes lisinopril every day.\n- History: no diabetes; no other eye disease and no other medical problems; no change in vision and no headache.\n- Examination: blood pressure measured by the technician today 168/98.\n- Examination: dilated fundus examination of both eyes shows narrowed arterioles, arteriovenous nicking, scattered flame-shaped hemorrhages and several cotton wool spots; optic discs flat with sharp margins.\n- Assessment: 1. Retinopathy, both eyes. 2. Hypertension. Blood pressure high today.\n\nBased on your clinical judgment, can you please clarify the type and cause of the retinopathy of both eyes documented in the Assessment?\n- Hypertensive retinopathy, both eyes\n- Retinopathy, both eyes, not caused by hypertension\n- Other (please specify)\n- Unable to determine",
+      "topic": "Type and cause of retinopathy"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "The exam findings and history point toward hypertensive retinopathy, but the provider never links the retinopathy to the hypertension or calls it hypertensive. So H35.00 (Unspecified background retinopathy) is kept and a query is raised. Another coder might report H35.033 from the findings. That should wait for the provider's answer, or for a check that an Alphabetic Index 'with' link applies to retinopathy and hypertension. If the Index does make that link, H35.033 would replace H35.00.",
+      "topic": "H35.00 kept instead of H35.033"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

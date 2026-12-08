@@ -1,0 +1,69 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "Z09",
+      "evidence": "Sudden hearing loss of the left ear in March, resolved after completed treatment. Hearing normal today."
+    },
+    {
+      "code": "Z86.69",
+      "evidence": "In March of this year she had sudden hearing loss of the left ear."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "Z09",
+    "Z86.69"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ent-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "Z09",
+          "Z86.69",
+          "Z86.6",
+          "Z86",
+          "Z87"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 10016,
+      "result_sha256": "3fadd53a9b35579da5b49735f259e095e3a25466503764e36e1bad9bc8cd4c70",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "Z87.8",
+          "Z01.1",
+          "Z08"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 6329,
+      "result_sha256": "e7e3d0981246f3ee4509c58b73e8304fdfaeb3eda55ee90bf50b90abc2340c40",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

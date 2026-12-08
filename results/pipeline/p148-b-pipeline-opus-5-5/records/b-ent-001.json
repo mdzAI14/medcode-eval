@@ -1,0 +1,68 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "A40.0",
+      "evidence": "Sepsis due to Streptococcus pyogenes, originating from a right peritonsillar abscess."
+    },
+    {
+      "code": "J36",
+      "evidence": "CT of the neck with contrast confirms a right peritonsillar abscess without extension into the deep neck spaces."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "A40.0",
+    "J36"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ent-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "A40",
+          "J36",
+          "R65.2",
+          "B95.0",
+          "A40.0"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 10322,
+      "result_sha256": "7a0cb2ba8cea5d746d4b7dcb53426ee82bd6c1df34eac8fa656f62190359dee3",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "BP 88/56, HR 124 and lactate 3.2 mmol/L are recorded, and she was given IV fluids. The provider documents only 'sepsis' and does not say whether there was acute organ dysfunction (hypotension or hypoperfusion due to sepsis), severe sepsis or septic shock. That statement is needed before R65.20 or R65.21 can be considered.",
+      "question": "This patient's record documents the following:\n- Vital signs: blood pressure 88/56, heart rate 124, respiratory rate 24, temperature 39.1\u00b0C.\n- Laboratory: lactate 3.2 mmol/L, white blood cell count 19.8 x 10^9/L, and blood cultures that grew Streptococcus pyogenes.\n- Hospital course: the patient received intravenous antibiotics and fluids.\n- Diagnosis: sepsis due to Streptococcus pyogenes, originating from a right peritonsillar abscess.\n\nBased on your clinical judgment, can you clarify whether this patient's sepsis was associated with acute organ dysfunction? Please document your response in the medical record. Options:\n- Sepsis without acute organ dysfunction\n- Septic shock\n- Severe sepsis with acute organ dysfunction (hypotension and/or hypoperfusion due to sepsis)\n- Other (please specify)\n- Unable to determine",
+      "topic": "Severe sepsis / sepsis-associated organ dysfunction"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "J36 says to use an additional code (B95-B97) to identify the infectious agent. The provider names Streptococcus pyogenes as the cause of the sepsis and the abscess as its source. The organism came from blood cultures, and no abscess culture is documented. I did not add B95.0 because the note does not directly name the organism of the abscess. Another coder could reasonably read the provider's link as enough and add B95.0 after J36.",
+      "topic": "B95.0 for the peritonsillar abscess"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

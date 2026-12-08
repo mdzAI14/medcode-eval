@@ -1,0 +1,62 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "S82.61XD",
+      "evidence": "Healing fracture of the lateral malleolus, right ankle, follow-up visit."
+    },
+    {
+      "code": "W18.30XD",
+      "evidence": "fell from standing height while walking at her house 6 weeks ago"
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "S82.61XD",
+    "W18.30XD"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ortho-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "S82.61XD",
+          "S82",
+          "S82.6",
+          "W18.30XD",
+          "W18.3",
+          "W18"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 18085,
+      "result_sha256": "be56ec107eb18c6e14468558da2e837103bfcb53167d100323a2db57d569d3c1",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "The note does not say whether the fracture is displaced or nondisplaced. S82.61XD (displaced) is kept because the S82 category note says to code a fracture not described either way as displaced, and the closed reduction fits a displaced fracture. If the outside ED records show a nondisplaced fracture, the code would be S82.64XD.",
+      "topic": "Displaced vs nondisplaced lateral malleolus fracture"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

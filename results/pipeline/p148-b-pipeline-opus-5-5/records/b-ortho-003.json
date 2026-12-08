@@ -1,0 +1,63 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "M80.051A",
+      "evidence": "Pathological fracture of the right femoral neck due to age-related osteoporosis."
+    },
+    {
+      "code": "I10",
+      "evidence": "Amlodipine continued for hypertension."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "M80.051A",
+    "I10"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ortho-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "M80",
+          "M80.0",
+          "M80.05",
+          "M80.051A",
+          "I10",
+          "W18.3",
+          "W19"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 17683,
+      "result_sha256": "d22df84a36b6c16eb71d36b9e20683d14cb71f4334ac94e6c4ca7bab0ffc4a93",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "No fall code (W18.3- or W19) was added, and no place or activity code either. Chapter 13 says to add an external cause code only 'if applicable, to identify the cause' of the condition. The provider wrote that the fracture 'is due to osteoporosis. It is not due to the fall.' So the fall is not documented as the cause. Another coder might add a code for the fall at home anyway. If your facility's policy is to report the fall as context, look up W18.30- and its 7th character.",
+      "topic": "External cause code for the fall"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

@@ -18,6 +18,16 @@ run wrote. Each run was made once.
   differ. Which run is reported and which is the repeat was fixed
   before either was made. It is scored on the same gold and
   checked like the reported runs.
+- pipeline/: the reported runs of the pipeline (docs/pipeline.md),
+  one folder for the Part B cases and one for the Part C cases.
+  Each holds the run settings (run.json), the text of the model's
+  replies (raw.jsonl), one record per note (records/), the first
+  and the final answers as read from the records (answers.jsonl),
+  the scores (score.json, score.md) and a usage summary
+  (usage.json). A record holds the final codes with the passage
+  of the note each rests on, what was dropped and why, the
+  lookups, and every provider query in full. What was fixed
+  before these runs is in docs/pipeline_plan.md.
 - review/part_b/: runs that are not reported results. They were
   made while the Part B cases were being written, as a second look
   at the gold codes, on the gold as it stood on the day of each

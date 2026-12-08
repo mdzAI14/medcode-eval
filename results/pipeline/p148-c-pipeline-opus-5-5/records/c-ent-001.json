@@ -1,0 +1,62 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "J01.90",
+      "evidence": "Assessment: Acute sinusitis."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "J01.90"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ent-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "J01",
+          "J01.9",
+          "J01.90",
+          "J01.8"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 8787,
+      "result_sha256": "078b139bf0c36b366dfdb76d792df8c76f90a365a6b98a00eec23c55cd5a6840",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 4,
+  "queries": [
+    {
+      "missing": "The assessment says only 'Acute sinusitis' and does not name a sinus. The exam found tenderness to percussion over both cheeks, but the provider does not say whether this is acute maxillary sinusitis (J01.0-) or another site. Category J01 has codes for each site (maxillary, frontal, ethmoidal, sphenoidal, pansinusitis), so the provider would need to state the site before a more specific code could be used.",
+      "question": "The note records the following clinical facts. History: ten days of nasal congestion, thick yellow-green nasal discharge and facial pressure, with improvement after a cold and then worsening over the last four days. Exam: tenderness to percussion over both cheeks and purulent discharge in both nasal passages. Assessment: 'Acute sinusitis', with no sinus named. Based on your clinical judgment, can you clarify which sinus or sinuses are affected in this acute sinusitis? Please document your response in the medical record. Options: acute maxillary sinusitis; acute sinusitis involving more than one sinus (please specify which sinuses); other (please specify); unable to determine.",
+      "topic": "Which sinuses are affected"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "I kept the unspecified-site code J01.90. I did not use J01.0- (acute maxillary sinusitis) because the provider never says 'maxillary'. Cheek tenderness alone does not let the coder assign a site. Change to J01.0- only if the provider answers the query. J01.91 (acute recurrent) does not apply because the note says this is her first episode.",
+      "topic": "Site not taken from exam findings"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

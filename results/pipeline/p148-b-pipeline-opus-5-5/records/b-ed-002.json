@@ -1,0 +1,84 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "A41.9",
+      "evidence": "Sepsis due to urinary tract infection."
+    },
+    {
+      "code": "N39.0",
+      "evidence": "Urinary tract infection."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "A41.9",
+    "N39.0"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ed-002",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "A41",
+          "N39",
+          "R65.2",
+          "A41.5",
+          "R41.0"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 13558,
+      "result_sha256": "21db7d4baa45a307892e9670c675318147f22616b192b056bc479fc62a4fdef0",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "A41.8"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 2269,
+      "result_sha256": "942e817d51c8422739e1586fc3118d488a61abaa64eacf53b99b728e37408810",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 5,
+  "queries": [
+    {
+      "missing": "The note shows new confusion, blood pressure 96/58 and lactate 3.1 mmol/L, but the provider does not say whether any acute organ dysfunction (such as septic or metabolic encephalopathy or hypotension) is due to the sepsis, or whether severe sepsis or septic shock is present. That would decide R65.20 or R65.21 and any code for the organ dysfunction.",
+      "question": "The following findings are recorded in this emergency department note:\n- History: 71-year-old male with 2 days of fever, burning with urination and new confusion.\n- Vital signs: temperature 39.0 C, heart rate 118, blood pressure 96/58, respiratory rate 22.\n- Results: lactate 3.1 mmol/L.\n- Diagnoses: sepsis due to urinary tract infection.\n\nBased on your clinical judgment, can you clarify whether the sepsis is associated with any acute organ dysfunction? Please choose one:\n- Sepsis due to urinary tract infection with acute organ dysfunction (please specify the organ dysfunction(s) and their relationship to the sepsis)\n- Sepsis due to urinary tract infection without acute organ dysfunction\n- Other (please specify)\n- Unable to determine",
+      "topic": "Severe sepsis / acute organ dysfunction"
+    },
+    {
+      "missing": "The urine and blood cultures are still pending and no organism is named. If one is identified later, it would allow a more specific sepsis code (for example A41.51 or A41.81) instead of A41.9.",
+      "question": "The following findings are recorded in this emergency department note:\n- Results: urinalysis with pyuria and positive nitrite; urine culture sent, pending; two sets of blood cultures drawn, pending.\n- Diagnoses: sepsis due to urinary tract infection; urinary tract infection.\n\nNo causative organism is documented for the sepsis or the urinary tract infection. Based on your clinical judgment and any culture results now available, can you document the causative organism of the sepsis and of the urinary tract infection, if known? If an organism cannot be identified, please document 'unable to determine'.",
+      "topic": "Causative organism of sepsis and UTI"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "R41.0 (Confusion NOS) was not added. The provider gave no separate diagnosis for the new confusion, and it may be part of the septic presentation or an organ dysfunction still to be confirmed by the query. Another coder could add R41.0. If the provider confirms septic encephalopathy, report R65.20 and G93.41 instead.",
+      "topic": "Confusion not coded separately"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

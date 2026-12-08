@@ -1,0 +1,117 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [
+    {
+      "code": "K29.01",
+      "reason": "K25 has an Excludes1 note for acute gastritis (K29.0-), and K29.0 has one for erosion (acute) of stomach (K25.-). Both conditions are in the same stomach and were found in the same endoscopy for the same bleeding episode. The note says the acute gastritis with bleeding is in the mucosa around the bleeding chronic gastric ulcer, so the two are related and only one code is reported. The ulcer with hemorrhage is the condition that was treated with endoscopic hemostasis, so K25.4 is kept.",
+      "replaced_by": null
+    },
+    {
+      "code": "B96.81",
+      "reason": "The note gives only a positive H. pylori stool antigen as a finding. The provider does not say that H. pylori caused the ulcer or gastritis. H. pylori is not in the discharge diagnoses, and no eradication treatment is documented. Coding the organism as a cause would assume a link the note does not state.",
+      "replaced_by": null
+    }
+  ],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "K25.4",
+      "evidence": "Chronic gastric ulcer with hemorrhage."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "K25.4",
+    "K29.01",
+    "B96.81"
+  ],
+  "first_findings": [
+    {
+      "codes": [
+        "K25.4",
+        "K29.01"
+      ],
+      "level": "review",
+      "message": "K29.01 matches K29.0- in an excludes1 note in scope of K25.4; check whether both belong on the claim.",
+      "rule": "excludes1_pair"
+    },
+    {
+      "codes": [
+        "K29.01",
+        "K25.4"
+      ],
+      "level": "review",
+      "message": "K25.4 matches K25.- in an excludes1 note in scope of K29.01; check whether both belong on the claim.",
+      "rule": "excludes1_pair"
+    }
+  ],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-gi-001",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "K25",
+          "K25.4",
+          "K29",
+          "K29.0",
+          "K29.01",
+          "B96.81",
+          "B96"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 11651,
+      "result_sha256": "b433834cd0c45126e0608cfaf4873cd576123d61cb185598a2b3f12b96be9da7",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "K25.4"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 148,
+      "result_sha256": "3a591c753bac4fa3f1fff0cf2a093218bc6ead76b5dfd73ba639978ce5a574e9",
+      "tool": "check_codes"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 5,
+  "queries": [
+    {
+      "missing": "The provider does not state whether H. pylori is the cause of the chronic gastric ulcer or gastritis. The note also does not say whether H. pylori was treated or planned for treatment.",
+      "question": "The following facts are documented in this record:\n- Findings: 'Helicobacter pylori stool antigen positive.'\n- Upper endoscopy: 'A 1.5 cm chronic gastric ulcer with active oozing from the ulcer base. The surrounding gastric mucosa shows acute gastritis with bleeding.'\n- Treatment: 'Intravenous fluids, proton pump inhibitor infusion, and endoscopic hemostasis.'\n- Discharge diagnoses: 'Chronic gastric ulcer with hemorrhage. Acute gastritis with bleeding.'\n\nThe record does not state the clinical significance of the positive Helicobacter pylori stool antigen. It also does not say whether Helicobacter pylori was treated or is planned for treatment.\n\nPart A: Based on your clinical judgment, please clarify the clinical significance of the positive Helicobacter pylori stool antigen:\n- Helicobacter pylori infection as the cause of acute gastritis with bleeding\n- Helicobacter pylori infection as the cause of both chronic gastric ulcer with hemorrhage and acute gastritis with bleeding\n- Helicobacter pylori infection as the cause of chronic gastric ulcer with hemorrhage\n- Helicobacter pylori infection not related to the chronic gastric ulcer or the acute gastritis\n- Other (please specify)\n- Unable to determine\n\nPart B: Please clarify the treatment status of Helicobacter pylori:\n- Not treated and no treatment planned\n- Treated during this admission (please specify)\n- Treatment planned after discharge (please specify)\n- Other (please specify)\n- Unable to determine\n\nPlease document your response in the medical record.",
+      "topic": "Clinical significance of positive H. pylori stool antigen"
+    },
+    {
+      "missing": "Hemoglobin was 7.8 g/dL with melena, lightheadedness and tachycardia, but no anemia diagnosis is documented. If anemia is present, its type is also not stated, for example acute blood loss anemia.",
+      "question": "The following facts are documented in this record:\n- Reason for admission: '2 days of melena and lightheadedness.'\n- Findings: 'Blood pressure 102/64, heart rate 108' and 'Hemoglobin 7.8 g/dL on admission.'\n- Upper endoscopy: 'chronic gastric ulcer with active oozing from the ulcer base' and 'acute gastritis with bleeding.'\n- Treatment: 'Intravenous fluids, proton pump inhibitor infusion, and endoscopic hemostasis.'\n- Discharge diagnoses: 'Chronic gastric ulcer with hemorrhage. Acute gastritis with bleeding.' No diagnosis is listed for the hemoglobin value.\n\nBased on your clinical judgment, please clarify whether these findings represent a diagnosis and, if so, which one:\n- Acute blood loss anemia\n- Acute on chronic blood loss anemia\n- No anemia\n- Other (please specify)\n- Unable to determine\n\nPlease document your response in the medical record.",
+      "topic": "Anemia with hemoglobin 7.8 g/dL"
+    }
+  ],
+  "queries_status": "drafted",
+  "review_points": [
+    {
+      "point": "I treated the acute gastritis as related to the bleeding ulcer because it is in the surrounding mucosa during the same bleeding episode. So I reported only K25.4 and dropped K29.01. Another coder could read the gastritis with bleeding as a separately diagnosed condition and report both, despite the Excludes1 note. The note does not say outright whether the two are one process.",
+      "topic": "Excludes1 pair K25.4 / K29.01"
+    },
+    {
+      "point": "Many coders add B96.81 with a peptic ulcer whenever H. pylori is positive. Here the provider did not link H. pylori to the ulcer or treat it, so I dropped the code and sent a query. If the provider confirms H. pylori as the cause, add B96.81 after K25.4.",
+      "topic": "B96.81 dropped"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "queries": "end_turn",
+    "support": "end_turn"
+  }
+}

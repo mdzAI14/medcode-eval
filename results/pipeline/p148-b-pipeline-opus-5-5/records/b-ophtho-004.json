@@ -1,0 +1,111 @@
+{
+  "added": [
+    "H10.823"
+  ],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [
+    {
+      "code": "H13",
+      "reason": "H13 is not in the FY2027 code set. The code set now has its own subcategory H10.82 Rosacea conjunctivitis, and H10.823 is the bilateral code. That matches the note: 'Rosacea conjunctivitis, both eyes' and 'Conjunctival injection in both eyes.' H10.82 has a code-first note for the underlying rosacea (L71.-), so L71.9 stays first-listed.",
+      "replaced_by": "H10.823"
+    }
+  ],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "L71.9",
+      "evidence": "2. Rosacea."
+    },
+    {
+      "code": "H10.823",
+      "evidence": "1. Rosacea conjunctivitis, both eyes."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "L71.9",
+    "H13"
+  ],
+  "first_findings": [
+    {
+      "codes": [
+        "H13"
+      ],
+      "level": "error",
+      "message": "H13 is not a code in the code set; no stored code is a prefix of it.",
+      "rule": "not_in_code_set"
+    }
+  ],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ophtho-004",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "L71",
+          "H13",
+          "H10",
+          "L71.8",
+          "L71.9"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 5813,
+      "result_sha256": "8f03017112e1e3bb4b46fa49e599b380d240cc17a44590db49f2fb9ecc06a8f5",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "H10.8",
+          "H10.4",
+          "H11",
+          "H10.9"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 6672,
+      "result_sha256": "26b089856de63506dbb69a61a848b5ca397d25928b6b7caef6af4e1c42d9e8c0",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "H10.82",
+          "H10.823"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 3489,
+      "result_sha256": "263b2e49e48a964b65995afd24cf4665157c943d92d6f550f28fe352b4d5e465",
+      "tool": "code_info"
+    },
+    {
+      "input": {
+        "codes": [
+          "L71.9",
+          "H10.823"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 167,
+      "result_sha256": "46f97c567d29e57956d2de5c1e7077fc43d06c3f29652db0dc4e6a7e21d25df3",
+      "tool": "check_codes"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 6,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

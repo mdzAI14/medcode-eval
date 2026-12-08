@@ -1,0 +1,65 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "E11.43",
+      "evidence": "The gastroparesis is due to the diabetes."
+    },
+    {
+      "code": "K31.84",
+      "evidence": "Gastroparesis."
+    },
+    {
+      "code": "Z79.4",
+      "evidence": "Type 2 diabetes mellitus for 15 years, treated with injected insulin."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "E11.43",
+    "K31.84",
+    "Z79.4"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-gi-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "E11",
+          "E11.4",
+          "E11.43",
+          "K31",
+          "K31.84",
+          "Z79",
+          "Z79.4",
+          "E11.6",
+          "E11.69"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 18670,
+      "result_sha256": "bb893b25060a58823377d5c93c1db2eb3eeb92364b07b1f10a61ecc81ecd5067",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

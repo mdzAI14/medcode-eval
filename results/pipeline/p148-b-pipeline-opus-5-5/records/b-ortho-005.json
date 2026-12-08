@@ -1,0 +1,55 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "D66",
+      "evidence": "Hemophilia A."
+    },
+    {
+      "code": "M36.2",
+      "evidence": "Hemophilic arthropathy, right knee."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "D66",
+    "M36.2"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ortho-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "D66",
+          "M36.2",
+          "M36",
+          "D68"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 7191,
+      "result_sha256": "cce395a28821fe971e09bf9b5f68252f6816dadf8ea8d4eafedec16748ea74f0",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

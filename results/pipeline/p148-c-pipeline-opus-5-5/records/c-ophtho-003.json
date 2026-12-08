@@ -1,0 +1,59 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "H53.131",
+      "evidence": "Sudden visual loss, right eye."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "H53.131"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "c-ophtho-003",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "H53",
+          "H53.13",
+          "H53.131",
+          "H54"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 7527,
+      "result_sha256": "da44dc522faec2794244c2407fe8d3f24f8efed143ddd00dcb4619a6cd3812cc",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [
+    {
+      "point": "The provider wrote 'Findings compatible with central retinal artery occlusion.' In outpatient coding, 'compatible with' counts as an uncertain diagnosis, so the occlusion is not coded. The documented symptom, sudden visual loss in the right eye (H53.131), is reported instead. Coding the occlusion would only be right if the provider's own documentation confirms it.",
+      "topic": "Central retinal artery occlusion not coded"
+    },
+    {
+      "point": "The history says he cannot see with the right eye 'apart from light and movement.' The note gives no measured visual acuity and no visual impairment category, so a blindness or low-vision code for one eye (H54.4-/H54.5-/H54.6-) was not added. Add one only if a recorded acuity supports a category.",
+      "topic": "Visual impairment category (H54) not added"
+    }
+  ],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}

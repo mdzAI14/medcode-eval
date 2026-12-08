@@ -1,0 +1,50 @@
+{
+  "added": [],
+  "code_set": "ICD-10-CM FY2027 (October 1, 2026 release)",
+  "dropped": [],
+  "error": null,
+  "final_codes": [
+    {
+      "code": "K80.00",
+      "evidence": "Ultrasound shows gallstones, gallbladder wall thickening and fluid around the gallbladder. The common bile duct is of normal caliber with no stone. No obstruction."
+    }
+  ],
+  "final_findings": [],
+  "first_codes": [
+    "K80.00"
+  ],
+  "first_findings": [],
+  "grounding": [
+    {
+      "attempt": 1,
+      "problems": []
+    }
+  ],
+  "id": "b-ed-005",
+  "lookups": [
+    {
+      "input": {
+        "codes": [
+          "K80",
+          "K80.0",
+          "K80.00",
+          "K81"
+        ]
+      },
+      "is_error": false,
+      "result_chars": 6277,
+      "result_sha256": "ea52f28a9e3ca41adc10ef44f0f95fe504d19511a98399c318e0e035016808c7",
+      "tool": "code_info"
+    }
+  ],
+  "lookups_refused": 0,
+  "model_calls": 3,
+  "queries": [],
+  "queries_status": "none",
+  "review_points": [],
+  "status": "complete",
+  "stop_reasons": {
+    "coder": "end_turn",
+    "support": "end_turn"
+  }
+}
