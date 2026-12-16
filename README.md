@@ -360,7 +360,10 @@ how a difference would be read were fixed before the run, in
   chat's comparison of the 14 queries on his yes cases with the topic
   words he had typed beside each label: each asks about that subject.
   This is his reading, not a score. On c-ed-002, which he had labelled
-  no, the query asks what caused the urinary retention.
+  no, the query asks what caused the urinary retention. He read it
+  afterwards as defensible, not required: the code is right as the note
+  is written, but after surgery under general anesthesia another coder
+  could reasonably send a neutral query on the cause. His label stands.
   On Part B, which has no labels, the pipeline raised 7 queries on 5
   cases; they are counted, not judged. The text of every query is in
   the run's records under `results/pipeline/`.
@@ -718,10 +721,12 @@ and unstated_link.
 - `tests/`, `docs/`, `templates/`, `scripts/`.
 
 MedCode (https://github.com/mdzAI14/medcode-ai) is a separate project by
-the same author.
+the same author. Its Pipeline page imports this package to show the
+stored run and to run the pipeline on a note; it changes no file of
+this repository.
 
 ## Licenses
 
-Code is MIT-licensed (`LICENSE`). The test data and the stored results
-are CC BY 4.0 (`LICENSE-DATA`). The reference files under `refdata/` keep
+Code is MIT-licensed (`LICENSE`). Everything under `data/` and `results/`
+is CC BY 4.0 (`LICENSE-DATA`). The reference files under `refdata/` keep
 the terms of their original publishers.

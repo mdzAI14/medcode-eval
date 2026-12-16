@@ -1,6 +1,6 @@
-"""medcode_eval.mcp against the real refdata files of ICD-10-CM FY2027
-(October 1, 2026 release), with no options. The server runs as a local
-subprocess on stdin and stdout. No network.
+"""medcode_eval.mcp against the real refdata files of
+ICD-10-CM FY2027 (October 1, 2026 release), with no options. The server
+runs as a local subprocess on stdin and stdout. No network.
 """
 
 import io

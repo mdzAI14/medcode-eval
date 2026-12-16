@@ -25,20 +25,22 @@ from medcode_eval.checker import (DEFAULT_PATHS, REPO_ROOT, SetupError, UsageErr
 PROTOCOL_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
 SERVER_INFO = {"name": "icd10cm-checker", "version": "0.2.0"}
 INSTRUCTIONS = (
-    "check_codes checks ICD-10-CM codes in claim order against the ICD-10-CM FY2027 "
-    "(October 1, 2026 release) files: codes not in the code set, headers that are not "
-    "billable, a manifestation code listed first, and excludes1 and code-first pairs. "
+    "check_codes checks ICD-10-CM codes in claim order against the files of "
+    "ICD-10-CM FY2027 (October 1, 2026 release): codes not in the code set, headers "
+    "that are not billable, a manifestation code listed first, and excludes1 and "
+    "code-first pairs. "
     "It reads the notes of the code set, not the medical record: a valid code that the "
     "record does not support is not a finding. code_info looks codes up in the same "
     "files: whether each is in the code set and billable, its title, the 7th-character "
     "definition in scope, and the notes above it. It reports what the files say; whether "
     "a note applies to an encounter is for the coder to judge.")
 DESCRIPTION = (
-    "Check ICD-10-CM codes (FY2027, October 1, 2026 release) in claim order. Returns the "
-    "code set, the codes as given and as normalised, and the findings: rule, level (error "
-    "or review), codes, message and the source lines in the reference files. An error "
-    "finding means a code cannot be reported as written; a review finding points to a "
-    "note that may or may not apply.")
+    "Check ICD-10-CM codes in claim order against "
+    "ICD-10-CM FY2027 (October 1, 2026 release). Returns the code set, the codes as "
+    "given and as normalised, and the findings: rule, level (error or review), codes, "
+    "message and the source lines in the reference files. An error finding means a "
+    "code cannot be reported as written; a review finding points to a note that may or "
+    "may not apply.")
 TOOL = {
     "name": "check_codes",
     "description": DESCRIPTION,
@@ -52,7 +54,8 @@ TOOL = {
 ARGUMENT_ERROR = "codes must be a non-empty list of strings"
 INFO_LIMIT = 10
 INFO_DESCRIPTION = (
-    "Look up ICD-10-CM codes (FY2027, October 1, 2026 release) in the reference files. "
+    "Look up ICD-10-CM codes in the reference files of "
+    "ICD-10-CM FY2027 (October 1, 2026 release). "
     "For each code: whether it is in the code set, whether it is billable, its title, the "
     "7th-character definition in scope and what the code's own 7th character means, the "
     "child codes of a header, and every note above it (on the code, its parent codes, its "
