@@ -122,6 +122,7 @@ class Tree:
     diags: dict        # code -> Diag, in file order
     notes: tuple       # every Note, in file order
     sections: dict     # section id -> chapter number
+    titles: dict       # (chapter, number as str) or (section, id) -> its <desc>
 
 
 def _text(el):
@@ -143,7 +144,7 @@ def _own_notes(el, owner_type, owner):
 def load_tree(path):
     """Parse the whole tabular file into a Tree."""
     root = ET.parse(path).getroot()
-    diags, notes, sections = {}, [], {}
+    diags, notes, sections, titles = {}, [], {}, {}
     for intro in root.iter("introSection"):
         for ins in intro.findall("instruction"):
             notes.extend(_notes_of(ins, "instruction", "introduction",
@@ -153,16 +154,19 @@ def load_tree(path):
         if not number.isdigit():
             raise TabularError("a <chapter> <name> is not a number")
         number = int(number)
+        titles[("chapter", str(number))] = (ch.findtext("desc") or "").strip() or None
         notes.extend(_own_notes(ch, "chapter", str(number)))
         for sec in ch.findall("section"):
             sid = sec.get("id")
             if not sid or sid in sections:
                 raise TabularError(f"chapter {number}: section id {sid!r} missing or repeated")
             sections[sid] = number
+            titles[("section", sid)] = (sec.findtext("desc") or "").strip() or None
             notes.extend(_own_notes(sec, "section", sid))
             for d in sec.findall("diag"):
                 _walk(d, None, sid, number, 1, diags, notes)
-    return Tree((root.findtext("version") or "").strip(), diags, tuple(notes), sections)
+    return Tree((root.findtext("version") or "").strip(), diags, tuple(notes), sections,
+                titles)
 
 
 def _walk(el, parent, sid, chapter, depth, diags, notes):

@@ -19,8 +19,14 @@ code that is not stored: the longest stored prefix, and no notes.
 
 It reports what the files say. Whether a note applies to an encounter is
 not decided here. Code facts come from refdata/icd10cm_fy2027/ only, read
-through medcode_eval.checker's loader. The loaded data holds no title for
-a section or a chapter, so those two carry their id and a null title.
+through medcode_eval.checker's loader.
+
+A section and a chapter carry their id and, when titles are asked for, their
+title as the tabular file gives it (its <desc>, range included). The command
+line and the MCP tool ask for them. report() and info() leave them null by
+default, because the pipeline's code_info tool (medcode_eval.pipeline.tools)
+calls report() without the argument and its replies are kept exactly as they
+were when its run was made (docs/pipeline_plan.md, section 10).
 """
 
 import argparse
@@ -44,12 +50,15 @@ def _notes(data, owner):
     return out
 
 
-def _scope(data, code):
+def _scope(data, code, titles):
     out = []
     for owner_type, owner in _owners(code, data.tree):
         d = data.tree.diags[owner] if owner_type == "diag" else None
-        out.append({"type": owner_type, "id": d.name if d else owner,
-                    "title": d.desc if d else None,
+        if d:
+            title = d.desc
+        else:
+            title = data.tree.titles.get((owner_type, owner)) if titles else None
+        out.append({"type": owner_type, "id": d.name if d else owner, "title": title,
                     "notes": _notes(data, (owner_type, owner))})
     return out
 
@@ -76,8 +85,9 @@ def _children(data, code):
     return out
 
 
-def info(code, data=None):
-    """One entry: what the files say about one code."""
+def info(code, data=None, titles=False):
+    """One entry: what the files say about one code. titles: give the
+    titles of its section and chapter (null when False)."""
     data = data or default_data()
     norm = normalise(code)
     rec = data.records.get(norm)
@@ -94,15 +104,16 @@ def info(code, data=None):
         return entry
     entry.update(code=dotted(norm), billable=rec.billable, title=rec.long,
                  seventh_character=_seventh(data, norm), children=_children(data, norm),
-                 scope=_scope(data, norm))
+                 scope=_scope(data, norm, titles))
     return entry
 
 
-def report(codes, data=None):
-    """The CLI's JSON object: one entry per code, in the order given."""
+def report(codes, data=None, titles=False):
+    """The CLI's JSON object: one entry per code, in the order given.
+    The CLI and the MCP tool pass titles=True."""
     data = data or default_data()
     return {"code_set": CODE_SET, "tabular_version": data.tree.version,
-            "codes": [info(c, data=data) for c in codes]}
+            "codes": [info(c, data=data, titles=titles) for c in codes]}
 
 
 def main(argv=None, data=None, root=REPO_ROOT, paths=None):
@@ -118,7 +129,7 @@ def main(argv=None, data=None, root=REPO_ROOT, paths=None):
             normalise(c)
         if data is None:
             data = load(root, paths) if (paths or Path(root) != REPO_ROOT) else default_data()
-        doc = report(args.codes, data=data)
+        doc = report(args.codes, data=data, titles=True)
     except (UsageError, SetupError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

@@ -24,8 +24,8 @@ U90_CHARACTERS = [{"char": "A", "text": "initial"}, {"char": "D", "text": "subse
 
 
 class InfoCase(FixtureCase):
-    def info(self, code):
-        return codeinfo.info(code, data=self.data)
+    def info(self, code, titles=False):
+        return codeinfo.info(code, data=self.data, titles=titles)
 
     def ids(self, entry):
         return [e["id"] for e in entry["scope"]]
@@ -58,6 +58,24 @@ class TestStoredCode(InfoCase):
                           None, None])
         for x in e["scope"]:
             self.assertEqual(list(x), ["type", "id", "title", "notes"])
+
+    def test_section_and_chapter_titles_when_asked(self):
+        e = self.info("U91.0", titles=True)
+        self.assertEqual([x["title"] for x in e["scope"]],
+                         ["Invented code with excludes1 notes", "Invented category two",
+                          "Invented section (U90-U94)", "Invented chapter (U90-U96)"])
+        self.assertEqual([x["title"] for x in self.info("U95", titles=True)["scope"][1:]],
+                         ["Invented section two (U95-U96)", "Invented chapter (U90-U96)"])
+
+    def test_titles_change_nothing_else(self):
+        for code in ("U91.0", "U95", "U90.012A", "U9109", "U99"):
+            plain, full = self.info(code), self.info(code, titles=True)
+            for x, y in zip(plain["scope"], full["scope"]):
+                if x["type"] != "diag":
+                    self.assertIsNone(x["title"])
+                    self.assertTrue(y["title"])
+                    x["title"] = y["title"]
+            self.assertEqual(plain, full, code)
 
     def test_notes_in_full_and_in_file_order(self):
         e = self.info("U91.0")
@@ -183,6 +201,12 @@ class TestReport(FixtureCase):
         self.assertEqual([e["given"] for e in doc["codes"]], ["U95", "u99"])
         self.assertEqual(doc["codes"][0], codeinfo.info("U95", data=self.data))
 
+    def test_titles_off_by_default(self):
+        doc = codeinfo.report(["U95"], data=self.data)
+        self.assertEqual([x["title"] for x in doc["codes"][0]["scope"][1:]], [None, None])
+        doc = codeinfo.report(["U95"], data=self.data, titles=True)
+        self.assertEqual(doc["codes"][0], codeinfo.info("U95", data=self.data, titles=True))
+
     def test_index_holds_every_note_once(self):
         index = self.data.notes_by_owner
         self.assertEqual(sum(len(v) for v in index.values()), len(self.data.tree.notes))
@@ -203,8 +227,9 @@ class TestCli(FixtureCase):
         code, out, err = self.run_main(["u91.0", "U99"], data=self.data)
         self.assertEqual(code, 0)
         self.assertEqual(err, "")
-        self.assertEqual(out, json.dumps(codeinfo.report(["u91.0", "U99"], data=self.data),
-                                         indent=2) + "\n")
+        self.assertEqual(out, json.dumps(codeinfo.report(["u91.0", "U99"], data=self.data,
+                                                         titles=True), indent=2) + "\n")
+        self.assertIn('"title": "Invented chapter (U90-U96)"', out)
 
     def test_exit_zero_for_a_code_not_stored(self):
         self.assertEqual(self.run_main(["U99"], data=self.data)[0], 0)

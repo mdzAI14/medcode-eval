@@ -186,3 +186,22 @@ whatever the net difference is.
 
 This plan was drafted in the design chat (a Claude model) from decisions the
 author, mdzAI14, made, and he read it before it was committed.
+
+## 10. A change to the lookup after the run (2026-12-16)
+
+This section was added after the run. Sections 1 to 9 are as they were
+committed before it.
+
+`medcode_eval/codeinfo.py` changed after the run, so its sha256 is no longer
+the one in the table of section 2. The run was made with the file as the table
+gives it; that file is in the release v0.4.0. The change adds the titles of a
+section and a chapter to what the lookup reports, for its command line and for
+the MCP tool. The pipeline's own code_info tool does not ask for them, so its
+replies are what they were in the run: the files of the table other than
+`medcode_eval/codeinfo.py` and the tool definitions (`tools_sha256`) are
+unchanged, and a test (`tests/test_pipeline_stored_lookups.py`) makes every
+lookup stored in `results/pipeline/` again and finds each reply's sha256 equal
+to the stored one. The run was not made again.
+
+This section was drafted in the design chat from a decision of mdzAI14, and he
+read it before it was committed.

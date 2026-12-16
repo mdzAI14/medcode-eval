@@ -58,7 +58,7 @@ class TestCodeInfoTool(unittest.TestCase):
 
     def test_initialize_names_the_tool_and_the_version(self):
         res = self.server.rpc("initialize", {"protocolVersion": "2025-06-18"})["result"]
-        self.assertEqual(res["serverInfo"], {"name": "icd10cm-checker", "version": "0.2.0"})
+        self.assertEqual(res["serverInfo"], {"name": "icd10cm-checker", "version": "0.3.0"})
         self.assertIn("check_codes", res["instructions"])
         self.assertIn("code_info", res["instructions"])
         self.finish()
@@ -72,6 +72,8 @@ class TestCodeInfoTool(unittest.TestCase):
             codeinfo.main(["u91.0", "U99"], data=DATA)
         self.assertEqual(text + "\n", out.getvalue())
         self.assertEqual(res["structuredContent"], json.loads(text))
+        self.assertEqual(res["structuredContent"]["codes"][0]["scope"][-1]["title"],
+                         "Invented chapter (U90-U96)")
         self.finish()
 
     def test_seventh_character(self):

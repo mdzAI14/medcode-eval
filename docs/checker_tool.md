@@ -55,8 +55,10 @@ The note kinds are the element names of the tabular file: includes,
 inclusionTerm, excludes1, excludes2, codeFirst, useAdditionalCode,
 codeAlso, notes, sevenChrNote and sevenChrDef (a note inside a
 7th-character definition). A section and a chapter are given by their id
-(for example I10-I1A and 9); their titles are not in the loaded data and
-the title field is null for them.
+(for example I10-I1A and 9) and their title as the tabular file writes it,
+range included (for example "Hypertensive diseases (I10-I1A)"). The
+pipeline's own code_info tool leaves these two titles null, as it did in
+its run (`docs/pipeline_plan.md`, section 10).
 
 A code that is not in the code set gets no notes, so that the notes of a
 nearby code are not read as its own. `code_info` reports what the files

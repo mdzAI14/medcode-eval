@@ -43,6 +43,27 @@ class TestRealCodeInfo(unittest.TestCase):
         self.assertEqual(e["scope"][2]["notes"], {})
         self.assertEqual(kinds(e["scope"][3]), {"notes": 1, "excludes1": 1})
 
+    def test_section_and_chapter_titles(self):
+        e = codeinfo.info("I11.0", data=self.data, titles=True)
+        self.assertEqual([(x["type"], x["id"], x["title"]) for x in e["scope"][2:]],
+                         [("section", "I10-I1A", "Hypertensive diseases (I10-I1A)"),
+                          ("chapter", "9", "Diseases of the circulatory system (I00-I99)")])
+        e = codeinfo.info("E11.9", data=self.data, titles=True)
+        self.assertEqual([x["title"] for x in e["scope"][2:]],
+                         ["Diabetes mellitus (E08-E13)",
+                          "Endocrine, nutritional and metabolic diseases (E00-E89)"])
+        self.assertEqual([x["title"] for x in self.info("I11.0")["scope"][2:]], [None, None])
+
+    def test_every_section_and_chapter_has_a_title(self):
+        titles = self.data.tree.titles
+        self.assertEqual(sum(k[0] == "chapter" for k in titles), 22)
+        self.assertEqual(sum(k[0] == "section" for k in titles), 297)
+        self.assertEqual(len(titles), 319)
+        self.assertTrue(all(titles.values()))
+        for (kind, owner), title in titles.items():
+            if kind == "section":
+                self.assertTrue(title.endswith(f"({owner})"), owner)
+
     def test_header_and_its_children(self):
         e = self.info("E11")
         self.assertIs(e["billable"], False)
@@ -128,7 +149,8 @@ class TestRealCodeInfo(unittest.TestCase):
         with redirect_stdout(out):
             self.assertEqual(codeinfo.main(codes), 0)
         self.assertEqual(out.getvalue(),
-                         json.dumps(codeinfo.report(codes, data=self.data), indent=2) + "\n")
+                         json.dumps(codeinfo.report(codes, data=self.data, titles=True),
+                                    indent=2) + "\n")
         server = Server([])
         self.addCleanup(server.kill)
         res = server.call(codes, name="code_info")["result"]

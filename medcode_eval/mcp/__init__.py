@@ -6,7 +6,8 @@ Usage (from the repo root):
 Transport: JSON-RPC 2.0 over stdin and stdout, one UTF-8 message per line;
 stdout carries responses only. Two tools: check_codes, which returns
 medcode_eval.checker.report() for the codes given, and code_info, which
-returns medcode_eval.codeinfo.report() for them. Exit 0 at the end of
+returns medcode_eval.codeinfo.report() for them, with the titles of
+sections and chapters. Exit 0 at the end of
 stdin, 2 for a usage or setup problem. Code facts come from
 refdata/icd10cm_fy2027/ only, read through medcode_eval.checker; the files
 are loaded once, before the first request is read.
@@ -23,7 +24,7 @@ from medcode_eval.checker import (DEFAULT_PATHS, REPO_ROOT, SetupError, UsageErr
                                   load, report)
 
 PROTOCOL_VERSIONS = ("2025-06-18", "2025-03-26", "2024-11-05")
-SERVER_INFO = {"name": "icd10cm-checker", "version": "0.2.0"}
+SERVER_INFO = {"name": "icd10cm-checker", "version": "0.3.0"}
 INSTRUCTIONS = (
     "check_codes checks ICD-10-CM codes in claim order against the files of "
     "ICD-10-CM FY2027 (October 1, 2026 release): codes not in the code set, headers "
@@ -59,8 +60,8 @@ INFO_DESCRIPTION = (
     "For each code: whether it is in the code set, whether it is billable, its title, the "
     "7th-character definition in scope and what the code's own 7th character means, the "
     "child codes of a header, and every note above it (on the code, its parent codes, its "
-    "section and its chapter), by kind and in full. A code that is not in the code set "
-    "gets its longest stored prefix and no notes.")
+    "section and its chapter, each with its title), by kind and in full. A code that is "
+    "not in the code set gets its longest stored prefix and no notes.")
 INFO_TOOL = {
     "name": "code_info",
     "description": INFO_DESCRIPTION,
@@ -88,13 +89,17 @@ def _tool_error(message):
     return {"content": [{"type": "text", "text": f"error: {message}"}], "isError": True}
 
 
+def _info(codes, data):
+    return codeinfo.report(codes, data=data, titles=True)
+
+
 def call_tool(params, data):
     """tools/call: a result dict, or None when the tool name is unknown."""
     name = params.get("name")
     if name == TOOL["name"]:
         build, limit, problem = report, None, ARGUMENT_ERROR
     elif name == INFO_TOOL["name"]:
-        build, limit, problem = codeinfo.report, INFO_LIMIT, INFO_ARGUMENT_ERROR
+        build, limit, problem = _info, INFO_LIMIT, INFO_ARGUMENT_ERROR
     else:
         return None
     arguments = params.get("arguments")
