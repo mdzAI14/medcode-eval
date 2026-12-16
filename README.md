@@ -5,7 +5,7 @@ handle ICD-10-CM diagnosis coding, together with a rules checker that reads
 the current code-set files and a pipeline built around it. Each of the two
 is itself one of the tested conditions.
 
-- Version: 0.3.0
+- Version: 0.4.0
 - Code set: ICD-10-CM FY2027 (October 1, 2026 release). Everything here
   is pinned to that release. A later release, including an April 1, 2027
   update, is a different code set.
@@ -130,7 +130,7 @@ section letters in brackets point there.
 Opus is the frontier model. qwen3:4b is a floor: the largest model the
 author's machine could run. Every reported run was made once: Parts A
 and B on 2026-11-11 or 2026-11-16 [S0], Part C on 2026-11-23 [S9], the
-pipeline on 2026-12-08 [S14].
+pipeline on 2026-12-08 [S14], and Part A's full set on 2026-12-16 [S19].
 
 ### Part A: does the model know the code set?
 
@@ -165,6 +165,32 @@ Run alone over the stored answers, the checker marks 60 of the 71 wrong
 codes Opus gave for new descriptions as errors: 50 are not in the code set
 and 10 are headers. The other 11 are valid codes that are the wrong ones,
 which the checker cannot see [S3].
+
+**The full set.** The lite set's 151 probes are drawn from a full set of
+1501 on the same codes, about 70 a chapter where the lite set has 5 to 9.
+The full set was put to Opus once, on 2026-12-16, with the lite run's
+settings, under a plan committed before the run
+(`docs/part_a_full_plan.md`). Correct answers [S20]:
+
+| Probes | Full set | Lite set |
+|---|---|---|
+| **All** | 1473 of 1501 (0.98; 95% interval 0.97 to 0.99) | 147 of 151 (0.97) |
+| code to description | 500 of 500 | 50 of 50 |
+| description to code | 483 of 500 | 50 of 50 |
+| status | 490 of 501 | 47 of 51 |
+
+- The full set bears out the lite set. Asked again in the full run, the
+  lite set's 151 probes got the same reading in both runs on 149; the two
+  that differ were wrong in the lite run and right in the full run [S22].
+- By chapter, every chapter is at 0.96 or above except chapter 7, the eye
+  and adnexa (H00-H59): 68 of 78 (0.87) [S21].
+- Read after the run, not fixed by the plan: 8 of the 11 status probes
+  Opus missed are strings it called a header that the order file does
+  not hold at all, a code's first characters with the X placeholder and
+  no 7th character; five of the eight are glaucoma codes in chapter 7. A
+  coder could call such a string an incomplete code. The probes follow
+  the order file and count it as not a code, as the plan fixed before
+  the run [S20].
 
 ### Part B: does the model apply the rules?
 
@@ -403,6 +429,9 @@ The same checker is available to Claude Code sessions as an MCP server
 The pipeline's command line and what a run writes are in
 `docs/pipeline.md`. A run of it on a model is a paid call; the unit
 tests run it against a scripted stand-in.
+
+What was fixed before the run of Part A's full set, and its command, are
+in `docs/part_a_full_plan.md`.
 
 ## Run it on another model
 
@@ -707,6 +736,12 @@ and unstated_link.
 - **Two paths of the pipeline have never run with a real model**: the
   retry after a failed check of the model's answer, and the hand-over
   of a note to a person. Unit tests with a scripted stand-in cover them.
+- **Part A's full set was run once, on one model.** It holds only codes
+  that did not change in FY2027, and it tests recall of codes and titles,
+  not coding from a note. The lite set's probes are inside it, so the
+  lite and full runs are not independent samples. Its status probes
+  follow the order file: a string a coder might call an incomplete code
+  counts as not a code.
 
 ## Repository layout
 

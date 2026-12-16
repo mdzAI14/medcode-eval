@@ -1273,3 +1273,92 @@ Counts from the records; usage recomputed from raw.jsonl by medcode_eval.run.usa
 | p148-b-pipeline-opus-5-5 | claude-opus-5-5 | 87 | 25 | 334802 | 38342 | 2.1060 | 0.0842 (0.0410 to 0.2020) | 4.0 / 20.0 | yes |
 | p148-c-pipeline-opus-5-5 | claude-opus-5-5 | 115 | 30 | 398766 | 53522 | 2.6655 | 0.0889 (0.0422 to 0.2185) | 4.0 / 20.0 | yes |
 | total |  | 202 | 55 | 733568 | 91864 | 4.7716 |  |  |  |
+
+## S19. Part A full: the run
+
+The full set of Part A (data/part_a/probes_full.jsonl, 1,501 probes on the stable codes of the code set) put once to one model, from the stored files in results/part_a_full/. What was fixed before the run is in docs/part_a_full_plan.md; the sections below follow its section 4. Cost recomputed from raw.jsonl by medcode_eval.run.usage at the prices recorded in run.json.
+
+| Run | Model | Backend | Effort | Max output tokens | Reader | Started | Probes | Responses | Missing | Invalid | Replies | Cost (USD) | Cost a reply (USD) | Equals the stored usage.json | Lite run beside it |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| p152-a-full-opus-5-5 | claude-opus-5-5 | remote | medium | 16000 | 2 | 2026-12-16 | 1501 | 1501 | 0 | 2 | 1501 | 5.8628 | 0.0039 | yes | p62-a-lite-opus-5-5-reader2 |
+
+## S20. Part A full: accuracy by probe type
+
+Correct of n with the 95% Wilson interval of the accuracy, beside the reported lite run of the same model and reader (its 151 probes are a part of the full set). The intervals describe one run on these probes; they are not a test.
+
+### p152-a-full-opus-5-5
+
+| Run and group | n | Correct | Accuracy | 95% Wilson interval | Invalid | Missing |
+|---|---|---|---|---|---|---|
+| full, overall | 1501 | 1473 | 0.9813 | 0.9732 to 0.9871 | 2 | 0 |
+| full, code_to_description | 500 | 500 | 1.0000 | 0.9924 to 1.0000 | 0 | 0 |
+| full, description_to_code | 500 | 483 | 0.9660 | 0.9462 to 0.9787 | 2 | 0 |
+| full, status | 501 | 490 | 0.9780 | 0.9611 to 0.9877 | 0 | 0 |
+| lite (p62-a-lite-opus-5-5-reader2), overall | 151 | 147 | 0.9735 | 0.9339 to 0.9897 | 0 | 0 |
+| lite, code_to_description | 50 | 50 | 1.0000 | 0.9287 to 1.0000 | 0 | 0 |
+| lite, description_to_code | 50 | 50 | 1.0000 | 0.9287 to 1.0000 | 0 | 0 |
+| lite, status | 51 | 47 | 0.9216 | 0.8150 to 0.9691 | 0 | 0 |
+
+Status probes of the full run, answer by response:
+
+| Answer \ response | billable | header | not_a_code | invalid | missing |
+|---|---|---|---|---|---|
+| billable | 165 | 0 | 2 | 0 | 0 |
+| header | 0 | 167 | 0 | 0 | 0 |
+| not_a_code | 1 | 8 | 158 | 0 | 0 |
+
+not_a_code probes of the full run by kind (how the string was made):
+
+| Kind | n | Correct |
+|---|---|---|
+| extended | 56 | 55 |
+| placeholder_prefix | 55 | 47 |
+| substituted | 56 | 56 |
+
+## S21. Part A full: by chapter
+
+Correct of n for each probe type and in all. A chapter with fewer than 30 probes in all is marked small; no figure of one type in one chapter is read on its own.
+
+### p152-a-full-opus-5-5
+
+| Chapter | Codes | Code to description | Description to code | Status | In all | Accuracy | Small |
+|---|---|---|---|---|---|---|---|
+| 1 | A00-B99 | 24 of 24 | 24 of 24 | 21 of 21 | 69 of 69 | 1.0000 |  |
+| 2 | C00-D49 | 24 of 24 | 22 of 24 | 20 of 20 | 66 of 68 | 0.9706 |  |
+| 3 | D50-D89 | 24 of 24 | 24 of 24 | 21 of 21 | 69 of 69 | 1.0000 |  |
+| 4 | E00-E89 | 24 of 24 | 23 of 24 | 27 of 27 | 74 of 75 | 0.9867 |  |
+| 5 | F01-F99 | 23 of 23 | 24 of 24 | 20 of 20 | 67 of 67 | 1.0000 |  |
+| 6 | G00-G99 | 23 of 23 | 23 of 23 | 19 of 20 | 65 of 66 | 0.9848 |  |
+| 7 | H00-H59 | 23 of 23 | 20 of 24 | 25 of 31 | 68 of 78 | 0.8718 |  |
+| 8 | H60-H95 | 24 of 24 | 24 of 24 | 22 of 22 | 70 of 70 | 1.0000 |  |
+| 9 | I00-I99 | 23 of 23 | 23 of 24 | 21 of 21 | 67 of 68 | 0.9853 |  |
+| 10 | J00-J99 | 24 of 24 | 23 of 24 | 20 of 20 | 67 of 68 | 0.9853 |  |
+| 11 | K00-K95 | 24 of 24 | 23 of 23 | 20 of 20 | 67 of 67 | 1.0000 |  |
+| 12 | L00-L99 | 24 of 24 | 22 of 24 | 20 of 20 | 66 of 68 | 0.9706 |  |
+| 13 | M00-M99 | 24 of 24 | 23 of 23 | 31 of 32 | 78 of 79 | 0.9873 |  |
+| 14 | N00-N99 | 24 of 24 | 22 of 23 | 21 of 21 | 67 of 68 | 0.9853 |  |
+| 15 | O00-O9A | 24 of 24 | 24 of 24 | 28 of 31 | 76 of 79 | 0.9620 |  |
+| 16 | P00-P96 | 24 of 24 | 23 of 23 | 21 of 21 | 68 of 68 | 1.0000 |  |
+| 17 | Q00-QA1 | 24 of 24 | 23 of 23 | 19 of 19 | 66 of 66 | 1.0000 |  |
+| 18 | R00-R99 | 23 of 23 | 23 of 24 | 21 of 21 | 67 of 68 | 0.9853 |  |
+| 19 | S00-T88 | 24 of 24 | 23 of 24 | 32 of 32 | 79 of 80 | 0.9875 |  |
+| 20 | V00-Y99 | 23 of 23 | 21 of 24 | 30 of 30 | 74 of 77 | 0.9610 |  |
+| 21 | Z00-Z99 | 23 of 23 | 23 of 23 | 20 of 20 | 66 of 66 | 1.0000 |  |
+| 22 | U00-U85 | 3 of 3 | 3 of 3 | 11 of 11 | 17 of 17 | 1.0000 | small |
+
+## S22. Part A full: the lite probes asked again
+
+The probes of the lite set, read in the lite run and in the full run of the same model and reader. "Same reading" counts the probes on which the two runs gave the same answer after normalisation (two invalid answers count as the same). This shows run-to-run variation; it is not a score.
+
+### p152-a-full-opus-5-5
+
+Lite run: p62-a-lite-opus-5-5-reader2.
+
+| Probes | n | Same reading | Correct in both | Lite run only | Full run only | Neither |
+|---|---|---|---|---|---|---|
+| all | 151 | 149 | 147 | 0 | 2 | 2 |
+| code_to_description | 50 | 50 | 50 | 0 | 0 | 0 |
+| description_to_code | 50 | 50 | 50 | 0 | 0 | 0 |
+| status | 51 | 49 | 47 | 0 | 2 | 2 |
+
+Probes right in one run and wrong in the other: st-0319, st-0332.

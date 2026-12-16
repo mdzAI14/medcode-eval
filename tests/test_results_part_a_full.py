@@ -352,11 +352,17 @@ class RealTests(unittest.TestCase):
                           lite["backend"]))
         self.assertEqual((plan["reader"], plan["max_usd"], plan["ledger"]),
                          (2, 10.0, "runs/spend/p152.jsonl"))
-        self.assertFalse((REPO_ROOT / "results" / paf.PART).exists())
+
+    def test_the_stored_run_is_the_plans_run(self):
+        runs = paf.load_runs(REPO_ROOT / "results")
+        self.assertEqual([r["id"] for r in runs], [RUN_ID])
+        self.assertIsNone(paf.check_plan(runs[0]))
 
     def test_a_simulated_run_is_checked_and_adds_only_s19_to_s22(self):
         """Answers written by this test on the real probes: every 13th wrong,
-        every 97th not an answer, the last 3 never asked."""
+        every 97th not an answer, the last 3 never asked. The stored run is
+        taken out of the copy first, so the simulated run stands in its
+        place."""
         probes_path = REPO_ROOT / paf.PROBES_FILE
         probes = part_a_score.load_jsonl(probes_path)
         wrong = {"code_to_description": lambda a: "ABCD"[("ABCD".index(a) + 1) % 4],
@@ -376,6 +382,7 @@ class RealTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             res = Path(t) / "results"
             shutil.copytree(REPO_ROOT / "results", res)
+            shutil.rmtree(res / paf.PART, ignore_errors=True)
             with redirect_stdout(io.StringIO()):
                 write_run(res / paf.PART / RUN_ID, paf.PROBES_FILE, probes_path, raw,
                           prompts=plan["prompts_sha256"])
@@ -391,6 +398,8 @@ class RealTests(unittest.TestCase):
             self.assertEqual(results.check(res, log=lines.append), 0)
             self.assertEqual(len(lines), 44)
             old_md = (REPO_ROOT / "results" / "RESULTS.md").read_text(encoding="ascii")
+            if "\n## S19. " in old_md:
+                old_md = old_md[:old_md.index("\n## S19. ")]
             new_md = (res / "RESULTS.md").read_text(encoding="ascii")
             self.assertTrue(new_md.startswith(old_md))
             added = new_md[len(old_md):]
@@ -399,7 +408,9 @@ class RealTests(unittest.TestCase):
                               "## S20. Part A full: accuracy by probe type",
                               "## S21. Part A full: by chapter",
                               "## S22. Part A full: the lite probes asked again"])
-            old_js = json.loads((REPO_ROOT / "results" / "results.json").read_text())
+            old_js = {k: v for k, v in json.loads((REPO_ROOT / "results" / "results.json")
+                                                  .read_text()).items()
+                      if not k.startswith(("S19_", "S20_", "S21_", "S22_"))}
             new_js = json.loads((res / "results.json").read_text())
             self.assertEqual({k: new_js[k] for k in old_js}, old_js)
             self.assertEqual(sorted(set(new_js) - set(old_js)),

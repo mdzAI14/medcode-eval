@@ -28,6 +28,11 @@ run wrote. Each run was made once.
   of the note each rests on, what was dropped and why, the
   lookups, and every provider query in full. What was fixed
   before these runs is in docs/pipeline_plan.md.
+- part_a_full/: the reported run of Part A's full set, the 1501
+  probes of data/part_a/probes_full.jsonl. It holds the same files
+  as a Part A run in part_a/: run.json, raw.jsonl,
+  responses.jsonl, score.json, score.md and usage.json. What was
+  fixed before the run is in docs/part_a_full_plan.md.
 - review/part_b/: runs that are not reported results. They were
   made while the Part B cases were being written, as a second look
   at the gold codes, on the gold as it stood on the day of each

@@ -1,0 +1,300 @@
+{
+  "by_change": {},
+  "by_chapter": {
+    "1": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 69,
+      "invalid": 0,
+      "missing": 0,
+      "n": 69
+    },
+    "10": {
+      "accuracy": 0.9852941176470589,
+      "chapter_mean_accuracy": 0.9852941176470589,
+      "chapters": 1,
+      "correct": 67,
+      "invalid": 1,
+      "missing": 0,
+      "n": 68
+    },
+    "11": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 67,
+      "invalid": 0,
+      "missing": 0,
+      "n": 67
+    },
+    "12": {
+      "accuracy": 0.9705882352941176,
+      "chapter_mean_accuracy": 0.9705882352941176,
+      "chapters": 1,
+      "correct": 66,
+      "invalid": 1,
+      "missing": 0,
+      "n": 68
+    },
+    "13": {
+      "accuracy": 0.9873417721518988,
+      "chapter_mean_accuracy": 0.9873417721518988,
+      "chapters": 1,
+      "correct": 78,
+      "invalid": 0,
+      "missing": 0,
+      "n": 79
+    },
+    "14": {
+      "accuracy": 0.9852941176470589,
+      "chapter_mean_accuracy": 0.9852941176470589,
+      "chapters": 1,
+      "correct": 67,
+      "invalid": 0,
+      "missing": 0,
+      "n": 68
+    },
+    "15": {
+      "accuracy": 0.9620253164556962,
+      "chapter_mean_accuracy": 0.9620253164556962,
+      "chapters": 1,
+      "correct": 76,
+      "invalid": 0,
+      "missing": 0,
+      "n": 79
+    },
+    "16": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 68,
+      "invalid": 0,
+      "missing": 0,
+      "n": 68
+    },
+    "17": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 66,
+      "invalid": 0,
+      "missing": 0,
+      "n": 66
+    },
+    "18": {
+      "accuracy": 0.9852941176470589,
+      "chapter_mean_accuracy": 0.9852941176470589,
+      "chapters": 1,
+      "correct": 67,
+      "invalid": 0,
+      "missing": 0,
+      "n": 68
+    },
+    "19": {
+      "accuracy": 0.9875,
+      "chapter_mean_accuracy": 0.9875,
+      "chapters": 1,
+      "correct": 79,
+      "invalid": 0,
+      "missing": 0,
+      "n": 80
+    },
+    "2": {
+      "accuracy": 0.9705882352941176,
+      "chapter_mean_accuracy": 0.9705882352941176,
+      "chapters": 1,
+      "correct": 66,
+      "invalid": 0,
+      "missing": 0,
+      "n": 68
+    },
+    "20": {
+      "accuracy": 0.961038961038961,
+      "chapter_mean_accuracy": 0.961038961038961,
+      "chapters": 1,
+      "correct": 74,
+      "invalid": 0,
+      "missing": 0,
+      "n": 77
+    },
+    "21": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 66,
+      "invalid": 0,
+      "missing": 0,
+      "n": 66
+    },
+    "22": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 17,
+      "invalid": 0,
+      "missing": 0,
+      "n": 17
+    },
+    "3": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 69,
+      "invalid": 0,
+      "missing": 0,
+      "n": 69
+    },
+    "4": {
+      "accuracy": 0.9866666666666667,
+      "chapter_mean_accuracy": 0.9866666666666667,
+      "chapters": 1,
+      "correct": 74,
+      "invalid": 0,
+      "missing": 0,
+      "n": 75
+    },
+    "5": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 67,
+      "invalid": 0,
+      "missing": 0,
+      "n": 67
+    },
+    "6": {
+      "accuracy": 0.9848484848484849,
+      "chapter_mean_accuracy": 0.9848484848484849,
+      "chapters": 1,
+      "correct": 65,
+      "invalid": 0,
+      "missing": 0,
+      "n": 66
+    },
+    "7": {
+      "accuracy": 0.8717948717948718,
+      "chapter_mean_accuracy": 0.8717948717948718,
+      "chapters": 1,
+      "correct": 68,
+      "invalid": 0,
+      "missing": 0,
+      "n": 78
+    },
+    "8": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 1,
+      "correct": 70,
+      "invalid": 0,
+      "missing": 0,
+      "n": 70
+    },
+    "9": {
+      "accuracy": 0.9852941176470589,
+      "chapter_mean_accuracy": 0.9852941176470589,
+      "chapters": 1,
+      "correct": 67,
+      "invalid": 0,
+      "missing": 0,
+      "n": 68
+    }
+  },
+  "by_kind": {
+    "extended": {
+      "accuracy": 0.9821428571428571,
+      "chapter_mean_accuracy": 0.9848484848484849,
+      "chapters": 22,
+      "correct": 55,
+      "invalid": 0,
+      "missing": 0,
+      "n": 56
+    },
+    "placeholder_prefix": {
+      "accuracy": 0.8545454545454545,
+      "chapter_mean_accuracy": 0.8666666666666667,
+      "chapters": 6,
+      "correct": 47,
+      "invalid": 0,
+      "missing": 0,
+      "n": 55
+    },
+    "substituted": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 22,
+      "correct": 56,
+      "invalid": 0,
+      "missing": 0,
+      "n": 56
+    }
+  },
+  "by_type": {
+    "code_to_description": {
+      "accuracy": 1.0,
+      "chapter_mean_accuracy": 1.0,
+      "chapters": 22,
+      "correct": 500,
+      "invalid": 0,
+      "missing": 0,
+      "n": 500
+    },
+    "description_to_code": {
+      "accuracy": 0.966,
+      "chapter_mean_accuracy": 0.9677206851119895,
+      "chapters": 22,
+      "correct": 483,
+      "invalid": 2,
+      "missing": 0,
+      "n": 500
+    },
+    "status": {
+      "accuracy": 0.9780439121756487,
+      "chapter_mean_accuracy": 0.9831103372434018,
+      "chapters": 22,
+      "correct": 490,
+      "invalid": 0,
+      "missing": 0,
+      "n": 501
+    }
+  },
+  "code_set": [
+    "ICD-10-CM FY2027 (October 1, 2026 release)"
+  ],
+  "n_probes": 1501,
+  "n_responses": 1501,
+  "overall": {
+    "accuracy": 0.9813457694870087,
+    "chapter_mean_accuracy": 0.9828895006424113,
+    "chapters": 22,
+    "correct": 1473,
+    "invalid": 2,
+    "missing": 0,
+    "n": 1501
+  },
+  "reader": 2,
+  "status_table": {
+    "billable": {
+      "billable": 165,
+      "header": 0,
+      "invalid": 0,
+      "missing": 0,
+      "not_a_code": 2
+    },
+    "header": {
+      "billable": 0,
+      "header": 167,
+      "invalid": 0,
+      "missing": 0,
+      "not_a_code": 0
+    },
+    "not_a_code": {
+      "billable": 1,
+      "header": 8,
+      "invalid": 0,
+      "missing": 0,
+      "not_a_code": 158
+    }
+  },
+  "unknown_response_ids": 0
+}

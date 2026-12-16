@@ -1,0 +1,9071 @@
+{
+  "cost_usd": 5.862804,
+  "input_ratio_to_chars_div_4": 1.6232608013390522,
+  "input_tokens": {
+    "max": 294,
+    "mean": 124.05129913391073,
+    "min": 63,
+    "total": 186201
+  },
+  "items": 1501,
+  "model": "claude-opus-5-5",
+  "output_tokens": {
+    "max": 1373,
+    "mean": 170.4863424383744,
+    "min": 35,
+    "total": 255900
+  },
+  "per_item": {
+    "c2d-0001": {
+      "cost_usd": 0.001408,
+      "input_tokens": 132,
+      "output_tokens": 44,
+      "replies": 1
+    },
+    "c2d-0002": {
+      "cost_usd": 0.003716,
+      "input_tokens": 184,
+      "output_tokens": 149,
+      "replies": 1
+    },
+    "c2d-0003": {
+      "cost_usd": 0.002252,
+      "input_tokens": 128,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "c2d-0004": {
+      "cost_usd": 0.00144,
+      "input_tokens": 150,
+      "output_tokens": 42,
+      "replies": 1
+    },
+    "c2d-0005": {
+      "cost_usd": 0.001936,
+      "input_tokens": 164,
+      "output_tokens": 64,
+      "replies": 1
+    },
+    "c2d-0006": {
+      "cost_usd": 0.003348,
+      "input_tokens": 127,
+      "output_tokens": 142,
+      "replies": 1
+    },
+    "c2d-0007": {
+      "cost_usd": 0.002492,
+      "input_tokens": 123,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "c2d-0008": {
+      "cost_usd": 0.002176,
+      "input_tokens": 189,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "c2d-0009": {
+      "cost_usd": 0.002252,
+      "input_tokens": 228,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0010": {
+      "cost_usd": 0.001848,
+      "input_tokens": 152,
+      "output_tokens": 62,
+      "replies": 1
+    },
+    "c2d-0011": {
+      "cost_usd": 0.002896,
+      "input_tokens": 159,
+      "output_tokens": 113,
+      "replies": 1
+    },
+    "c2d-0012": {
+      "cost_usd": 0.00308,
+      "input_tokens": 120,
+      "output_tokens": 130,
+      "replies": 1
+    },
+    "c2d-0013": {
+      "cost_usd": 0.006612,
+      "input_tokens": 183,
+      "output_tokens": 294,
+      "replies": 1
+    },
+    "c2d-0014": {
+      "cost_usd": 0.004624,
+      "input_tokens": 131,
+      "output_tokens": 205,
+      "replies": 1
+    },
+    "c2d-0015": {
+      "cost_usd": 0.00292,
+      "input_tokens": 130,
+      "output_tokens": 120,
+      "replies": 1
+    },
+    "c2d-0016": {
+      "cost_usd": 0.002384,
+      "input_tokens": 121,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "c2d-0017": {
+      "cost_usd": 0.00294,
+      "input_tokens": 210,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "c2d-0018": {
+      "cost_usd": 0.0018,
+      "input_tokens": 165,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "c2d-0019": {
+      "cost_usd": 0.002752,
+      "input_tokens": 143,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "c2d-0020": {
+      "cost_usd": 0.003088,
+      "input_tokens": 142,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "c2d-0021": {
+      "cost_usd": 0.00286,
+      "input_tokens": 155,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "c2d-0022": {
+      "cost_usd": 0.002104,
+      "input_tokens": 131,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "c2d-0023": {
+      "cost_usd": 0.002188,
+      "input_tokens": 127,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "c2d-0024": {
+      "cost_usd": 0.004044,
+      "input_tokens": 131,
+      "output_tokens": 176,
+      "replies": 1
+    },
+    "c2d-0025": {
+      "cost_usd": 0.00398,
+      "input_tokens": 130,
+      "output_tokens": 173,
+      "replies": 1
+    },
+    "c2d-0026": {
+      "cost_usd": 0.003888,
+      "input_tokens": 177,
+      "output_tokens": 159,
+      "replies": 1
+    },
+    "c2d-0027": {
+      "cost_usd": 0.003736,
+      "input_tokens": 199,
+      "output_tokens": 147,
+      "replies": 1
+    },
+    "c2d-0028": {
+      "cost_usd": 0.002084,
+      "input_tokens": 141,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0029": {
+      "cost_usd": 0.003112,
+      "input_tokens": 163,
+      "output_tokens": 123,
+      "replies": 1
+    },
+    "c2d-0030": {
+      "cost_usd": 0.005116,
+      "input_tokens": 169,
+      "output_tokens": 222,
+      "replies": 1
+    },
+    "c2d-0031": {
+      "cost_usd": 0.002252,
+      "input_tokens": 223,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "c2d-0032": {
+      "cost_usd": 0.00226,
+      "input_tokens": 190,
+      "output_tokens": 75,
+      "replies": 1
+    },
+    "c2d-0033": {
+      "cost_usd": 0.00258,
+      "input_tokens": 170,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "c2d-0034": {
+      "cost_usd": 0.002256,
+      "input_tokens": 194,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "c2d-0035": {
+      "cost_usd": 0.002692,
+      "input_tokens": 158,
+      "output_tokens": 103,
+      "replies": 1
+    },
+    "c2d-0036": {
+      "cost_usd": 0.003344,
+      "input_tokens": 156,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "c2d-0037": {
+      "cost_usd": 0.003184,
+      "input_tokens": 116,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "c2d-0038": {
+      "cost_usd": 0.001716,
+      "input_tokens": 129,
+      "output_tokens": 60,
+      "replies": 1
+    },
+    "c2d-0039": {
+      "cost_usd": 0.003072,
+      "input_tokens": 143,
+      "output_tokens": 125,
+      "replies": 1
+    },
+    "c2d-0040": {
+      "cost_usd": 0.002228,
+      "input_tokens": 182,
+      "output_tokens": 75,
+      "replies": 1
+    },
+    "c2d-0041": {
+      "cost_usd": 0.007596,
+      "input_tokens": 169,
+      "output_tokens": 346,
+      "replies": 1
+    },
+    "c2d-0042": {
+      "cost_usd": 0.001968,
+      "input_tokens": 157,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0043": {
+      "cost_usd": 0.003516,
+      "input_tokens": 144,
+      "output_tokens": 147,
+      "replies": 1
+    },
+    "c2d-0044": {
+      "cost_usd": 0.001848,
+      "input_tokens": 122,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "c2d-0045": {
+      "cost_usd": 0.007528,
+      "input_tokens": 192,
+      "output_tokens": 338,
+      "replies": 1
+    },
+    "c2d-0046": {
+      "cost_usd": 0.001744,
+      "input_tokens": 151,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "c2d-0047": {
+      "cost_usd": 0.001828,
+      "input_tokens": 162,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "c2d-0048": {
+      "cost_usd": 0.003348,
+      "input_tokens": 127,
+      "output_tokens": 142,
+      "replies": 1
+    },
+    "c2d-0049": {
+      "cost_usd": 0.001548,
+      "input_tokens": 137,
+      "output_tokens": 50,
+      "replies": 1
+    },
+    "c2d-0050": {
+      "cost_usd": 0.002532,
+      "input_tokens": 133,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "c2d-0051": {
+      "cost_usd": 0.003484,
+      "input_tokens": 191,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "c2d-0052": {
+      "cost_usd": 0.002232,
+      "input_tokens": 158,
+      "output_tokens": 80,
+      "replies": 1
+    },
+    "c2d-0053": {
+      "cost_usd": 0.003228,
+      "input_tokens": 172,
+      "output_tokens": 127,
+      "replies": 1
+    },
+    "c2d-0054": {
+      "cost_usd": 0.001744,
+      "input_tokens": 156,
+      "output_tokens": 56,
+      "replies": 1
+    },
+    "c2d-0055": {
+      "cost_usd": 0.001808,
+      "input_tokens": 142,
+      "output_tokens": 62,
+      "replies": 1
+    },
+    "c2d-0056": {
+      "cost_usd": 0.00208,
+      "input_tokens": 185,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0057": {
+      "cost_usd": 0.0037,
+      "input_tokens": 205,
+      "output_tokens": 144,
+      "replies": 1
+    },
+    "c2d-0058": {
+      "cost_usd": 0.002788,
+      "input_tokens": 132,
+      "output_tokens": 113,
+      "replies": 1
+    },
+    "c2d-0059": {
+      "cost_usd": 0.002112,
+      "input_tokens": 188,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "c2d-0060": {
+      "cost_usd": 0.003692,
+      "input_tokens": 138,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "c2d-0061": {
+      "cost_usd": 0.00288,
+      "input_tokens": 190,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "c2d-0062": {
+      "cost_usd": 0.002344,
+      "input_tokens": 186,
+      "output_tokens": 80,
+      "replies": 1
+    },
+    "c2d-0063": {
+      "cost_usd": 0.0015,
+      "input_tokens": 125,
+      "output_tokens": 50,
+      "replies": 1
+    },
+    "c2d-0064": {
+      "cost_usd": 0.002368,
+      "input_tokens": 167,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0065": {
+      "cost_usd": 0.011416,
+      "input_tokens": 189,
+      "output_tokens": 533,
+      "replies": 1
+    },
+    "c2d-0066": {
+      "cost_usd": 0.007624,
+      "input_tokens": 181,
+      "output_tokens": 345,
+      "replies": 1
+    },
+    "c2d-0067": {
+      "cost_usd": 0.002756,
+      "input_tokens": 154,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "c2d-0068": {
+      "cost_usd": 0.002196,
+      "input_tokens": 159,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "c2d-0069": {
+      "cost_usd": 0.002324,
+      "input_tokens": 146,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "c2d-0070": {
+      "cost_usd": 0.00172,
+      "input_tokens": 145,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "c2d-0071": {
+      "cost_usd": 0.002896,
+      "input_tokens": 209,
+      "output_tokens": 103,
+      "replies": 1
+    },
+    "c2d-0072": {
+      "cost_usd": 0.004608,
+      "input_tokens": 177,
+      "output_tokens": 195,
+      "replies": 1
+    },
+    "c2d-0073": {
+      "cost_usd": 0.00652,
+      "input_tokens": 130,
+      "output_tokens": 300,
+      "replies": 1
+    },
+    "c2d-0074": {
+      "cost_usd": 0.006592,
+      "input_tokens": 183,
+      "output_tokens": 293,
+      "replies": 1
+    },
+    "c2d-0075": {
+      "cost_usd": 0.002832,
+      "input_tokens": 183,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "c2d-0076": {
+      "cost_usd": 0.002192,
+      "input_tokens": 123,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0077": {
+      "cost_usd": 0.00194,
+      "input_tokens": 145,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "c2d-0078": {
+      "cost_usd": 0.002044,
+      "input_tokens": 156,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "c2d-0079": {
+      "cost_usd": 0.002056,
+      "input_tokens": 159,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "c2d-0080": {
+      "cost_usd": 0.005432,
+      "input_tokens": 143,
+      "output_tokens": 243,
+      "replies": 1
+    },
+    "c2d-0081": {
+      "cost_usd": 0.005888,
+      "input_tokens": 127,
+      "output_tokens": 269,
+      "replies": 1
+    },
+    "c2d-0082": {
+      "cost_usd": 0.001996,
+      "input_tokens": 164,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0083": {
+      "cost_usd": 0.003116,
+      "input_tokens": 149,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "c2d-0084": {
+      "cost_usd": 0.004764,
+      "input_tokens": 256,
+      "output_tokens": 187,
+      "replies": 1
+    },
+    "c2d-0085": {
+      "cost_usd": 0.003852,
+      "input_tokens": 153,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "c2d-0086": {
+      "cost_usd": 0.007088,
+      "input_tokens": 217,
+      "output_tokens": 311,
+      "replies": 1
+    },
+    "c2d-0087": {
+      "cost_usd": 0.002016,
+      "input_tokens": 139,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "c2d-0088": {
+      "cost_usd": 0.002656,
+      "input_tokens": 114,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "c2d-0089": {
+      "cost_usd": 0.001936,
+      "input_tokens": 184,
+      "output_tokens": 60,
+      "replies": 1
+    },
+    "c2d-0090": {
+      "cost_usd": 0.003176,
+      "input_tokens": 169,
+      "output_tokens": 125,
+      "replies": 1
+    },
+    "c2d-0091": {
+      "cost_usd": 0.0035,
+      "input_tokens": 140,
+      "output_tokens": 147,
+      "replies": 1
+    },
+    "c2d-0092": {
+      "cost_usd": 0.003748,
+      "input_tokens": 132,
+      "output_tokens": 161,
+      "replies": 1
+    },
+    "c2d-0093": {
+      "cost_usd": 0.001816,
+      "input_tokens": 199,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "c2d-0094": {
+      "cost_usd": 0.002152,
+      "input_tokens": 208,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "c2d-0095": {
+      "cost_usd": 0.002624,
+      "input_tokens": 181,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "c2d-0096": {
+      "cost_usd": 0.002524,
+      "input_tokens": 246,
+      "output_tokens": 77,
+      "replies": 1
+    },
+    "c2d-0097": {
+      "cost_usd": 0.00228,
+      "input_tokens": 140,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "c2d-0098": {
+      "cost_usd": 0.003128,
+      "input_tokens": 217,
+      "output_tokens": 113,
+      "replies": 1
+    },
+    "c2d-0099": {
+      "cost_usd": 0.003148,
+      "input_tokens": 152,
+      "output_tokens": 127,
+      "replies": 1
+    },
+    "c2d-0100": {
+      "cost_usd": 0.002088,
+      "input_tokens": 197,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "c2d-0101": {
+      "cost_usd": 0.002184,
+      "input_tokens": 156,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "c2d-0102": {
+      "cost_usd": 0.002096,
+      "input_tokens": 144,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0103": {
+      "cost_usd": 0.002172,
+      "input_tokens": 183,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "c2d-0104": {
+      "cost_usd": 0.001548,
+      "input_tokens": 132,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "c2d-0105": {
+      "cost_usd": 0.004276,
+      "input_tokens": 204,
+      "output_tokens": 173,
+      "replies": 1
+    },
+    "c2d-0106": {
+      "cost_usd": 0.002536,
+      "input_tokens": 219,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "c2d-0107": {
+      "cost_usd": 0.001852,
+      "input_tokens": 138,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "c2d-0108": {
+      "cost_usd": 0.004616,
+      "input_tokens": 139,
+      "output_tokens": 203,
+      "replies": 1
+    },
+    "c2d-0109": {
+      "cost_usd": 0.00554,
+      "input_tokens": 145,
+      "output_tokens": 248,
+      "replies": 1
+    },
+    "c2d-0110": {
+      "cost_usd": 0.002908,
+      "input_tokens": 152,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "c2d-0111": {
+      "cost_usd": 0.002044,
+      "input_tokens": 141,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "c2d-0112": {
+      "cost_usd": 0.002376,
+      "input_tokens": 154,
+      "output_tokens": 88,
+      "replies": 1
+    },
+    "c2d-0113": {
+      "cost_usd": 0.008988,
+      "input_tokens": 247,
+      "output_tokens": 400,
+      "replies": 1
+    },
+    "c2d-0114": {
+      "cost_usd": 0.001692,
+      "input_tokens": 128,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "c2d-0115": {
+      "cost_usd": 0.00242,
+      "input_tokens": 135,
+      "output_tokens": 94,
+      "replies": 1
+    },
+    "c2d-0116": {
+      "cost_usd": 0.002704,
+      "input_tokens": 126,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "c2d-0117": {
+      "cost_usd": 0.001664,
+      "input_tokens": 146,
+      "output_tokens": 54,
+      "replies": 1
+    },
+    "c2d-0118": {
+      "cost_usd": 0.001568,
+      "input_tokens": 142,
+      "output_tokens": 50,
+      "replies": 1
+    },
+    "c2d-0119": {
+      "cost_usd": 0.002644,
+      "input_tokens": 126,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "c2d-0120": {
+      "cost_usd": 0.004516,
+      "input_tokens": 144,
+      "output_tokens": 197,
+      "replies": 1
+    },
+    "c2d-0121": {
+      "cost_usd": 0.003104,
+      "input_tokens": 156,
+      "output_tokens": 124,
+      "replies": 1
+    },
+    "c2d-0122": {
+      "cost_usd": 0.002528,
+      "input_tokens": 162,
+      "output_tokens": 94,
+      "replies": 1
+    },
+    "c2d-0123": {
+      "cost_usd": 0.005232,
+      "input_tokens": 203,
+      "output_tokens": 221,
+      "replies": 1
+    },
+    "c2d-0124": {
+      "cost_usd": 0.002864,
+      "input_tokens": 251,
+      "output_tokens": 93,
+      "replies": 1
+    },
+    "c2d-0125": {
+      "cost_usd": 0.00232,
+      "input_tokens": 125,
+      "output_tokens": 91,
+      "replies": 1
+    },
+    "c2d-0126": {
+      "cost_usd": 0.002864,
+      "input_tokens": 151,
+      "output_tokens": 113,
+      "replies": 1
+    },
+    "c2d-0127": {
+      "cost_usd": 0.002852,
+      "input_tokens": 168,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "c2d-0128": {
+      "cost_usd": 0.00316,
+      "input_tokens": 125,
+      "output_tokens": 133,
+      "replies": 1
+    },
+    "c2d-0129": {
+      "cost_usd": 0.004992,
+      "input_tokens": 208,
+      "output_tokens": 208,
+      "replies": 1
+    },
+    "c2d-0130": {
+      "cost_usd": 0.003676,
+      "input_tokens": 239,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "c2d-0131": {
+      "cost_usd": 0.0069,
+      "input_tokens": 195,
+      "output_tokens": 306,
+      "replies": 1
+    },
+    "c2d-0132": {
+      "cost_usd": 0.002828,
+      "input_tokens": 177,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "c2d-0133": {
+      "cost_usd": 0.003108,
+      "input_tokens": 112,
+      "output_tokens": 133,
+      "replies": 1
+    },
+    "c2d-0134": {
+      "cost_usd": 0.002804,
+      "input_tokens": 161,
+      "output_tokens": 108,
+      "replies": 1
+    },
+    "c2d-0135": {
+      "cost_usd": 0.00286,
+      "input_tokens": 155,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "c2d-0136": {
+      "cost_usd": 0.002496,
+      "input_tokens": 194,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "c2d-0137": {
+      "cost_usd": 0.002268,
+      "input_tokens": 157,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "c2d-0138": {
+      "cost_usd": 0.001544,
+      "input_tokens": 186,
+      "output_tokens": 40,
+      "replies": 1
+    },
+    "c2d-0139": {
+      "cost_usd": 0.00506,
+      "input_tokens": 200,
+      "output_tokens": 213,
+      "replies": 1
+    },
+    "c2d-0140": {
+      "cost_usd": 0.001664,
+      "input_tokens": 136,
+      "output_tokens": 56,
+      "replies": 1
+    },
+    "c2d-0141": {
+      "cost_usd": 0.002496,
+      "input_tokens": 124,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "c2d-0142": {
+      "cost_usd": 0.001668,
+      "input_tokens": 172,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "c2d-0143": {
+      "cost_usd": 0.003812,
+      "input_tokens": 158,
+      "output_tokens": 159,
+      "replies": 1
+    },
+    "c2d-0144": {
+      "cost_usd": 0.005048,
+      "input_tokens": 162,
+      "output_tokens": 220,
+      "replies": 1
+    },
+    "c2d-0145": {
+      "cost_usd": 0.003916,
+      "input_tokens": 229,
+      "output_tokens": 150,
+      "replies": 1
+    },
+    "c2d-0146": {
+      "cost_usd": 0.001572,
+      "input_tokens": 123,
+      "output_tokens": 54,
+      "replies": 1
+    },
+    "c2d-0147": {
+      "cost_usd": 0.002824,
+      "input_tokens": 176,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "c2d-0148": {
+      "cost_usd": 0.002976,
+      "input_tokens": 194,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "c2d-0149": {
+      "cost_usd": 0.003392,
+      "input_tokens": 153,
+      "output_tokens": 139,
+      "replies": 1
+    },
+    "c2d-0150": {
+      "cost_usd": 0.00324,
+      "input_tokens": 120,
+      "output_tokens": 138,
+      "replies": 1
+    },
+    "c2d-0151": {
+      "cost_usd": 0.00148,
+      "input_tokens": 140,
+      "output_tokens": 46,
+      "replies": 1
+    },
+    "c2d-0152": {
+      "cost_usd": 0.00196,
+      "input_tokens": 165,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "c2d-0153": {
+      "cost_usd": 0.003992,
+      "input_tokens": 188,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "c2d-0154": {
+      "cost_usd": 0.004092,
+      "input_tokens": 148,
+      "output_tokens": 175,
+      "replies": 1
+    },
+    "c2d-0155": {
+      "cost_usd": 0.002452,
+      "input_tokens": 138,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "c2d-0156": {
+      "cost_usd": 0.002676,
+      "input_tokens": 114,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "c2d-0157": {
+      "cost_usd": 0.001592,
+      "input_tokens": 128,
+      "output_tokens": 54,
+      "replies": 1
+    },
+    "c2d-0158": {
+      "cost_usd": 0.00326,
+      "input_tokens": 125,
+      "output_tokens": 138,
+      "replies": 1
+    },
+    "c2d-0159": {
+      "cost_usd": 0.003408,
+      "input_tokens": 132,
+      "output_tokens": 144,
+      "replies": 1
+    },
+    "c2d-0160": {
+      "cost_usd": 0.003076,
+      "input_tokens": 169,
+      "output_tokens": 120,
+      "replies": 1
+    },
+    "c2d-0161": {
+      "cost_usd": 0.00306,
+      "input_tokens": 180,
+      "output_tokens": 117,
+      "replies": 1
+    },
+    "c2d-0162": {
+      "cost_usd": 0.00382,
+      "input_tokens": 140,
+      "output_tokens": 163,
+      "replies": 1
+    },
+    "c2d-0163": {
+      "cost_usd": 0.002192,
+      "input_tokens": 133,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "c2d-0164": {
+      "cost_usd": 0.001784,
+      "input_tokens": 151,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "c2d-0165": {
+      "cost_usd": 0.003204,
+      "input_tokens": 256,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "c2d-0166": {
+      "cost_usd": 0.005392,
+      "input_tokens": 133,
+      "output_tokens": 243,
+      "replies": 1
+    },
+    "c2d-0167": {
+      "cost_usd": 0.001832,
+      "input_tokens": 163,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "c2d-0168": {
+      "cost_usd": 0.002156,
+      "input_tokens": 224,
+      "output_tokens": 63,
+      "replies": 1
+    },
+    "c2d-0169": {
+      "cost_usd": 0.00308,
+      "input_tokens": 230,
+      "output_tokens": 108,
+      "replies": 1
+    },
+    "c2d-0170": {
+      "cost_usd": 0.002828,
+      "input_tokens": 202,
+      "output_tokens": 101,
+      "replies": 1
+    },
+    "c2d-0171": {
+      "cost_usd": 0.002456,
+      "input_tokens": 169,
+      "output_tokens": 89,
+      "replies": 1
+    },
+    "c2d-0172": {
+      "cost_usd": 0.002048,
+      "input_tokens": 157,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "c2d-0173": {
+      "cost_usd": 0.001384,
+      "input_tokens": 136,
+      "output_tokens": 42,
+      "replies": 1
+    },
+    "c2d-0174": {
+      "cost_usd": 0.002868,
+      "input_tokens": 147,
+      "output_tokens": 114,
+      "replies": 1
+    },
+    "c2d-0175": {
+      "cost_usd": 0.002072,
+      "input_tokens": 118,
+      "output_tokens": 80,
+      "replies": 1
+    },
+    "c2d-0176": {
+      "cost_usd": 0.005112,
+      "input_tokens": 213,
+      "output_tokens": 213,
+      "replies": 1
+    },
+    "c2d-0177": {
+      "cost_usd": 0.002188,
+      "input_tokens": 122,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0178": {
+      "cost_usd": 0.003812,
+      "input_tokens": 133,
+      "output_tokens": 164,
+      "replies": 1
+    },
+    "c2d-0179": {
+      "cost_usd": 0.002756,
+      "input_tokens": 199,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "c2d-0180": {
+      "cost_usd": 0.002224,
+      "input_tokens": 136,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "c2d-0181": {
+      "cost_usd": 0.003192,
+      "input_tokens": 163,
+      "output_tokens": 127,
+      "replies": 1
+    },
+    "c2d-0182": {
+      "cost_usd": 0.003124,
+      "input_tokens": 131,
+      "output_tokens": 130,
+      "replies": 1
+    },
+    "c2d-0183": {
+      "cost_usd": 0.00236,
+      "input_tokens": 140,
+      "output_tokens": 90,
+      "replies": 1
+    },
+    "c2d-0184": {
+      "cost_usd": 0.002084,
+      "input_tokens": 221,
+      "output_tokens": 60,
+      "replies": 1
+    },
+    "c2d-0185": {
+      "cost_usd": 0.00296,
+      "input_tokens": 205,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "c2d-0186": {
+      "cost_usd": 0.002308,
+      "input_tokens": 127,
+      "output_tokens": 90,
+      "replies": 1
+    },
+    "c2d-0187": {
+      "cost_usd": 0.002196,
+      "input_tokens": 139,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "c2d-0188": {
+      "cost_usd": 0.001988,
+      "input_tokens": 207,
+      "output_tokens": 58,
+      "replies": 1
+    },
+    "c2d-0189": {
+      "cost_usd": 0.003472,
+      "input_tokens": 188,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "c2d-0190": {
+      "cost_usd": 0.002064,
+      "input_tokens": 181,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0191": {
+      "cost_usd": 0.00714,
+      "input_tokens": 165,
+      "output_tokens": 324,
+      "replies": 1
+    },
+    "c2d-0192": {
+      "cost_usd": 0.004728,
+      "input_tokens": 172,
+      "output_tokens": 202,
+      "replies": 1
+    },
+    "c2d-0193": {
+      "cost_usd": 0.002844,
+      "input_tokens": 141,
+      "output_tokens": 114,
+      "replies": 1
+    },
+    "c2d-0194": {
+      "cost_usd": 0.003076,
+      "input_tokens": 134,
+      "output_tokens": 127,
+      "replies": 1
+    },
+    "c2d-0195": {
+      "cost_usd": 0.001652,
+      "input_tokens": 148,
+      "output_tokens": 53,
+      "replies": 1
+    },
+    "c2d-0196": {
+      "cost_usd": 0.0018,
+      "input_tokens": 165,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "c2d-0197": {
+      "cost_usd": 0.002232,
+      "input_tokens": 188,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "c2d-0198": {
+      "cost_usd": 0.002912,
+      "input_tokens": 178,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "c2d-0199": {
+      "cost_usd": 0.004304,
+      "input_tokens": 121,
+      "output_tokens": 191,
+      "replies": 1
+    },
+    "c2d-0200": {
+      "cost_usd": 0.004428,
+      "input_tokens": 172,
+      "output_tokens": 187,
+      "replies": 1
+    },
+    "c2d-0201": {
+      "cost_usd": 0.00316,
+      "input_tokens": 135,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "c2d-0202": {
+      "cost_usd": 0.002172,
+      "input_tokens": 183,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "c2d-0203": {
+      "cost_usd": 0.002284,
+      "input_tokens": 156,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "c2d-0204": {
+      "cost_usd": 0.002836,
+      "input_tokens": 174,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "c2d-0205": {
+      "cost_usd": 0.00162,
+      "input_tokens": 145,
+      "output_tokens": 52,
+      "replies": 1
+    },
+    "c2d-0206": {
+      "cost_usd": 0.003304,
+      "input_tokens": 151,
+      "output_tokens": 135,
+      "replies": 1
+    },
+    "c2d-0207": {
+      "cost_usd": 0.001824,
+      "input_tokens": 161,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "c2d-0208": {
+      "cost_usd": 0.002228,
+      "input_tokens": 147,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "c2d-0209": {
+      "cost_usd": 0.00282,
+      "input_tokens": 150,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "c2d-0210": {
+      "cost_usd": 0.005468,
+      "input_tokens": 167,
+      "output_tokens": 240,
+      "replies": 1
+    },
+    "c2d-0211": {
+      "cost_usd": 0.003484,
+      "input_tokens": 191,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "c2d-0212": {
+      "cost_usd": 0.003804,
+      "input_tokens": 186,
+      "output_tokens": 153,
+      "replies": 1
+    },
+    "c2d-0213": {
+      "cost_usd": 0.003528,
+      "input_tokens": 137,
+      "output_tokens": 149,
+      "replies": 1
+    },
+    "c2d-0214": {
+      "cost_usd": 0.001984,
+      "input_tokens": 156,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "c2d-0215": {
+      "cost_usd": 0.001364,
+      "input_tokens": 126,
+      "output_tokens": 43,
+      "replies": 1
+    },
+    "c2d-0216": {
+      "cost_usd": 0.00206,
+      "input_tokens": 160,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "c2d-0217": {
+      "cost_usd": 0.004484,
+      "input_tokens": 146,
+      "output_tokens": 195,
+      "replies": 1
+    },
+    "c2d-0218": {
+      "cost_usd": 0.003348,
+      "input_tokens": 192,
+      "output_tokens": 129,
+      "replies": 1
+    },
+    "c2d-0219": {
+      "cost_usd": 0.00202,
+      "input_tokens": 170,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0220": {
+      "cost_usd": 0.002312,
+      "input_tokens": 153,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0221": {
+      "cost_usd": 0.00334,
+      "input_tokens": 160,
+      "output_tokens": 135,
+      "replies": 1
+    },
+    "c2d-0222": {
+      "cost_usd": 0.003044,
+      "input_tokens": 121,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "c2d-0223": {
+      "cost_usd": 0.001652,
+      "input_tokens": 133,
+      "output_tokens": 56,
+      "replies": 1
+    },
+    "c2d-0224": {
+      "cost_usd": 0.001844,
+      "input_tokens": 126,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0225": {
+      "cost_usd": 0.002488,
+      "input_tokens": 122,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "c2d-0226": {
+      "cost_usd": 0.001288,
+      "input_tokens": 147,
+      "output_tokens": 35,
+      "replies": 1
+    },
+    "c2d-0227": {
+      "cost_usd": 0.002204,
+      "input_tokens": 146,
+      "output_tokens": 81,
+      "replies": 1
+    },
+    "c2d-0228": {
+      "cost_usd": 0.002752,
+      "input_tokens": 168,
+      "output_tokens": 104,
+      "replies": 1
+    },
+    "c2d-0229": {
+      "cost_usd": 0.002232,
+      "input_tokens": 143,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "c2d-0230": {
+      "cost_usd": 0.00204,
+      "input_tokens": 190,
+      "output_tokens": 64,
+      "replies": 1
+    },
+    "c2d-0231": {
+      "cost_usd": 0.002604,
+      "input_tokens": 151,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "c2d-0232": {
+      "cost_usd": 0.008012,
+      "input_tokens": 228,
+      "output_tokens": 355,
+      "replies": 1
+    },
+    "c2d-0233": {
+      "cost_usd": 0.002584,
+      "input_tokens": 131,
+      "output_tokens": 103,
+      "replies": 1
+    },
+    "c2d-0234": {
+      "cost_usd": 0.002532,
+      "input_tokens": 198,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "c2d-0235": {
+      "cost_usd": 0.001664,
+      "input_tokens": 161,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "c2d-0236": {
+      "cost_usd": 0.002124,
+      "input_tokens": 231,
+      "output_tokens": 60,
+      "replies": 1
+    },
+    "c2d-0237": {
+      "cost_usd": 0.007264,
+      "input_tokens": 251,
+      "output_tokens": 313,
+      "replies": 1
+    },
+    "c2d-0238": {
+      "cost_usd": 0.003288,
+      "input_tokens": 162,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "c2d-0239": {
+      "cost_usd": 0.002512,
+      "input_tokens": 128,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "c2d-0240": {
+      "cost_usd": 0.004196,
+      "input_tokens": 124,
+      "output_tokens": 185,
+      "replies": 1
+    },
+    "c2d-0241": {
+      "cost_usd": 0.001652,
+      "input_tokens": 168,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "c2d-0242": {
+      "cost_usd": 0.00166,
+      "input_tokens": 160,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "c2d-0243": {
+      "cost_usd": 0.002292,
+      "input_tokens": 143,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "c2d-0244": {
+      "cost_usd": 0.00156,
+      "input_tokens": 145,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "c2d-0245": {
+      "cost_usd": 0.00342,
+      "input_tokens": 190,
+      "output_tokens": 133,
+      "replies": 1
+    },
+    "c2d-0246": {
+      "cost_usd": 0.001712,
+      "input_tokens": 163,
+      "output_tokens": 53,
+      "replies": 1
+    },
+    "c2d-0247": {
+      "cost_usd": 0.00252,
+      "input_tokens": 155,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "c2d-0248": {
+      "cost_usd": 0.007048,
+      "input_tokens": 142,
+      "output_tokens": 324,
+      "replies": 1
+    },
+    "c2d-0249": {
+      "cost_usd": 0.002076,
+      "input_tokens": 139,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0250": {
+      "cost_usd": 0.004,
+      "input_tokens": 145,
+      "output_tokens": 171,
+      "replies": 1
+    },
+    "c2d-0251": {
+      "cost_usd": 0.003164,
+      "input_tokens": 141,
+      "output_tokens": 130,
+      "replies": 1
+    },
+    "c2d-0252": {
+      "cost_usd": 0.002256,
+      "input_tokens": 184,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0253": {
+      "cost_usd": 0.003076,
+      "input_tokens": 214,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "c2d-0254": {
+      "cost_usd": 0.004248,
+      "input_tokens": 152,
+      "output_tokens": 182,
+      "replies": 1
+    },
+    "c2d-0255": {
+      "cost_usd": 0.006236,
+      "input_tokens": 129,
+      "output_tokens": 286,
+      "replies": 1
+    },
+    "c2d-0256": {
+      "cost_usd": 0.003472,
+      "input_tokens": 133,
+      "output_tokens": 147,
+      "replies": 1
+    },
+    "c2d-0257": {
+      "cost_usd": 0.00194,
+      "input_tokens": 130,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "c2d-0258": {
+      "cost_usd": 0.001784,
+      "input_tokens": 181,
+      "output_tokens": 53,
+      "replies": 1
+    },
+    "c2d-0259": {
+      "cost_usd": 0.003208,
+      "input_tokens": 182,
+      "output_tokens": 124,
+      "replies": 1
+    },
+    "c2d-0260": {
+      "cost_usd": 0.002092,
+      "input_tokens": 143,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0261": {
+      "cost_usd": 0.001972,
+      "input_tokens": 138,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "c2d-0262": {
+      "cost_usd": 0.0027,
+      "input_tokens": 125,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "c2d-0263": {
+      "cost_usd": 0.00344,
+      "input_tokens": 165,
+      "output_tokens": 139,
+      "replies": 1
+    },
+    "c2d-0264": {
+      "cost_usd": 0.0015,
+      "input_tokens": 120,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "c2d-0265": {
+      "cost_usd": 0.003808,
+      "input_tokens": 162,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "c2d-0266": {
+      "cost_usd": 0.001992,
+      "input_tokens": 198,
+      "output_tokens": 60,
+      "replies": 1
+    },
+    "c2d-0267": {
+      "cost_usd": 0.003136,
+      "input_tokens": 134,
+      "output_tokens": 130,
+      "replies": 1
+    },
+    "c2d-0268": {
+      "cost_usd": 0.00552,
+      "input_tokens": 140,
+      "output_tokens": 248,
+      "replies": 1
+    },
+    "c2d-0269": {
+      "cost_usd": 0.004172,
+      "input_tokens": 233,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "c2d-0270": {
+      "cost_usd": 0.00184,
+      "input_tokens": 155,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "c2d-0271": {
+      "cost_usd": 0.005088,
+      "input_tokens": 142,
+      "output_tokens": 226,
+      "replies": 1
+    },
+    "c2d-0272": {
+      "cost_usd": 0.00564,
+      "input_tokens": 165,
+      "output_tokens": 249,
+      "replies": 1
+    },
+    "c2d-0273": {
+      "cost_usd": 0.002312,
+      "input_tokens": 148,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "c2d-0274": {
+      "cost_usd": 0.001912,
+      "input_tokens": 233,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "c2d-0275": {
+      "cost_usd": 0.001436,
+      "input_tokens": 139,
+      "output_tokens": 44,
+      "replies": 1
+    },
+    "c2d-0276": {
+      "cost_usd": 0.00254,
+      "input_tokens": 160,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "c2d-0277": {
+      "cost_usd": 0.004436,
+      "input_tokens": 124,
+      "output_tokens": 197,
+      "replies": 1
+    },
+    "c2d-0278": {
+      "cost_usd": 0.002732,
+      "input_tokens": 103,
+      "output_tokens": 116,
+      "replies": 1
+    },
+    "c2d-0279": {
+      "cost_usd": 0.007216,
+      "input_tokens": 209,
+      "output_tokens": 319,
+      "replies": 1
+    },
+    "c2d-0280": {
+      "cost_usd": 0.002488,
+      "input_tokens": 212,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "c2d-0281": {
+      "cost_usd": 0.002764,
+      "input_tokens": 156,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "c2d-0282": {
+      "cost_usd": 0.00352,
+      "input_tokens": 150,
+      "output_tokens": 146,
+      "replies": 1
+    },
+    "c2d-0283": {
+      "cost_usd": 0.00252,
+      "input_tokens": 150,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "c2d-0284": {
+      "cost_usd": 0.002144,
+      "input_tokens": 141,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "c2d-0285": {
+      "cost_usd": 0.003412,
+      "input_tokens": 188,
+      "output_tokens": 133,
+      "replies": 1
+    },
+    "c2d-0286": {
+      "cost_usd": 0.005756,
+      "input_tokens": 294,
+      "output_tokens": 229,
+      "replies": 1
+    },
+    "c2d-0287": {
+      "cost_usd": 0.004628,
+      "input_tokens": 132,
+      "output_tokens": 205,
+      "replies": 1
+    },
+    "c2d-0288": {
+      "cost_usd": 0.002004,
+      "input_tokens": 186,
+      "output_tokens": 63,
+      "replies": 1
+    },
+    "c2d-0289": {
+      "cost_usd": 0.002476,
+      "input_tokens": 119,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "c2d-0290": {
+      "cost_usd": 0.002004,
+      "input_tokens": 151,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "c2d-0291": {
+      "cost_usd": 0.001316,
+      "input_tokens": 124,
+      "output_tokens": 41,
+      "replies": 1
+    },
+    "c2d-0292": {
+      "cost_usd": 0.002956,
+      "input_tokens": 204,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "c2d-0293": {
+      "cost_usd": 0.002864,
+      "input_tokens": 156,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "c2d-0294": {
+      "cost_usd": 0.00288,
+      "input_tokens": 150,
+      "output_tokens": 114,
+      "replies": 1
+    },
+    "c2d-0295": {
+      "cost_usd": 0.002304,
+      "input_tokens": 206,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "c2d-0296": {
+      "cost_usd": 0.001388,
+      "input_tokens": 132,
+      "output_tokens": 43,
+      "replies": 1
+    },
+    "c2d-0297": {
+      "cost_usd": 0.00368,
+      "input_tokens": 140,
+      "output_tokens": 156,
+      "replies": 1
+    },
+    "c2d-0298": {
+      "cost_usd": 0.003816,
+      "input_tokens": 189,
+      "output_tokens": 153,
+      "replies": 1
+    },
+    "c2d-0299": {
+      "cost_usd": 0.005332,
+      "input_tokens": 188,
+      "output_tokens": 229,
+      "replies": 1
+    },
+    "c2d-0300": {
+      "cost_usd": 0.006524,
+      "input_tokens": 171,
+      "output_tokens": 292,
+      "replies": 1
+    },
+    "c2d-0301": {
+      "cost_usd": 0.001884,
+      "input_tokens": 171,
+      "output_tokens": 60,
+      "replies": 1
+    },
+    "c2d-0302": {
+      "cost_usd": 0.003092,
+      "input_tokens": 153,
+      "output_tokens": 124,
+      "replies": 1
+    },
+    "c2d-0303": {
+      "cost_usd": 0.003204,
+      "input_tokens": 156,
+      "output_tokens": 129,
+      "replies": 1
+    },
+    "c2d-0304": {
+      "cost_usd": 0.00208,
+      "input_tokens": 230,
+      "output_tokens": 58,
+      "replies": 1
+    },
+    "c2d-0305": {
+      "cost_usd": 0.003772,
+      "input_tokens": 138,
+      "output_tokens": 161,
+      "replies": 1
+    },
+    "c2d-0306": {
+      "cost_usd": 0.003204,
+      "input_tokens": 161,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "c2d-0307": {
+      "cost_usd": 0.002428,
+      "input_tokens": 222,
+      "output_tokens": 77,
+      "replies": 1
+    },
+    "c2d-0308": {
+      "cost_usd": 0.004176,
+      "input_tokens": 124,
+      "output_tokens": 184,
+      "replies": 1
+    },
+    "c2d-0309": {
+      "cost_usd": 0.003308,
+      "input_tokens": 157,
+      "output_tokens": 134,
+      "replies": 1
+    },
+    "c2d-0310": {
+      "cost_usd": 0.001704,
+      "input_tokens": 141,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "c2d-0311": {
+      "cost_usd": 0.002452,
+      "input_tokens": 138,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "c2d-0312": {
+      "cost_usd": 0.003696,
+      "input_tokens": 209,
+      "output_tokens": 143,
+      "replies": 1
+    },
+    "c2d-0313": {
+      "cost_usd": 0.002344,
+      "input_tokens": 196,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "c2d-0314": {
+      "cost_usd": 0.001764,
+      "input_tokens": 156,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "c2d-0315": {
+      "cost_usd": 0.00452,
+      "input_tokens": 135,
+      "output_tokens": 199,
+      "replies": 1
+    },
+    "c2d-0316": {
+      "cost_usd": 0.00154,
+      "input_tokens": 140,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "c2d-0317": {
+      "cost_usd": 0.00656,
+      "input_tokens": 180,
+      "output_tokens": 292,
+      "replies": 1
+    },
+    "c2d-0318": {
+      "cost_usd": 0.003876,
+      "input_tokens": 199,
+      "output_tokens": 154,
+      "replies": 1
+    },
+    "c2d-0319": {
+      "cost_usd": 0.001712,
+      "input_tokens": 163,
+      "output_tokens": 53,
+      "replies": 1
+    },
+    "c2d-0320": {
+      "cost_usd": 0.00186,
+      "input_tokens": 195,
+      "output_tokens": 54,
+      "replies": 1
+    },
+    "c2d-0321": {
+      "cost_usd": 0.001808,
+      "input_tokens": 192,
+      "output_tokens": 52,
+      "replies": 1
+    },
+    "c2d-0322": {
+      "cost_usd": 0.004652,
+      "input_tokens": 118,
+      "output_tokens": 209,
+      "replies": 1
+    },
+    "c2d-0323": {
+      "cost_usd": 0.002708,
+      "input_tokens": 147,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "c2d-0324": {
+      "cost_usd": 0.002104,
+      "input_tokens": 176,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "c2d-0325": {
+      "cost_usd": 0.0044,
+      "input_tokens": 160,
+      "output_tokens": 188,
+      "replies": 1
+    },
+    "c2d-0326": {
+      "cost_usd": 0.002444,
+      "input_tokens": 206,
+      "output_tokens": 81,
+      "replies": 1
+    },
+    "c2d-0327": {
+      "cost_usd": 0.002232,
+      "input_tokens": 138,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "c2d-0328": {
+      "cost_usd": 0.003204,
+      "input_tokens": 166,
+      "output_tokens": 127,
+      "replies": 1
+    },
+    "c2d-0329": {
+      "cost_usd": 0.002456,
+      "input_tokens": 189,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0330": {
+      "cost_usd": 0.004456,
+      "input_tokens": 124,
+      "output_tokens": 198,
+      "replies": 1
+    },
+    "c2d-0331": {
+      "cost_usd": 0.001624,
+      "input_tokens": 151,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "c2d-0332": {
+      "cost_usd": 0.003116,
+      "input_tokens": 244,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "c2d-0333": {
+      "cost_usd": 0.0017,
+      "input_tokens": 170,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "c2d-0334": {
+      "cost_usd": 0.002548,
+      "input_tokens": 137,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "c2d-0335": {
+      "cost_usd": 0.003296,
+      "input_tokens": 219,
+      "output_tokens": 121,
+      "replies": 1
+    },
+    "c2d-0336": {
+      "cost_usd": 0.00164,
+      "input_tokens": 195,
+      "output_tokens": 43,
+      "replies": 1
+    },
+    "c2d-0337": {
+      "cost_usd": 0.008376,
+      "input_tokens": 154,
+      "output_tokens": 388,
+      "replies": 1
+    },
+    "c2d-0338": {
+      "cost_usd": 0.002292,
+      "input_tokens": 233,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "c2d-0339": {
+      "cost_usd": 0.001908,
+      "input_tokens": 172,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "c2d-0340": {
+      "cost_usd": 0.00178,
+      "input_tokens": 135,
+      "output_tokens": 62,
+      "replies": 1
+    },
+    "c2d-0341": {
+      "cost_usd": 0.004436,
+      "input_tokens": 144,
+      "output_tokens": 193,
+      "replies": 1
+    },
+    "c2d-0342": {
+      "cost_usd": 0.003196,
+      "input_tokens": 169,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "c2d-0343": {
+      "cost_usd": 0.00188,
+      "input_tokens": 180,
+      "output_tokens": 58,
+      "replies": 1
+    },
+    "c2d-0344": {
+      "cost_usd": 0.002104,
+      "input_tokens": 161,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "c2d-0345": {
+      "cost_usd": 0.00204,
+      "input_tokens": 125,
+      "output_tokens": 77,
+      "replies": 1
+    },
+    "c2d-0346": {
+      "cost_usd": 0.003008,
+      "input_tokens": 137,
+      "output_tokens": 123,
+      "replies": 1
+    },
+    "c2d-0347": {
+      "cost_usd": 0.002016,
+      "input_tokens": 179,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "c2d-0348": {
+      "cost_usd": 0.001852,
+      "input_tokens": 168,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "c2d-0349": {
+      "cost_usd": 0.002132,
+      "input_tokens": 203,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "c2d-0350": {
+      "cost_usd": 0.003964,
+      "input_tokens": 206,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "c2d-0351": {
+      "cost_usd": 0.004548,
+      "input_tokens": 182,
+      "output_tokens": 191,
+      "replies": 1
+    },
+    "c2d-0352": {
+      "cost_usd": 0.001924,
+      "input_tokens": 221,
+      "output_tokens": 52,
+      "replies": 1
+    },
+    "c2d-0353": {
+      "cost_usd": 0.00214,
+      "input_tokens": 155,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0354": {
+      "cost_usd": 0.004128,
+      "input_tokens": 152,
+      "output_tokens": 176,
+      "replies": 1
+    },
+    "c2d-0355": {
+      "cost_usd": 0.00218,
+      "input_tokens": 155,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "c2d-0356": {
+      "cost_usd": 0.002244,
+      "input_tokens": 136,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0357": {
+      "cost_usd": 0.00192,
+      "input_tokens": 150,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "c2d-0358": {
+      "cost_usd": 0.003048,
+      "input_tokens": 157,
+      "output_tokens": 121,
+      "replies": 1
+    },
+    "c2d-0359": {
+      "cost_usd": 0.002016,
+      "input_tokens": 144,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "c2d-0360": {
+      "cost_usd": 0.002412,
+      "input_tokens": 163,
+      "output_tokens": 88,
+      "replies": 1
+    },
+    "c2d-0361": {
+      "cost_usd": 0.009452,
+      "input_tokens": 163,
+      "output_tokens": 440,
+      "replies": 1
+    },
+    "c2d-0362": {
+      "cost_usd": 0.002712,
+      "input_tokens": 163,
+      "output_tokens": 103,
+      "replies": 1
+    },
+    "c2d-0363": {
+      "cost_usd": 0.00386,
+      "input_tokens": 155,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "c2d-0364": {
+      "cost_usd": 0.001588,
+      "input_tokens": 162,
+      "output_tokens": 47,
+      "replies": 1
+    },
+    "c2d-0365": {
+      "cost_usd": 0.002828,
+      "input_tokens": 157,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "c2d-0366": {
+      "cost_usd": 0.001564,
+      "input_tokens": 146,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "c2d-0367": {
+      "cost_usd": 0.004644,
+      "input_tokens": 146,
+      "output_tokens": 203,
+      "replies": 1
+    },
+    "c2d-0368": {
+      "cost_usd": 0.002844,
+      "input_tokens": 186,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "c2d-0369": {
+      "cost_usd": 0.005724,
+      "input_tokens": 146,
+      "output_tokens": 257,
+      "replies": 1
+    },
+    "c2d-0370": {
+      "cost_usd": 0.00216,
+      "input_tokens": 120,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "c2d-0371": {
+      "cost_usd": 0.002008,
+      "input_tokens": 172,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "c2d-0372": {
+      "cost_usd": 0.01422,
+      "input_tokens": 155,
+      "output_tokens": 680,
+      "replies": 1
+    },
+    "c2d-0373": {
+      "cost_usd": 0.002496,
+      "input_tokens": 134,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "c2d-0374": {
+      "cost_usd": 0.002544,
+      "input_tokens": 211,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0375": {
+      "cost_usd": 0.002092,
+      "input_tokens": 183,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "c2d-0376": {
+      "cost_usd": 0.002664,
+      "input_tokens": 186,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "c2d-0377": {
+      "cost_usd": 0.00212,
+      "input_tokens": 150,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0378": {
+      "cost_usd": 0.001636,
+      "input_tokens": 154,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "c2d-0379": {
+      "cost_usd": 0.004552,
+      "input_tokens": 158,
+      "output_tokens": 196,
+      "replies": 1
+    },
+    "c2d-0380": {
+      "cost_usd": 0.003796,
+      "input_tokens": 129,
+      "output_tokens": 164,
+      "replies": 1
+    },
+    "c2d-0381": {
+      "cost_usd": 0.002112,
+      "input_tokens": 118,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "c2d-0382": {
+      "cost_usd": 0.003976,
+      "input_tokens": 139,
+      "output_tokens": 171,
+      "replies": 1
+    },
+    "c2d-0383": {
+      "cost_usd": 0.002048,
+      "input_tokens": 107,
+      "output_tokens": 81,
+      "replies": 1
+    },
+    "c2d-0384": {
+      "cost_usd": 0.003356,
+      "input_tokens": 184,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "c2d-0385": {
+      "cost_usd": 0.002904,
+      "input_tokens": 146,
+      "output_tokens": 116,
+      "replies": 1
+    },
+    "c2d-0386": {
+      "cost_usd": 0.00242,
+      "input_tokens": 170,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "c2d-0387": {
+      "cost_usd": 0.002596,
+      "input_tokens": 214,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "c2d-0388": {
+      "cost_usd": 0.005404,
+      "input_tokens": 166,
+      "output_tokens": 237,
+      "replies": 1
+    },
+    "c2d-0389": {
+      "cost_usd": 0.00452,
+      "input_tokens": 225,
+      "output_tokens": 181,
+      "replies": 1
+    },
+    "c2d-0390": {
+      "cost_usd": 0.003304,
+      "input_tokens": 161,
+      "output_tokens": 133,
+      "replies": 1
+    },
+    "c2d-0391": {
+      "cost_usd": 0.003472,
+      "input_tokens": 153,
+      "output_tokens": 143,
+      "replies": 1
+    },
+    "c2d-0392": {
+      "cost_usd": 0.003,
+      "input_tokens": 205,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "c2d-0393": {
+      "cost_usd": 0.002036,
+      "input_tokens": 164,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "c2d-0394": {
+      "cost_usd": 0.004724,
+      "input_tokens": 141,
+      "output_tokens": 208,
+      "replies": 1
+    },
+    "c2d-0395": {
+      "cost_usd": 0.0022,
+      "input_tokens": 170,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0396": {
+      "cost_usd": 0.002104,
+      "input_tokens": 151,
+      "output_tokens": 75,
+      "replies": 1
+    },
+    "c2d-0397": {
+      "cost_usd": 0.001572,
+      "input_tokens": 148,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "c2d-0398": {
+      "cost_usd": 0.003716,
+      "input_tokens": 144,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "c2d-0399": {
+      "cost_usd": 0.002884,
+      "input_tokens": 161,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "c2d-0400": {
+      "cost_usd": 0.003104,
+      "input_tokens": 126,
+      "output_tokens": 130,
+      "replies": 1
+    },
+    "c2d-0401": {
+      "cost_usd": 0.001944,
+      "input_tokens": 166,
+      "output_tokens": 64,
+      "replies": 1
+    },
+    "c2d-0402": {
+      "cost_usd": 0.001796,
+      "input_tokens": 144,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "c2d-0403": {
+      "cost_usd": 0.003368,
+      "input_tokens": 242,
+      "output_tokens": 120,
+      "replies": 1
+    },
+    "c2d-0404": {
+      "cost_usd": 0.001652,
+      "input_tokens": 153,
+      "output_tokens": 52,
+      "replies": 1
+    },
+    "c2d-0405": {
+      "cost_usd": 0.004668,
+      "input_tokens": 182,
+      "output_tokens": 197,
+      "replies": 1
+    },
+    "c2d-0406": {
+      "cost_usd": 0.003432,
+      "input_tokens": 143,
+      "output_tokens": 143,
+      "replies": 1
+    },
+    "c2d-0407": {
+      "cost_usd": 0.001736,
+      "input_tokens": 129,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "c2d-0408": {
+      "cost_usd": 0.002664,
+      "input_tokens": 111,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "c2d-0409": {
+      "cost_usd": 0.003684,
+      "input_tokens": 166,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "c2d-0410": {
+      "cost_usd": 0.00218,
+      "input_tokens": 250,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "c2d-0411": {
+      "cost_usd": 0.002624,
+      "input_tokens": 116,
+      "output_tokens": 108,
+      "replies": 1
+    },
+    "c2d-0412": {
+      "cost_usd": 0.001376,
+      "input_tokens": 119,
+      "output_tokens": 45,
+      "replies": 1
+    },
+    "c2d-0413": {
+      "cost_usd": 0.001548,
+      "input_tokens": 147,
+      "output_tokens": 48,
+      "replies": 1
+    },
+    "c2d-0414": {
+      "cost_usd": 0.002888,
+      "input_tokens": 132,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "c2d-0415": {
+      "cost_usd": 0.003372,
+      "input_tokens": 148,
+      "output_tokens": 139,
+      "replies": 1
+    },
+    "c2d-0416": {
+      "cost_usd": 0.0016,
+      "input_tokens": 115,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "c2d-0417": {
+      "cost_usd": 0.004828,
+      "input_tokens": 147,
+      "output_tokens": 212,
+      "replies": 1
+    },
+    "c2d-0418": {
+      "cost_usd": 0.004228,
+      "input_tokens": 207,
+      "output_tokens": 170,
+      "replies": 1
+    },
+    "c2d-0419": {
+      "cost_usd": 0.003708,
+      "input_tokens": 122,
+      "output_tokens": 161,
+      "replies": 1
+    },
+    "c2d-0420": {
+      "cost_usd": 0.003052,
+      "input_tokens": 133,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "c2d-0421": {
+      "cost_usd": 0.003992,
+      "input_tokens": 128,
+      "output_tokens": 174,
+      "replies": 1
+    },
+    "c2d-0422": {
+      "cost_usd": 0.002968,
+      "input_tokens": 162,
+      "output_tokens": 116,
+      "replies": 1
+    },
+    "c2d-0423": {
+      "cost_usd": 0.002136,
+      "input_tokens": 154,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "c2d-0424": {
+      "cost_usd": 0.002348,
+      "input_tokens": 147,
+      "output_tokens": 88,
+      "replies": 1
+    },
+    "c2d-0425": {
+      "cost_usd": 0.00326,
+      "input_tokens": 115,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "c2d-0426": {
+      "cost_usd": 0.0041,
+      "input_tokens": 180,
+      "output_tokens": 169,
+      "replies": 1
+    },
+    "c2d-0427": {
+      "cost_usd": 0.00204,
+      "input_tokens": 135,
+      "output_tokens": 75,
+      "replies": 1
+    },
+    "c2d-0428": {
+      "cost_usd": 0.002656,
+      "input_tokens": 174,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "c2d-0429": {
+      "cost_usd": 0.005484,
+      "input_tokens": 191,
+      "output_tokens": 236,
+      "replies": 1
+    },
+    "c2d-0430": {
+      "cost_usd": 0.002368,
+      "input_tokens": 147,
+      "output_tokens": 89,
+      "replies": 1
+    },
+    "c2d-0431": {
+      "cost_usd": 0.001708,
+      "input_tokens": 157,
+      "output_tokens": 54,
+      "replies": 1
+    },
+    "c2d-0432": {
+      "cost_usd": 0.001448,
+      "input_tokens": 117,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "c2d-0433": {
+      "cost_usd": 0.003808,
+      "input_tokens": 147,
+      "output_tokens": 161,
+      "replies": 1
+    },
+    "c2d-0434": {
+      "cost_usd": 0.00426,
+      "input_tokens": 125,
+      "output_tokens": 188,
+      "replies": 1
+    },
+    "c2d-0435": {
+      "cost_usd": 0.002836,
+      "input_tokens": 219,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "c2d-0436": {
+      "cost_usd": 0.0051,
+      "input_tokens": 180,
+      "output_tokens": 219,
+      "replies": 1
+    },
+    "c2d-0437": {
+      "cost_usd": 0.004004,
+      "input_tokens": 146,
+      "output_tokens": 171,
+      "replies": 1
+    },
+    "c2d-0438": {
+      "cost_usd": 0.002396,
+      "input_tokens": 189,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "c2d-0439": {
+      "cost_usd": 0.002264,
+      "input_tokens": 141,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0440": {
+      "cost_usd": 0.002004,
+      "input_tokens": 196,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "c2d-0441": {
+      "cost_usd": 0.003024,
+      "input_tokens": 131,
+      "output_tokens": 125,
+      "replies": 1
+    },
+    "c2d-0442": {
+      "cost_usd": 0.00152,
+      "input_tokens": 145,
+      "output_tokens": 47,
+      "replies": 1
+    },
+    "c2d-0443": {
+      "cost_usd": 0.001636,
+      "input_tokens": 139,
+      "output_tokens": 54,
+      "replies": 1
+    },
+    "c2d-0444": {
+      "cost_usd": 0.003224,
+      "input_tokens": 146,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "c2d-0445": {
+      "cost_usd": 0.002636,
+      "input_tokens": 179,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "c2d-0446": {
+      "cost_usd": 0.002948,
+      "input_tokens": 147,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "c2d-0447": {
+      "cost_usd": 0.002772,
+      "input_tokens": 198,
+      "output_tokens": 99,
+      "replies": 1
+    },
+    "c2d-0448": {
+      "cost_usd": 0.002292,
+      "input_tokens": 133,
+      "output_tokens": 88,
+      "replies": 1
+    },
+    "c2d-0449": {
+      "cost_usd": 0.001972,
+      "input_tokens": 158,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0450": {
+      "cost_usd": 0.001976,
+      "input_tokens": 184,
+      "output_tokens": 62,
+      "replies": 1
+    },
+    "c2d-0451": {
+      "cost_usd": 0.00266,
+      "input_tokens": 135,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "c2d-0452": {
+      "cost_usd": 0.00544,
+      "input_tokens": 150,
+      "output_tokens": 242,
+      "replies": 1
+    },
+    "c2d-0453": {
+      "cost_usd": 0.0093,
+      "input_tokens": 195,
+      "output_tokens": 426,
+      "replies": 1
+    },
+    "c2d-0454": {
+      "cost_usd": 0.002808,
+      "input_tokens": 142,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "c2d-0455": {
+      "cost_usd": 0.002636,
+      "input_tokens": 234,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0456": {
+      "cost_usd": 0.002048,
+      "input_tokens": 207,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "c2d-0457": {
+      "cost_usd": 0.002648,
+      "input_tokens": 217,
+      "output_tokens": 89,
+      "replies": 1
+    },
+    "c2d-0458": {
+      "cost_usd": 0.002236,
+      "input_tokens": 224,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "c2d-0459": {
+      "cost_usd": 0.002472,
+      "input_tokens": 133,
+      "output_tokens": 97,
+      "replies": 1
+    },
+    "c2d-0460": {
+      "cost_usd": 0.002944,
+      "input_tokens": 181,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "c2d-0461": {
+      "cost_usd": 0.001712,
+      "input_tokens": 123,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "c2d-0462": {
+      "cost_usd": 0.002296,
+      "input_tokens": 144,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "c2d-0463": {
+      "cost_usd": 0.002976,
+      "input_tokens": 149,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "c2d-0464": {
+      "cost_usd": 0.002016,
+      "input_tokens": 149,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "c2d-0465": {
+      "cost_usd": 0.002844,
+      "input_tokens": 156,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "c2d-0466": {
+      "cost_usd": 0.00438,
+      "input_tokens": 205,
+      "output_tokens": 178,
+      "replies": 1
+    },
+    "c2d-0467": {
+      "cost_usd": 0.002296,
+      "input_tokens": 129,
+      "output_tokens": 89,
+      "replies": 1
+    },
+    "c2d-0468": {
+      "cost_usd": 0.004428,
+      "input_tokens": 152,
+      "output_tokens": 191,
+      "replies": 1
+    },
+    "c2d-0469": {
+      "cost_usd": 0.001736,
+      "input_tokens": 149,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "c2d-0470": {
+      "cost_usd": 0.002956,
+      "input_tokens": 159,
+      "output_tokens": 116,
+      "replies": 1
+    },
+    "c2d-0471": {
+      "cost_usd": 0.003028,
+      "input_tokens": 132,
+      "output_tokens": 125,
+      "replies": 1
+    },
+    "c2d-0472": {
+      "cost_usd": 0.0028,
+      "input_tokens": 125,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "c2d-0473": {
+      "cost_usd": 0.001728,
+      "input_tokens": 152,
+      "output_tokens": 56,
+      "replies": 1
+    },
+    "c2d-0474": {
+      "cost_usd": 0.00266,
+      "input_tokens": 130,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "c2d-0475": {
+      "cost_usd": 0.00188,
+      "input_tokens": 145,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "c2d-0476": {
+      "cost_usd": 0.001968,
+      "input_tokens": 132,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "c2d-0477": {
+      "cost_usd": 0.001692,
+      "input_tokens": 163,
+      "output_tokens": 52,
+      "replies": 1
+    },
+    "c2d-0478": {
+      "cost_usd": 0.001664,
+      "input_tokens": 126,
+      "output_tokens": 58,
+      "replies": 1
+    },
+    "c2d-0479": {
+      "cost_usd": 0.005076,
+      "input_tokens": 139,
+      "output_tokens": 226,
+      "replies": 1
+    },
+    "c2d-0480": {
+      "cost_usd": 0.00206,
+      "input_tokens": 170,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "c2d-0481": {
+      "cost_usd": 0.002236,
+      "input_tokens": 154,
+      "output_tokens": 81,
+      "replies": 1
+    },
+    "c2d-0482": {
+      "cost_usd": 0.002332,
+      "input_tokens": 188,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "c2d-0483": {
+      "cost_usd": 0.001536,
+      "input_tokens": 124,
+      "output_tokens": 52,
+      "replies": 1
+    },
+    "c2d-0484": {
+      "cost_usd": 0.004528,
+      "input_tokens": 162,
+      "output_tokens": 194,
+      "replies": 1
+    },
+    "c2d-0485": {
+      "cost_usd": 0.002092,
+      "input_tokens": 128,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "c2d-0486": {
+      "cost_usd": 0.00216,
+      "input_tokens": 140,
+      "output_tokens": 80,
+      "replies": 1
+    },
+    "c2d-0487": {
+      "cost_usd": 0.005388,
+      "input_tokens": 142,
+      "output_tokens": 241,
+      "replies": 1
+    },
+    "c2d-0488": {
+      "cost_usd": 0.002068,
+      "input_tokens": 167,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "c2d-0489": {
+      "cost_usd": 0.00284,
+      "input_tokens": 200,
+      "output_tokens": 102,
+      "replies": 1
+    },
+    "c2d-0490": {
+      "cost_usd": 0.004288,
+      "input_tokens": 142,
+      "output_tokens": 186,
+      "replies": 1
+    },
+    "c2d-0491": {
+      "cost_usd": 0.002012,
+      "input_tokens": 138,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "c2d-0492": {
+      "cost_usd": 0.00202,
+      "input_tokens": 160,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "c2d-0493": {
+      "cost_usd": 0.00162,
+      "input_tokens": 145,
+      "output_tokens": 52,
+      "replies": 1
+    },
+    "c2d-0494": {
+      "cost_usd": 0.002048,
+      "input_tokens": 162,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "c2d-0495": {
+      "cost_usd": 0.001492,
+      "input_tokens": 163,
+      "output_tokens": 42,
+      "replies": 1
+    },
+    "c2d-0496": {
+      "cost_usd": 0.006564,
+      "input_tokens": 176,
+      "output_tokens": 293,
+      "replies": 1
+    },
+    "c2d-0497": {
+      "cost_usd": 0.002212,
+      "input_tokens": 123,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "c2d-0498": {
+      "cost_usd": 0.002152,
+      "input_tokens": 123,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "c2d-0499": {
+      "cost_usd": 0.00244,
+      "input_tokens": 185,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "c2d-0500": {
+      "cost_usd": 0.002472,
+      "input_tokens": 208,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "d2c-0001": {
+      "cost_usd": 0.002264,
+      "input_tokens": 91,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "d2c-0002": {
+      "cost_usd": 0.005096,
+      "input_tokens": 84,
+      "output_tokens": 238,
+      "replies": 1
+    },
+    "d2c-0003": {
+      "cost_usd": 0.003856,
+      "input_tokens": 74,
+      "output_tokens": 178,
+      "replies": 1
+    },
+    "d2c-0004": {
+      "cost_usd": 0.00426,
+      "input_tokens": 80,
+      "output_tokens": 197,
+      "replies": 1
+    },
+    "d2c-0005": {
+      "cost_usd": 0.001688,
+      "input_tokens": 77,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "d2c-0006": {
+      "cost_usd": 0.00422,
+      "input_tokens": 85,
+      "output_tokens": 194,
+      "replies": 1
+    },
+    "d2c-0007": {
+      "cost_usd": 0.002216,
+      "input_tokens": 69,
+      "output_tokens": 97,
+      "replies": 1
+    },
+    "d2c-0008": {
+      "cost_usd": 0.002568,
+      "input_tokens": 67,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "d2c-0009": {
+      "cost_usd": 0.005276,
+      "input_tokens": 89,
+      "output_tokens": 246,
+      "replies": 1
+    },
+    "d2c-0010": {
+      "cost_usd": 0.002488,
+      "input_tokens": 72,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "d2c-0011": {
+      "cost_usd": 0.002756,
+      "input_tokens": 94,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "d2c-0012": {
+      "cost_usd": 0.010316,
+      "input_tokens": 89,
+      "output_tokens": 498,
+      "replies": 1
+    },
+    "d2c-0013": {
+      "cost_usd": 0.002952,
+      "input_tokens": 83,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "d2c-0014": {
+      "cost_usd": 0.001988,
+      "input_tokens": 87,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "d2c-0015": {
+      "cost_usd": 0.00412,
+      "input_tokens": 100,
+      "output_tokens": 186,
+      "replies": 1
+    },
+    "d2c-0016": {
+      "cost_usd": 0.002248,
+      "input_tokens": 77,
+      "output_tokens": 97,
+      "replies": 1
+    },
+    "d2c-0017": {
+      "cost_usd": 0.004788,
+      "input_tokens": 72,
+      "output_tokens": 225,
+      "replies": 1
+    },
+    "d2c-0018": {
+      "cost_usd": 0.006744,
+      "input_tokens": 86,
+      "output_tokens": 320,
+      "replies": 1
+    },
+    "d2c-0019": {
+      "cost_usd": 0.002376,
+      "input_tokens": 74,
+      "output_tokens": 104,
+      "replies": 1
+    },
+    "d2c-0020": {
+      "cost_usd": 0.004376,
+      "input_tokens": 84,
+      "output_tokens": 202,
+      "replies": 1
+    },
+    "d2c-0021": {
+      "cost_usd": 0.0021,
+      "input_tokens": 75,
+      "output_tokens": 90,
+      "replies": 1
+    },
+    "d2c-0022": {
+      "cost_usd": 0.001424,
+      "input_tokens": 66,
+      "output_tokens": 58,
+      "replies": 1
+    },
+    "d2c-0023": {
+      "cost_usd": 0.00368,
+      "input_tokens": 75,
+      "output_tokens": 169,
+      "replies": 1
+    },
+    "d2c-0024": {
+      "cost_usd": 0.007488,
+      "input_tokens": 82,
+      "output_tokens": 358,
+      "replies": 1
+    },
+    "d2c-0025": {
+      "cost_usd": 0.00334,
+      "input_tokens": 70,
+      "output_tokens": 153,
+      "replies": 1
+    },
+    "d2c-0026": {
+      "cost_usd": 0.002824,
+      "input_tokens": 71,
+      "output_tokens": 127,
+      "replies": 1
+    },
+    "d2c-0027": {
+      "cost_usd": 0.00442,
+      "input_tokens": 75,
+      "output_tokens": 206,
+      "replies": 1
+    },
+    "d2c-0028": {
+      "cost_usd": 0.001688,
+      "input_tokens": 72,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "d2c-0029": {
+      "cost_usd": 0.001964,
+      "input_tokens": 76,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "d2c-0030": {
+      "cost_usd": 0.003412,
+      "input_tokens": 78,
+      "output_tokens": 155,
+      "replies": 1
+    },
+    "d2c-0031": {
+      "cost_usd": 0.001936,
+      "input_tokens": 74,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "d2c-0032": {
+      "cost_usd": 0.001596,
+      "input_tokens": 74,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "d2c-0033": {
+      "cost_usd": 0.002132,
+      "input_tokens": 73,
+      "output_tokens": 92,
+      "replies": 1
+    },
+    "d2c-0034": {
+      "cost_usd": 0.001976,
+      "input_tokens": 74,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "d2c-0035": {
+      "cost_usd": 0.003556,
+      "input_tokens": 79,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "d2c-0036": {
+      "cost_usd": 0.002832,
+      "input_tokens": 68,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "d2c-0037": {
+      "cost_usd": 0.003568,
+      "input_tokens": 77,
+      "output_tokens": 163,
+      "replies": 1
+    },
+    "d2c-0038": {
+      "cost_usd": 0.005432,
+      "input_tokens": 98,
+      "output_tokens": 252,
+      "replies": 1
+    },
+    "d2c-0039": {
+      "cost_usd": 0.004228,
+      "input_tokens": 82,
+      "output_tokens": 195,
+      "replies": 1
+    },
+    "d2c-0040": {
+      "cost_usd": 0.002776,
+      "input_tokens": 84,
+      "output_tokens": 122,
+      "replies": 1
+    },
+    "d2c-0041": {
+      "cost_usd": 0.001852,
+      "input_tokens": 88,
+      "output_tokens": 75,
+      "replies": 1
+    },
+    "d2c-0042": {
+      "cost_usd": 0.001984,
+      "input_tokens": 76,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "d2c-0043": {
+      "cost_usd": 0.007248,
+      "input_tokens": 87,
+      "output_tokens": 345,
+      "replies": 1
+    },
+    "d2c-0044": {
+      "cost_usd": 0.0026,
+      "input_tokens": 80,
+      "output_tokens": 114,
+      "replies": 1
+    },
+    "d2c-0045": {
+      "cost_usd": 0.00686,
+      "input_tokens": 80,
+      "output_tokens": 327,
+      "replies": 1
+    },
+    "d2c-0046": {
+      "cost_usd": 0.002728,
+      "input_tokens": 72,
+      "output_tokens": 122,
+      "replies": 1
+    },
+    "d2c-0047": {
+      "cost_usd": 0.00462,
+      "input_tokens": 80,
+      "output_tokens": 215,
+      "replies": 1
+    },
+    "d2c-0048": {
+      "cost_usd": 0.001984,
+      "input_tokens": 76,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "d2c-0049": {
+      "cost_usd": 0.003108,
+      "input_tokens": 87,
+      "output_tokens": 138,
+      "replies": 1
+    },
+    "d2c-0050": {
+      "cost_usd": 0.003144,
+      "input_tokens": 101,
+      "output_tokens": 137,
+      "replies": 1
+    },
+    "d2c-0051": {
+      "cost_usd": 0.004152,
+      "input_tokens": 78,
+      "output_tokens": 192,
+      "replies": 1
+    },
+    "d2c-0052": {
+      "cost_usd": 0.002004,
+      "input_tokens": 76,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "d2c-0053": {
+      "cost_usd": 0.002044,
+      "input_tokens": 71,
+      "output_tokens": 88,
+      "replies": 1
+    },
+    "d2c-0054": {
+      "cost_usd": 0.001904,
+      "input_tokens": 81,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "d2c-0055": {
+      "cost_usd": 0.003404,
+      "input_tokens": 91,
+      "output_tokens": 152,
+      "replies": 1
+    },
+    "d2c-0056": {
+      "cost_usd": 0.004084,
+      "input_tokens": 71,
+      "output_tokens": 190,
+      "replies": 1
+    },
+    "d2c-0057": {
+      "cost_usd": 0.006248,
+      "input_tokens": 102,
+      "output_tokens": 292,
+      "replies": 1
+    },
+    "d2c-0058": {
+      "cost_usd": 0.004308,
+      "input_tokens": 77,
+      "output_tokens": 200,
+      "replies": 1
+    },
+    "d2c-0059": {
+      "cost_usd": 0.003188,
+      "input_tokens": 97,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "d2c-0060": {
+      "cost_usd": 0.001752,
+      "input_tokens": 78,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "d2c-0061": {
+      "cost_usd": 0.00608,
+      "input_tokens": 80,
+      "output_tokens": 288,
+      "replies": 1
+    },
+    "d2c-0062": {
+      "cost_usd": 0.003328,
+      "input_tokens": 87,
+      "output_tokens": 149,
+      "replies": 1
+    },
+    "d2c-0063": {
+      "cost_usd": 0.003256,
+      "input_tokens": 84,
+      "output_tokens": 146,
+      "replies": 1
+    },
+    "d2c-0064": {
+      "cost_usd": 0.0072,
+      "input_tokens": 105,
+      "output_tokens": 339,
+      "replies": 1
+    },
+    "d2c-0065": {
+      "cost_usd": 0.004288,
+      "input_tokens": 87,
+      "output_tokens": 197,
+      "replies": 1
+    },
+    "d2c-0066": {
+      "cost_usd": 0.00378,
+      "input_tokens": 80,
+      "output_tokens": 173,
+      "replies": 1
+    },
+    "d2c-0067": {
+      "cost_usd": 0.00264,
+      "input_tokens": 85,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "d2c-0068": {
+      "cost_usd": 0.001724,
+      "input_tokens": 71,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "d2c-0069": {
+      "cost_usd": 0.002484,
+      "input_tokens": 76,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "d2c-0070": {
+      "cost_usd": 0.003208,
+      "input_tokens": 67,
+      "output_tokens": 147,
+      "replies": 1
+    },
+    "d2c-0071": {
+      "cost_usd": 0.003912,
+      "input_tokens": 93,
+      "output_tokens": 177,
+      "replies": 1
+    },
+    "d2c-0072": {
+      "cost_usd": 0.00278,
+      "input_tokens": 70,
+      "output_tokens": 125,
+      "replies": 1
+    },
+    "d2c-0073": {
+      "cost_usd": 0.009316,
+      "input_tokens": 74,
+      "output_tokens": 451,
+      "replies": 1
+    },
+    "d2c-0074": {
+      "cost_usd": 0.002008,
+      "input_tokens": 77,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "d2c-0075": {
+      "cost_usd": 0.002592,
+      "input_tokens": 93,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "d2c-0076": {
+      "cost_usd": 0.002212,
+      "input_tokens": 73,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "d2c-0077": {
+      "cost_usd": 0.002288,
+      "input_tokens": 72,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "d2c-0078": {
+      "cost_usd": 0.002296,
+      "input_tokens": 74,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "d2c-0079": {
+      "cost_usd": 0.002324,
+      "input_tokens": 81,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "d2c-0080": {
+      "cost_usd": 0.001616,
+      "input_tokens": 69,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "d2c-0081": {
+      "cost_usd": 0.005396,
+      "input_tokens": 99,
+      "output_tokens": 250,
+      "replies": 1
+    },
+    "d2c-0082": {
+      "cost_usd": 0.004224,
+      "input_tokens": 101,
+      "output_tokens": 191,
+      "replies": 1
+    },
+    "d2c-0083": {
+      "cost_usd": 0.003556,
+      "input_tokens": 74,
+      "output_tokens": 163,
+      "replies": 1
+    },
+    "d2c-0084": {
+      "cost_usd": 0.006808,
+      "input_tokens": 87,
+      "output_tokens": 323,
+      "replies": 1
+    },
+    "d2c-0085": {
+      "cost_usd": 0.011408,
+      "input_tokens": 67,
+      "output_tokens": 557,
+      "replies": 1
+    },
+    "d2c-0086": {
+      "cost_usd": 0.002208,
+      "input_tokens": 82,
+      "output_tokens": 94,
+      "replies": 1
+    },
+    "d2c-0087": {
+      "cost_usd": 0.0016,
+      "input_tokens": 75,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "d2c-0088": {
+      "cost_usd": 0.001648,
+      "input_tokens": 77,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "d2c-0089": {
+      "cost_usd": 0.001652,
+      "input_tokens": 73,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "d2c-0090": {
+      "cost_usd": 0.008316,
+      "input_tokens": 89,
+      "output_tokens": 398,
+      "replies": 1
+    },
+    "d2c-0091": {
+      "cost_usd": 0.003704,
+      "input_tokens": 86,
+      "output_tokens": 168,
+      "replies": 1
+    },
+    "d2c-0092": {
+      "cost_usd": 0.004316,
+      "input_tokens": 69,
+      "output_tokens": 202,
+      "replies": 1
+    },
+    "d2c-0093": {
+      "cost_usd": 0.00238,
+      "input_tokens": 95,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "d2c-0094": {
+      "cost_usd": 0.001668,
+      "input_tokens": 72,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "d2c-0095": {
+      "cost_usd": 0.010172,
+      "input_tokens": 78,
+      "output_tokens": 493,
+      "replies": 1
+    },
+    "d2c-0096": {
+      "cost_usd": 0.003996,
+      "input_tokens": 74,
+      "output_tokens": 185,
+      "replies": 1
+    },
+    "d2c-0097": {
+      "cost_usd": 0.005152,
+      "input_tokens": 88,
+      "output_tokens": 240,
+      "replies": 1
+    },
+    "d2c-0098": {
+      "cost_usd": 0.001568,
+      "input_tokens": 67,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "d2c-0099": {
+      "cost_usd": 0.002028,
+      "input_tokens": 77,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "d2c-0100": {
+      "cost_usd": 0.00214,
+      "input_tokens": 75,
+      "output_tokens": 92,
+      "replies": 1
+    },
+    "d2c-0101": {
+      "cost_usd": 0.001648,
+      "input_tokens": 72,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "d2c-0102": {
+      "cost_usd": 0.003468,
+      "input_tokens": 77,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "d2c-0103": {
+      "cost_usd": 0.002592,
+      "input_tokens": 88,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "d2c-0104": {
+      "cost_usd": 0.001664,
+      "input_tokens": 66,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "d2c-0105": {
+      "cost_usd": 0.003428,
+      "input_tokens": 72,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "d2c-0106": {
+      "cost_usd": 0.003624,
+      "input_tokens": 71,
+      "output_tokens": 167,
+      "replies": 1
+    },
+    "d2c-0107": {
+      "cost_usd": 0.003016,
+      "input_tokens": 94,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "d2c-0108": {
+      "cost_usd": 0.003084,
+      "input_tokens": 86,
+      "output_tokens": 137,
+      "replies": 1
+    },
+    "d2c-0109": {
+      "cost_usd": 0.003068,
+      "input_tokens": 82,
+      "output_tokens": 137,
+      "replies": 1
+    },
+    "d2c-0110": {
+      "cost_usd": 0.00502,
+      "input_tokens": 80,
+      "output_tokens": 235,
+      "replies": 1
+    },
+    "d2c-0111": {
+      "cost_usd": 0.007528,
+      "input_tokens": 97,
+      "output_tokens": 357,
+      "replies": 1
+    },
+    "d2c-0112": {
+      "cost_usd": 0.004132,
+      "input_tokens": 88,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "d2c-0113": {
+      "cost_usd": 0.001556,
+      "input_tokens": 74,
+      "output_tokens": 63,
+      "replies": 1
+    },
+    "d2c-0114": {
+      "cost_usd": 0.0029,
+      "input_tokens": 85,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "d2c-0115": {
+      "cost_usd": 0.005304,
+      "input_tokens": 71,
+      "output_tokens": 251,
+      "replies": 1
+    },
+    "d2c-0116": {
+      "cost_usd": 0.00178,
+      "input_tokens": 75,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "d2c-0117": {
+      "cost_usd": 0.003348,
+      "input_tokens": 72,
+      "output_tokens": 153,
+      "replies": 1
+    },
+    "d2c-0118": {
+      "cost_usd": 0.002416,
+      "input_tokens": 79,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "d2c-0119": {
+      "cost_usd": 0.002964,
+      "input_tokens": 76,
+      "output_tokens": 133,
+      "replies": 1
+    },
+    "d2c-0120": {
+      "cost_usd": 0.00396,
+      "input_tokens": 80,
+      "output_tokens": 182,
+      "replies": 1
+    },
+    "d2c-0121": {
+      "cost_usd": 0.001684,
+      "input_tokens": 66,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "d2c-0122": {
+      "cost_usd": 0.003608,
+      "input_tokens": 72,
+      "output_tokens": 166,
+      "replies": 1
+    },
+    "d2c-0123": {
+      "cost_usd": 0.003456,
+      "input_tokens": 94,
+      "output_tokens": 154,
+      "replies": 1
+    },
+    "d2c-0124": {
+      "cost_usd": 0.0025,
+      "input_tokens": 75,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "d2c-0125": {
+      "cost_usd": 0.007744,
+      "input_tokens": 76,
+      "output_tokens": 372,
+      "replies": 1
+    },
+    "d2c-0126": {
+      "cost_usd": 0.002948,
+      "input_tokens": 77,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "d2c-0127": {
+      "cost_usd": 0.002184,
+      "input_tokens": 81,
+      "output_tokens": 93,
+      "replies": 1
+    },
+    "d2c-0128": {
+      "cost_usd": 0.00608,
+      "input_tokens": 100,
+      "output_tokens": 284,
+      "replies": 1
+    },
+    "d2c-0129": {
+      "cost_usd": 0.001424,
+      "input_tokens": 71,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "d2c-0130": {
+      "cost_usd": 0.00436,
+      "input_tokens": 90,
+      "output_tokens": 200,
+      "replies": 1
+    },
+    "d2c-0131": {
+      "cost_usd": 0.001496,
+      "input_tokens": 74,
+      "output_tokens": 60,
+      "replies": 1
+    },
+    "d2c-0132": {
+      "cost_usd": 0.001604,
+      "input_tokens": 66,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "d2c-0133": {
+      "cost_usd": 0.003696,
+      "input_tokens": 69,
+      "output_tokens": 171,
+      "replies": 1
+    },
+    "d2c-0134": {
+      "cost_usd": 0.002172,
+      "input_tokens": 83,
+      "output_tokens": 92,
+      "replies": 1
+    },
+    "d2c-0135": {
+      "cost_usd": 0.02718,
+      "input_tokens": 95,
+      "output_tokens": 1340,
+      "replies": 1
+    },
+    "d2c-0136": {
+      "cost_usd": 0.00176,
+      "input_tokens": 75,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "d2c-0137": {
+      "cost_usd": 0.00356,
+      "input_tokens": 80,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "d2c-0138": {
+      "cost_usd": 0.001748,
+      "input_tokens": 72,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "d2c-0139": {
+      "cost_usd": 0.004268,
+      "input_tokens": 92,
+      "output_tokens": 195,
+      "replies": 1
+    },
+    "d2c-0140": {
+      "cost_usd": 0.001424,
+      "input_tokens": 71,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "d2c-0141": {
+      "cost_usd": 0.002176,
+      "input_tokens": 74,
+      "output_tokens": 94,
+      "replies": 1
+    },
+    "d2c-0142": {
+      "cost_usd": 0.003332,
+      "input_tokens": 78,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "d2c-0143": {
+      "cost_usd": 0.003172,
+      "input_tokens": 68,
+      "output_tokens": 145,
+      "replies": 1
+    },
+    "d2c-0144": {
+      "cost_usd": 0.004564,
+      "input_tokens": 91,
+      "output_tokens": 210,
+      "replies": 1
+    },
+    "d2c-0145": {
+      "cost_usd": 0.004252,
+      "input_tokens": 78,
+      "output_tokens": 197,
+      "replies": 1
+    },
+    "d2c-0146": {
+      "cost_usd": 0.001696,
+      "input_tokens": 69,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "d2c-0147": {
+      "cost_usd": 0.002096,
+      "input_tokens": 79,
+      "output_tokens": 89,
+      "replies": 1
+    },
+    "d2c-0148": {
+      "cost_usd": 0.00196,
+      "input_tokens": 85,
+      "output_tokens": 81,
+      "replies": 1
+    },
+    "d2c-0149": {
+      "cost_usd": 0.002204,
+      "input_tokens": 76,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "d2c-0150": {
+      "cost_usd": 0.003836,
+      "input_tokens": 84,
+      "output_tokens": 175,
+      "replies": 1
+    },
+    "d2c-0151": {
+      "cost_usd": 0.002924,
+      "input_tokens": 76,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "d2c-0152": {
+      "cost_usd": 0.004968,
+      "input_tokens": 82,
+      "output_tokens": 232,
+      "replies": 1
+    },
+    "d2c-0153": {
+      "cost_usd": 0.001856,
+      "input_tokens": 74,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "d2c-0154": {
+      "cost_usd": 0.002908,
+      "input_tokens": 72,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "d2c-0155": {
+      "cost_usd": 0.006168,
+      "input_tokens": 87,
+      "output_tokens": 291,
+      "replies": 1
+    },
+    "d2c-0156": {
+      "cost_usd": 0.002192,
+      "input_tokens": 93,
+      "output_tokens": 91,
+      "replies": 1
+    },
+    "d2c-0157": {
+      "cost_usd": 0.002612,
+      "input_tokens": 68,
+      "output_tokens": 117,
+      "replies": 1
+    },
+    "d2c-0158": {
+      "cost_usd": 0.002312,
+      "input_tokens": 68,
+      "output_tokens": 102,
+      "replies": 1
+    },
+    "d2c-0159": {
+      "cost_usd": 0.0039,
+      "input_tokens": 100,
+      "output_tokens": 175,
+      "replies": 1
+    },
+    "d2c-0160": {
+      "cost_usd": 0.003004,
+      "input_tokens": 76,
+      "output_tokens": 135,
+      "replies": 1
+    },
+    "d2c-0161": {
+      "cost_usd": 0.004252,
+      "input_tokens": 88,
+      "output_tokens": 195,
+      "replies": 1
+    },
+    "d2c-0162": {
+      "cost_usd": 0.004644,
+      "input_tokens": 81,
+      "output_tokens": 216,
+      "replies": 1
+    },
+    "d2c-0163": {
+      "cost_usd": 0.002496,
+      "input_tokens": 74,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "d2c-0164": {
+      "cost_usd": 0.008312,
+      "input_tokens": 88,
+      "output_tokens": 398,
+      "replies": 1
+    },
+    "d2c-0165": {
+      "cost_usd": 0.00288,
+      "input_tokens": 65,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "d2c-0166": {
+      "cost_usd": 0.001852,
+      "input_tokens": 73,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "d2c-0167": {
+      "cost_usd": 0.003188,
+      "input_tokens": 82,
+      "output_tokens": 143,
+      "replies": 1
+    },
+    "d2c-0168": {
+      "cost_usd": 0.001856,
+      "input_tokens": 79,
+      "output_tokens": 77,
+      "replies": 1
+    },
+    "d2c-0169": {
+      "cost_usd": 0.013936,
+      "input_tokens": 79,
+      "output_tokens": 681,
+      "replies": 1
+    },
+    "d2c-0170": {
+      "cost_usd": 0.003476,
+      "input_tokens": 89,
+      "output_tokens": 156,
+      "replies": 1
+    },
+    "d2c-0171": {
+      "cost_usd": 0.003048,
+      "input_tokens": 67,
+      "output_tokens": 139,
+      "replies": 1
+    },
+    "d2c-0172": {
+      "cost_usd": 0.002764,
+      "input_tokens": 81,
+      "output_tokens": 122,
+      "replies": 1
+    },
+    "d2c-0173": {
+      "cost_usd": 0.00172,
+      "input_tokens": 75,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "d2c-0174": {
+      "cost_usd": 0.0016,
+      "input_tokens": 70,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "d2c-0175": {
+      "cost_usd": 0.002912,
+      "input_tokens": 68,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "d2c-0176": {
+      "cost_usd": 0.003164,
+      "input_tokens": 86,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "d2c-0177": {
+      "cost_usd": 0.001436,
+      "input_tokens": 69,
+      "output_tokens": 58,
+      "replies": 1
+    },
+    "d2c-0178": {
+      "cost_usd": 0.00222,
+      "input_tokens": 75,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "d2c-0179": {
+      "cost_usd": 0.00264,
+      "input_tokens": 75,
+      "output_tokens": 117,
+      "replies": 1
+    },
+    "d2c-0180": {
+      "cost_usd": 0.002328,
+      "input_tokens": 82,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "d2c-0181": {
+      "cost_usd": 0.003008,
+      "input_tokens": 92,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "d2c-0182": {
+      "cost_usd": 0.004744,
+      "input_tokens": 76,
+      "output_tokens": 222,
+      "replies": 1
+    },
+    "d2c-0183": {
+      "cost_usd": 0.003836,
+      "input_tokens": 74,
+      "output_tokens": 177,
+      "replies": 1
+    },
+    "d2c-0184": {
+      "cost_usd": 0.001872,
+      "input_tokens": 73,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "d2c-0185": {
+      "cost_usd": 0.002776,
+      "input_tokens": 94,
+      "output_tokens": 120,
+      "replies": 1
+    },
+    "d2c-0186": {
+      "cost_usd": 0.002388,
+      "input_tokens": 72,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "d2c-0187": {
+      "cost_usd": 0.002,
+      "input_tokens": 75,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "d2c-0188": {
+      "cost_usd": 0.004592,
+      "input_tokens": 88,
+      "output_tokens": 212,
+      "replies": 1
+    },
+    "d2c-0189": {
+      "cost_usd": 0.003896,
+      "input_tokens": 74,
+      "output_tokens": 180,
+      "replies": 1
+    },
+    "d2c-0190": {
+      "cost_usd": 0.00472,
+      "input_tokens": 105,
+      "output_tokens": 215,
+      "replies": 1
+    },
+    "d2c-0191": {
+      "cost_usd": 0.00244,
+      "input_tokens": 80,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "d2c-0192": {
+      "cost_usd": 0.01082,
+      "input_tokens": 80,
+      "output_tokens": 525,
+      "replies": 1
+    },
+    "d2c-0193": {
+      "cost_usd": 0.004192,
+      "input_tokens": 68,
+      "output_tokens": 196,
+      "replies": 1
+    },
+    "d2c-0194": {
+      "cost_usd": 0.00312,
+      "input_tokens": 80,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "d2c-0195": {
+      "cost_usd": 0.004064,
+      "input_tokens": 71,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "d2c-0196": {
+      "cost_usd": 0.001464,
+      "input_tokens": 71,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "d2c-0197": {
+      "cost_usd": 0.00234,
+      "input_tokens": 75,
+      "output_tokens": 102,
+      "replies": 1
+    },
+    "d2c-0198": {
+      "cost_usd": 0.003164,
+      "input_tokens": 91,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "d2c-0199": {
+      "cost_usd": 0.005088,
+      "input_tokens": 72,
+      "output_tokens": 240,
+      "replies": 1
+    },
+    "d2c-0200": {
+      "cost_usd": 0.002608,
+      "input_tokens": 67,
+      "output_tokens": 117,
+      "replies": 1
+    },
+    "d2c-0201": {
+      "cost_usd": 0.00486,
+      "input_tokens": 85,
+      "output_tokens": 226,
+      "replies": 1
+    },
+    "d2c-0202": {
+      "cost_usd": 0.003956,
+      "input_tokens": 79,
+      "output_tokens": 182,
+      "replies": 1
+    },
+    "d2c-0203": {
+      "cost_usd": 0.004712,
+      "input_tokens": 88,
+      "output_tokens": 218,
+      "replies": 1
+    },
+    "d2c-0204": {
+      "cost_usd": 0.005068,
+      "input_tokens": 72,
+      "output_tokens": 239,
+      "replies": 1
+    },
+    "d2c-0205": {
+      "cost_usd": 0.0031,
+      "input_tokens": 80,
+      "output_tokens": 139,
+      "replies": 1
+    },
+    "d2c-0206": {
+      "cost_usd": 0.003416,
+      "input_tokens": 84,
+      "output_tokens": 154,
+      "replies": 1
+    },
+    "d2c-0207": {
+      "cost_usd": 0.00466,
+      "input_tokens": 85,
+      "output_tokens": 216,
+      "replies": 1
+    },
+    "d2c-0208": {
+      "cost_usd": 0.006056,
+      "input_tokens": 69,
+      "output_tokens": 289,
+      "replies": 1
+    },
+    "d2c-0209": {
+      "cost_usd": 0.002796,
+      "input_tokens": 84,
+      "output_tokens": 123,
+      "replies": 1
+    },
+    "d2c-0210": {
+      "cost_usd": 0.00816,
+      "input_tokens": 70,
+      "output_tokens": 394,
+      "replies": 1
+    },
+    "d2c-0211": {
+      "cost_usd": 0.002684,
+      "input_tokens": 81,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "d2c-0212": {
+      "cost_usd": 0.002616,
+      "input_tokens": 94,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "d2c-0213": {
+      "cost_usd": 0.006464,
+      "input_tokens": 66,
+      "output_tokens": 310,
+      "replies": 1
+    },
+    "d2c-0214": {
+      "cost_usd": 0.003252,
+      "input_tokens": 88,
+      "output_tokens": 145,
+      "replies": 1
+    },
+    "d2c-0215": {
+      "cost_usd": 0.001716,
+      "input_tokens": 79,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "d2c-0216": {
+      "cost_usd": 0.006084,
+      "input_tokens": 91,
+      "output_tokens": 286,
+      "replies": 1
+    },
+    "d2c-0217": {
+      "cost_usd": 0.007772,
+      "input_tokens": 83,
+      "output_tokens": 372,
+      "replies": 1
+    },
+    "d2c-0218": {
+      "cost_usd": 0.002736,
+      "input_tokens": 89,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "d2c-0219": {
+      "cost_usd": 0.0035,
+      "input_tokens": 75,
+      "output_tokens": 160,
+      "replies": 1
+    },
+    "d2c-0220": {
+      "cost_usd": 0.001884,
+      "input_tokens": 71,
+      "output_tokens": 80,
+      "replies": 1
+    },
+    "d2c-0221": {
+      "cost_usd": 0.002668,
+      "input_tokens": 92,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "d2c-0222": {
+      "cost_usd": 0.004772,
+      "input_tokens": 78,
+      "output_tokens": 223,
+      "replies": 1
+    },
+    "d2c-0223": {
+      "cost_usd": 0.001456,
+      "input_tokens": 69,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "d2c-0224": {
+      "cost_usd": 0.002964,
+      "input_tokens": 86,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "d2c-0225": {
+      "cost_usd": 0.004316,
+      "input_tokens": 79,
+      "output_tokens": 200,
+      "replies": 1
+    },
+    "d2c-0226": {
+      "cost_usd": 0.003692,
+      "input_tokens": 103,
+      "output_tokens": 164,
+      "replies": 1
+    },
+    "d2c-0227": {
+      "cost_usd": 0.002712,
+      "input_tokens": 73,
+      "output_tokens": 121,
+      "replies": 1
+    },
+    "d2c-0228": {
+      "cost_usd": 0.001372,
+      "input_tokens": 68,
+      "output_tokens": 55,
+      "replies": 1
+    },
+    "d2c-0229": {
+      "cost_usd": 0.004896,
+      "input_tokens": 74,
+      "output_tokens": 230,
+      "replies": 1
+    },
+    "d2c-0230": {
+      "cost_usd": 0.003412,
+      "input_tokens": 63,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "d2c-0231": {
+      "cost_usd": 0.001696,
+      "input_tokens": 79,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "d2c-0232": {
+      "cost_usd": 0.00182,
+      "input_tokens": 80,
+      "output_tokens": 75,
+      "replies": 1
+    },
+    "d2c-0233": {
+      "cost_usd": 0.003656,
+      "input_tokens": 89,
+      "output_tokens": 165,
+      "replies": 1
+    },
+    "d2c-0234": {
+      "cost_usd": 0.004856,
+      "input_tokens": 84,
+      "output_tokens": 226,
+      "replies": 1
+    },
+    "d2c-0235": {
+      "cost_usd": 0.00384,
+      "input_tokens": 80,
+      "output_tokens": 176,
+      "replies": 1
+    },
+    "d2c-0236": {
+      "cost_usd": 0.004824,
+      "input_tokens": 111,
+      "output_tokens": 219,
+      "replies": 1
+    },
+    "d2c-0237": {
+      "cost_usd": 0.00354,
+      "input_tokens": 85,
+      "output_tokens": 160,
+      "replies": 1
+    },
+    "d2c-0238": {
+      "cost_usd": 0.002292,
+      "input_tokens": 83,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "d2c-0239": {
+      "cost_usd": 0.00354,
+      "input_tokens": 80,
+      "output_tokens": 161,
+      "replies": 1
+    },
+    "d2c-0240": {
+      "cost_usd": 0.004208,
+      "input_tokens": 92,
+      "output_tokens": 192,
+      "replies": 1
+    },
+    "d2c-0241": {
+      "cost_usd": 0.001392,
+      "input_tokens": 68,
+      "output_tokens": 56,
+      "replies": 1
+    },
+    "d2c-0242": {
+      "cost_usd": 0.002828,
+      "input_tokens": 72,
+      "output_tokens": 127,
+      "replies": 1
+    },
+    "d2c-0243": {
+      "cost_usd": 0.002968,
+      "input_tokens": 72,
+      "output_tokens": 134,
+      "replies": 1
+    },
+    "d2c-0244": {
+      "cost_usd": 0.002528,
+      "input_tokens": 87,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "d2c-0245": {
+      "cost_usd": 0.003104,
+      "input_tokens": 76,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "d2c-0246": {
+      "cost_usd": 0.005552,
+      "input_tokens": 78,
+      "output_tokens": 262,
+      "replies": 1
+    },
+    "d2c-0247": {
+      "cost_usd": 0.003296,
+      "input_tokens": 74,
+      "output_tokens": 150,
+      "replies": 1
+    },
+    "d2c-0248": {
+      "cost_usd": 0.001688,
+      "input_tokens": 72,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "d2c-0249": {
+      "cost_usd": 0.003424,
+      "input_tokens": 71,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "d2c-0250": {
+      "cost_usd": 0.004184,
+      "input_tokens": 76,
+      "output_tokens": 194,
+      "replies": 1
+    },
+    "d2c-0251": {
+      "cost_usd": 0.002652,
+      "input_tokens": 78,
+      "output_tokens": 117,
+      "replies": 1
+    },
+    "d2c-0252": {
+      "cost_usd": 0.003172,
+      "input_tokens": 73,
+      "output_tokens": 144,
+      "replies": 1
+    },
+    "d2c-0253": {
+      "cost_usd": 0.003164,
+      "input_tokens": 86,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "d2c-0254": {
+      "cost_usd": 0.002192,
+      "input_tokens": 83,
+      "output_tokens": 93,
+      "replies": 1
+    },
+    "d2c-0255": {
+      "cost_usd": 0.001744,
+      "input_tokens": 81,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "d2c-0256": {
+      "cost_usd": 0.002748,
+      "input_tokens": 77,
+      "output_tokens": 122,
+      "replies": 1
+    },
+    "d2c-0257": {
+      "cost_usd": 0.005352,
+      "input_tokens": 103,
+      "output_tokens": 247,
+      "replies": 1
+    },
+    "d2c-0258": {
+      "cost_usd": 0.00176,
+      "input_tokens": 75,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "d2c-0259": {
+      "cost_usd": 0.004236,
+      "input_tokens": 79,
+      "output_tokens": 196,
+      "replies": 1
+    },
+    "d2c-0260": {
+      "cost_usd": 0.00144,
+      "input_tokens": 70,
+      "output_tokens": 58,
+      "replies": 1
+    },
+    "d2c-0261": {
+      "cost_usd": 0.004056,
+      "input_tokens": 79,
+      "output_tokens": 187,
+      "replies": 1
+    },
+    "d2c-0262": {
+      "cost_usd": 0.001616,
+      "input_tokens": 69,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "d2c-0263": {
+      "cost_usd": 0.002484,
+      "input_tokens": 91,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "d2c-0264": {
+      "cost_usd": 0.004388,
+      "input_tokens": 77,
+      "output_tokens": 204,
+      "replies": 1
+    },
+    "d2c-0265": {
+      "cost_usd": 0.004612,
+      "input_tokens": 83,
+      "output_tokens": 214,
+      "replies": 1
+    },
+    "d2c-0266": {
+      "cost_usd": 0.001636,
+      "input_tokens": 74,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "d2c-0267": {
+      "cost_usd": 0.00388,
+      "input_tokens": 75,
+      "output_tokens": 179,
+      "replies": 1
+    },
+    "d2c-0268": {
+      "cost_usd": 0.002936,
+      "input_tokens": 74,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "d2c-0269": {
+      "cost_usd": 0.002328,
+      "input_tokens": 77,
+      "output_tokens": 101,
+      "replies": 1
+    },
+    "d2c-0270": {
+      "cost_usd": 0.004832,
+      "input_tokens": 88,
+      "output_tokens": 224,
+      "replies": 1
+    },
+    "d2c-0271": {
+      "cost_usd": 0.003124,
+      "input_tokens": 106,
+      "output_tokens": 135,
+      "replies": 1
+    },
+    "d2c-0272": {
+      "cost_usd": 0.00712,
+      "input_tokens": 95,
+      "output_tokens": 337,
+      "replies": 1
+    },
+    "d2c-0273": {
+      "cost_usd": 0.001976,
+      "input_tokens": 74,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "d2c-0274": {
+      "cost_usd": 0.0019,
+      "input_tokens": 85,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "d2c-0275": {
+      "cost_usd": 0.0018,
+      "input_tokens": 75,
+      "output_tokens": 75,
+      "replies": 1
+    },
+    "d2c-0276": {
+      "cost_usd": 0.003504,
+      "input_tokens": 71,
+      "output_tokens": 161,
+      "replies": 1
+    },
+    "d2c-0277": {
+      "cost_usd": 0.001796,
+      "input_tokens": 79,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "d2c-0278": {
+      "cost_usd": 0.007284,
+      "input_tokens": 76,
+      "output_tokens": 349,
+      "replies": 1
+    },
+    "d2c-0279": {
+      "cost_usd": 0.0026,
+      "input_tokens": 100,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "d2c-0280": {
+      "cost_usd": 0.002724,
+      "input_tokens": 66,
+      "output_tokens": 123,
+      "replies": 1
+    },
+    "d2c-0281": {
+      "cost_usd": 0.002396,
+      "input_tokens": 74,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "d2c-0282": {
+      "cost_usd": 0.004916,
+      "input_tokens": 84,
+      "output_tokens": 229,
+      "replies": 1
+    },
+    "d2c-0283": {
+      "cost_usd": 0.002484,
+      "input_tokens": 71,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "d2c-0284": {
+      "cost_usd": 0.004744,
+      "input_tokens": 101,
+      "output_tokens": 217,
+      "replies": 1
+    },
+    "d2c-0285": {
+      "cost_usd": 0.00222,
+      "input_tokens": 75,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "d2c-0286": {
+      "cost_usd": 0.001672,
+      "input_tokens": 73,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "d2c-0287": {
+      "cost_usd": 0.001956,
+      "input_tokens": 79,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "d2c-0288": {
+      "cost_usd": 0.002504,
+      "input_tokens": 76,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "d2c-0289": {
+      "cost_usd": 0.00346,
+      "input_tokens": 75,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "d2c-0290": {
+      "cost_usd": 0.00214,
+      "input_tokens": 70,
+      "output_tokens": 93,
+      "replies": 1
+    },
+    "d2c-0291": {
+      "cost_usd": 0.006976,
+      "input_tokens": 74,
+      "output_tokens": 334,
+      "replies": 1
+    },
+    "d2c-0292": {
+      "cost_usd": 0.013028,
+      "input_tokens": 87,
+      "output_tokens": 634,
+      "replies": 1
+    },
+    "d2c-0293": {
+      "cost_usd": 0.003848,
+      "input_tokens": 82,
+      "output_tokens": 176,
+      "replies": 1
+    },
+    "d2c-0294": {
+      "cost_usd": 0.001588,
+      "input_tokens": 67,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "d2c-0295": {
+      "cost_usd": 0.002316,
+      "input_tokens": 89,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "d2c-0296": {
+      "cost_usd": 0.004284,
+      "input_tokens": 81,
+      "output_tokens": 198,
+      "replies": 1
+    },
+    "d2c-0297": {
+      "cost_usd": 0.00348,
+      "input_tokens": 80,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "d2c-0298": {
+      "cost_usd": 0.003092,
+      "input_tokens": 78,
+      "output_tokens": 139,
+      "replies": 1
+    },
+    "d2c-0299": {
+      "cost_usd": 0.006048,
+      "input_tokens": 77,
+      "output_tokens": 287,
+      "replies": 1
+    },
+    "d2c-0300": {
+      "cost_usd": 0.004252,
+      "input_tokens": 83,
+      "output_tokens": 196,
+      "replies": 1
+    },
+    "d2c-0301": {
+      "cost_usd": 0.004152,
+      "input_tokens": 78,
+      "output_tokens": 192,
+      "replies": 1
+    },
+    "d2c-0302": {
+      "cost_usd": 0.003136,
+      "input_tokens": 79,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "d2c-0303": {
+      "cost_usd": 0.002804,
+      "input_tokens": 81,
+      "output_tokens": 124,
+      "replies": 1
+    },
+    "d2c-0304": {
+      "cost_usd": 0.004272,
+      "input_tokens": 98,
+      "output_tokens": 194,
+      "replies": 1
+    },
+    "d2c-0305": {
+      "cost_usd": 0.002832,
+      "input_tokens": 83,
+      "output_tokens": 125,
+      "replies": 1
+    },
+    "d2c-0306": {
+      "cost_usd": 0.002664,
+      "input_tokens": 71,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "d2c-0307": {
+      "cost_usd": 0.003112,
+      "input_tokens": 73,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "d2c-0308": {
+      "cost_usd": 0.005164,
+      "input_tokens": 76,
+      "output_tokens": 243,
+      "replies": 1
+    },
+    "d2c-0309": {
+      "cost_usd": 0.008396,
+      "input_tokens": 79,
+      "output_tokens": 404,
+      "replies": 1
+    },
+    "d2c-0310": {
+      "cost_usd": 0.006056,
+      "input_tokens": 79,
+      "output_tokens": 287,
+      "replies": 1
+    },
+    "d2c-0311": {
+      "cost_usd": 0.002092,
+      "input_tokens": 93,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "d2c-0312": {
+      "cost_usd": 0.002212,
+      "input_tokens": 73,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "d2c-0313": {
+      "cost_usd": 0.005264,
+      "input_tokens": 91,
+      "output_tokens": 245,
+      "replies": 1
+    },
+    "d2c-0314": {
+      "cost_usd": 0.003896,
+      "input_tokens": 79,
+      "output_tokens": 179,
+      "replies": 1
+    },
+    "d2c-0315": {
+      "cost_usd": 0.002392,
+      "input_tokens": 73,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "d2c-0316": {
+      "cost_usd": 0.002148,
+      "input_tokens": 77,
+      "output_tokens": 92,
+      "replies": 1
+    },
+    "d2c-0317": {
+      "cost_usd": 0.001724,
+      "input_tokens": 66,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "d2c-0318": {
+      "cost_usd": 0.003476,
+      "input_tokens": 69,
+      "output_tokens": 160,
+      "replies": 1
+    },
+    "d2c-0319": {
+      "cost_usd": 0.004556,
+      "input_tokens": 74,
+      "output_tokens": 213,
+      "replies": 1
+    },
+    "d2c-0320": {
+      "cost_usd": 0.003796,
+      "input_tokens": 94,
+      "output_tokens": 171,
+      "replies": 1
+    },
+    "d2c-0321": {
+      "cost_usd": 0.002816,
+      "input_tokens": 74,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "d2c-0322": {
+      "cost_usd": 0.001576,
+      "input_tokens": 69,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "d2c-0323": {
+      "cost_usd": 0.006908,
+      "input_tokens": 72,
+      "output_tokens": 331,
+      "replies": 1
+    },
+    "d2c-0324": {
+      "cost_usd": 0.003028,
+      "input_tokens": 87,
+      "output_tokens": 134,
+      "replies": 1
+    },
+    "d2c-0325": {
+      "cost_usd": 0.0032,
+      "input_tokens": 80,
+      "output_tokens": 144,
+      "replies": 1
+    },
+    "d2c-0326": {
+      "cost_usd": 0.002092,
+      "input_tokens": 73,
+      "output_tokens": 90,
+      "replies": 1
+    },
+    "d2c-0327": {
+      "cost_usd": 0.003176,
+      "input_tokens": 74,
+      "output_tokens": 144,
+      "replies": 1
+    },
+    "d2c-0328": {
+      "cost_usd": 0.00222,
+      "input_tokens": 70,
+      "output_tokens": 97,
+      "replies": 1
+    },
+    "d2c-0329": {
+      "cost_usd": 0.003116,
+      "input_tokens": 74,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "d2c-0330": {
+      "cost_usd": 0.00334,
+      "input_tokens": 80,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "d2c-0331": {
+      "cost_usd": 0.002816,
+      "input_tokens": 74,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "d2c-0332": {
+      "cost_usd": 0.0034,
+      "input_tokens": 90,
+      "output_tokens": 152,
+      "replies": 1
+    },
+    "d2c-0333": {
+      "cost_usd": 0.002548,
+      "input_tokens": 77,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "d2c-0334": {
+      "cost_usd": 0.00276,
+      "input_tokens": 85,
+      "output_tokens": 121,
+      "replies": 1
+    },
+    "d2c-0335": {
+      "cost_usd": 0.003332,
+      "input_tokens": 78,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "d2c-0336": {
+      "cost_usd": 0.0039,
+      "input_tokens": 75,
+      "output_tokens": 180,
+      "replies": 1
+    },
+    "d2c-0337": {
+      "cost_usd": 0.005316,
+      "input_tokens": 89,
+      "output_tokens": 248,
+      "replies": 1
+    },
+    "d2c-0338": {
+      "cost_usd": 0.001824,
+      "input_tokens": 96,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "d2c-0339": {
+      "cost_usd": 0.0018,
+      "input_tokens": 80,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "d2c-0340": {
+      "cost_usd": 0.0035,
+      "input_tokens": 80,
+      "output_tokens": 159,
+      "replies": 1
+    },
+    "d2c-0341": {
+      "cost_usd": 0.002296,
+      "input_tokens": 84,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "d2c-0342": {
+      "cost_usd": 0.0024,
+      "input_tokens": 70,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "d2c-0343": {
+      "cost_usd": 0.003244,
+      "input_tokens": 76,
+      "output_tokens": 147,
+      "replies": 1
+    },
+    "d2c-0344": {
+      "cost_usd": 0.001784,
+      "input_tokens": 66,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "d2c-0345": {
+      "cost_usd": 0.003576,
+      "input_tokens": 74,
+      "output_tokens": 164,
+      "replies": 1
+    },
+    "d2c-0346": {
+      "cost_usd": 0.003048,
+      "input_tokens": 92,
+      "output_tokens": 134,
+      "replies": 1
+    },
+    "d2c-0347": {
+      "cost_usd": 0.002508,
+      "input_tokens": 77,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "d2c-0348": {
+      "cost_usd": 0.004564,
+      "input_tokens": 86,
+      "output_tokens": 211,
+      "replies": 1
+    },
+    "d2c-0349": {
+      "cost_usd": 0.002272,
+      "input_tokens": 78,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "d2c-0350": {
+      "cost_usd": 0.003948,
+      "input_tokens": 77,
+      "output_tokens": 182,
+      "replies": 1
+    },
+    "d2c-0351": {
+      "cost_usd": 0.00416,
+      "input_tokens": 90,
+      "output_tokens": 190,
+      "replies": 1
+    },
+    "d2c-0352": {
+      "cost_usd": 0.004268,
+      "input_tokens": 72,
+      "output_tokens": 199,
+      "replies": 1
+    },
+    "d2c-0353": {
+      "cost_usd": 0.00298,
+      "input_tokens": 75,
+      "output_tokens": 134,
+      "replies": 1
+    },
+    "d2c-0354": {
+      "cost_usd": 0.00428,
+      "input_tokens": 75,
+      "output_tokens": 199,
+      "replies": 1
+    },
+    "d2c-0355": {
+      "cost_usd": 0.00296,
+      "input_tokens": 85,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "d2c-0356": {
+      "cost_usd": 0.00298,
+      "input_tokens": 85,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "d2c-0357": {
+      "cost_usd": 0.001708,
+      "input_tokens": 77,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "d2c-0358": {
+      "cost_usd": 0.002056,
+      "input_tokens": 79,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "d2c-0359": {
+      "cost_usd": 0.004416,
+      "input_tokens": 79,
+      "output_tokens": 205,
+      "replies": 1
+    },
+    "d2c-0360": {
+      "cost_usd": 0.002768,
+      "input_tokens": 92,
+      "output_tokens": 120,
+      "replies": 1
+    },
+    "d2c-0361": {
+      "cost_usd": 0.002112,
+      "input_tokens": 78,
+      "output_tokens": 90,
+      "replies": 1
+    },
+    "d2c-0362": {
+      "cost_usd": 0.002408,
+      "input_tokens": 77,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "d2c-0363": {
+      "cost_usd": 0.00896,
+      "input_tokens": 90,
+      "output_tokens": 430,
+      "replies": 1
+    },
+    "d2c-0364": {
+      "cost_usd": 0.00286,
+      "input_tokens": 80,
+      "output_tokens": 127,
+      "replies": 1
+    },
+    "d2c-0365": {
+      "cost_usd": 0.007312,
+      "input_tokens": 108,
+      "output_tokens": 344,
+      "replies": 1
+    },
+    "d2c-0366": {
+      "cost_usd": 0.001884,
+      "input_tokens": 76,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "d2c-0367": {
+      "cost_usd": 0.002004,
+      "input_tokens": 71,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "d2c-0368": {
+      "cost_usd": 0.003324,
+      "input_tokens": 76,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "d2c-0369": {
+      "cost_usd": 0.006036,
+      "input_tokens": 79,
+      "output_tokens": 286,
+      "replies": 1
+    },
+    "d2c-0370": {
+      "cost_usd": 0.002484,
+      "input_tokens": 91,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "d2c-0371": {
+      "cost_usd": 0.01182,
+      "input_tokens": 70,
+      "output_tokens": 577,
+      "replies": 1
+    },
+    "d2c-0372": {
+      "cost_usd": 0.001756,
+      "input_tokens": 79,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "d2c-0373": {
+      "cost_usd": 0.002652,
+      "input_tokens": 88,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "d2c-0374": {
+      "cost_usd": 0.00276,
+      "input_tokens": 80,
+      "output_tokens": 122,
+      "replies": 1
+    },
+    "d2c-0375": {
+      "cost_usd": 0.00228,
+      "input_tokens": 75,
+      "output_tokens": 99,
+      "replies": 1
+    },
+    "d2c-0376": {
+      "cost_usd": 0.011832,
+      "input_tokens": 88,
+      "output_tokens": 574,
+      "replies": 1
+    },
+    "d2c-0377": {
+      "cost_usd": 0.001976,
+      "input_tokens": 79,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "d2c-0378": {
+      "cost_usd": 0.002148,
+      "input_tokens": 67,
+      "output_tokens": 94,
+      "replies": 1
+    },
+    "d2c-0379": {
+      "cost_usd": 0.003104,
+      "input_tokens": 81,
+      "output_tokens": 139,
+      "replies": 1
+    },
+    "d2c-0380": {
+      "cost_usd": 0.004908,
+      "input_tokens": 72,
+      "output_tokens": 231,
+      "replies": 1
+    },
+    "d2c-0381": {
+      "cost_usd": 0.002816,
+      "input_tokens": 94,
+      "output_tokens": 122,
+      "replies": 1
+    },
+    "d2c-0382": {
+      "cost_usd": 0.003696,
+      "input_tokens": 74,
+      "output_tokens": 170,
+      "replies": 1
+    },
+    "d2c-0383": {
+      "cost_usd": 0.002864,
+      "input_tokens": 86,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "d2c-0384": {
+      "cost_usd": 0.001672,
+      "input_tokens": 73,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "d2c-0385": {
+      "cost_usd": 0.003476,
+      "input_tokens": 84,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "d2c-0386": {
+      "cost_usd": 0.002308,
+      "input_tokens": 77,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "d2c-0387": {
+      "cost_usd": 0.007536,
+      "input_tokens": 84,
+      "output_tokens": 360,
+      "replies": 1
+    },
+    "d2c-0388": {
+      "cost_usd": 0.002772,
+      "input_tokens": 88,
+      "output_tokens": 121,
+      "replies": 1
+    },
+    "d2c-0389": {
+      "cost_usd": 0.00526,
+      "input_tokens": 115,
+      "output_tokens": 240,
+      "replies": 1
+    },
+    "d2c-0390": {
+      "cost_usd": 0.004712,
+      "input_tokens": 78,
+      "output_tokens": 220,
+      "replies": 1
+    },
+    "d2c-0391": {
+      "cost_usd": 0.003592,
+      "input_tokens": 73,
+      "output_tokens": 165,
+      "replies": 1
+    },
+    "d2c-0392": {
+      "cost_usd": 0.001872,
+      "input_tokens": 78,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "d2c-0393": {
+      "cost_usd": 0.006008,
+      "input_tokens": 97,
+      "output_tokens": 281,
+      "replies": 1
+    },
+    "d2c-0394": {
+      "cost_usd": 0.004516,
+      "input_tokens": 79,
+      "output_tokens": 210,
+      "replies": 1
+    },
+    "d2c-0395": {
+      "cost_usd": 0.004108,
+      "input_tokens": 87,
+      "output_tokens": 188,
+      "replies": 1
+    },
+    "d2c-0396": {
+      "cost_usd": 0.005516,
+      "input_tokens": 94,
+      "output_tokens": 257,
+      "replies": 1
+    },
+    "d2c-0397": {
+      "cost_usd": 0.0033,
+      "input_tokens": 70,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "d2c-0398": {
+      "cost_usd": 0.00164,
+      "input_tokens": 75,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "d2c-0399": {
+      "cost_usd": 0.001388,
+      "input_tokens": 67,
+      "output_tokens": 56,
+      "replies": 1
+    },
+    "d2c-0400": {
+      "cost_usd": 0.007968,
+      "input_tokens": 82,
+      "output_tokens": 382,
+      "replies": 1
+    },
+    "d2c-0401": {
+      "cost_usd": 0.0051,
+      "input_tokens": 105,
+      "output_tokens": 234,
+      "replies": 1
+    },
+    "d2c-0402": {
+      "cost_usd": 0.006964,
+      "input_tokens": 66,
+      "output_tokens": 335,
+      "replies": 1
+    },
+    "d2c-0403": {
+      "cost_usd": 0.004588,
+      "input_tokens": 77,
+      "output_tokens": 214,
+      "replies": 1
+    },
+    "d2c-0404": {
+      "cost_usd": 0.003464,
+      "input_tokens": 86,
+      "output_tokens": 156,
+      "replies": 1
+    },
+    "d2c-0405": {
+      "cost_usd": 0.005756,
+      "input_tokens": 74,
+      "output_tokens": 273,
+      "replies": 1
+    },
+    "d2c-0406": {
+      "cost_usd": 0.003064,
+      "input_tokens": 86,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "d2c-0407": {
+      "cost_usd": 0.001716,
+      "input_tokens": 74,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "d2c-0408": {
+      "cost_usd": 0.002428,
+      "input_tokens": 77,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "d2c-0409": {
+      "cost_usd": 0.001724,
+      "input_tokens": 76,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "d2c-0410": {
+      "cost_usd": 0.002412,
+      "input_tokens": 93,
+      "output_tokens": 102,
+      "replies": 1
+    },
+    "d2c-0411": {
+      "cost_usd": 0.00396,
+      "input_tokens": 80,
+      "output_tokens": 182,
+      "replies": 1
+    },
+    "d2c-0412": {
+      "cost_usd": 0.004536,
+      "input_tokens": 79,
+      "output_tokens": 211,
+      "replies": 1
+    },
+    "d2c-0413": {
+      "cost_usd": 0.004152,
+      "input_tokens": 88,
+      "output_tokens": 190,
+      "replies": 1
+    },
+    "d2c-0414": {
+      "cost_usd": 0.002476,
+      "input_tokens": 79,
+      "output_tokens": 108,
+      "replies": 1
+    },
+    "d2c-0415": {
+      "cost_usd": 0.00806,
+      "input_tokens": 100,
+      "output_tokens": 383,
+      "replies": 1
+    },
+    "d2c-0416": {
+      "cost_usd": 0.00186,
+      "input_tokens": 70,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "d2c-0417": {
+      "cost_usd": 0.004976,
+      "input_tokens": 79,
+      "output_tokens": 233,
+      "replies": 1
+    },
+    "d2c-0418": {
+      "cost_usd": 0.004124,
+      "input_tokens": 86,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "d2c-0419": {
+      "cost_usd": 0.004368,
+      "input_tokens": 87,
+      "output_tokens": 201,
+      "replies": 1
+    },
+    "d2c-0420": {
+      "cost_usd": 0.003832,
+      "input_tokens": 73,
+      "output_tokens": 177,
+      "replies": 1
+    },
+    "d2c-0421": {
+      "cost_usd": 0.010452,
+      "input_tokens": 73,
+      "output_tokens": 508,
+      "replies": 1
+    },
+    "d2c-0422": {
+      "cost_usd": 0.00266,
+      "input_tokens": 75,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "d2c-0423": {
+      "cost_usd": 0.003312,
+      "input_tokens": 93,
+      "output_tokens": 147,
+      "replies": 1
+    },
+    "d2c-0424": {
+      "cost_usd": 0.006924,
+      "input_tokens": 86,
+      "output_tokens": 329,
+      "replies": 1
+    },
+    "d2c-0425": {
+      "cost_usd": 0.003596,
+      "input_tokens": 84,
+      "output_tokens": 163,
+      "replies": 1
+    },
+    "d2c-0426": {
+      "cost_usd": 0.001504,
+      "input_tokens": 71,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "d2c-0427": {
+      "cost_usd": 0.00264,
+      "input_tokens": 80,
+      "output_tokens": 116,
+      "replies": 1
+    },
+    "d2c-0428": {
+      "cost_usd": 0.003628,
+      "input_tokens": 67,
+      "output_tokens": 168,
+      "replies": 1
+    },
+    "d2c-0429": {
+      "cost_usd": 0.002568,
+      "input_tokens": 87,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "d2c-0430": {
+      "cost_usd": 0.004776,
+      "input_tokens": 84,
+      "output_tokens": 222,
+      "replies": 1
+    },
+    "d2c-0431": {
+      "cost_usd": 0.003028,
+      "input_tokens": 72,
+      "output_tokens": 137,
+      "replies": 1
+    },
+    "d2c-0432": {
+      "cost_usd": 0.004208,
+      "input_tokens": 87,
+      "output_tokens": 193,
+      "replies": 1
+    },
+    "d2c-0433": {
+      "cost_usd": 0.002796,
+      "input_tokens": 69,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "d2c-0434": {
+      "cost_usd": 0.003572,
+      "input_tokens": 73,
+      "output_tokens": 164,
+      "replies": 1
+    },
+    "d2c-0435": {
+      "cost_usd": 0.001772,
+      "input_tokens": 78,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "d2c-0436": {
+      "cost_usd": 0.003468,
+      "input_tokens": 82,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "d2c-0437": {
+      "cost_usd": 0.002312,
+      "input_tokens": 78,
+      "output_tokens": 100,
+      "replies": 1
+    },
+    "d2c-0438": {
+      "cost_usd": 0.001792,
+      "input_tokens": 73,
+      "output_tokens": 75,
+      "replies": 1
+    },
+    "d2c-0439": {
+      "cost_usd": 0.004324,
+      "input_tokens": 76,
+      "output_tokens": 201,
+      "replies": 1
+    },
+    "d2c-0440": {
+      "cost_usd": 0.002952,
+      "input_tokens": 78,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "d2c-0441": {
+      "cost_usd": 0.003136,
+      "input_tokens": 99,
+      "output_tokens": 137,
+      "replies": 1
+    },
+    "d2c-0442": {
+      "cost_usd": 0.0021,
+      "input_tokens": 70,
+      "output_tokens": 91,
+      "replies": 1
+    },
+    "d2c-0443": {
+      "cost_usd": 0.004916,
+      "input_tokens": 79,
+      "output_tokens": 230,
+      "replies": 1
+    },
+    "d2c-0444": {
+      "cost_usd": 0.008488,
+      "input_tokens": 72,
+      "output_tokens": 410,
+      "replies": 1
+    },
+    "d2c-0445": {
+      "cost_usd": 0.003996,
+      "input_tokens": 79,
+      "output_tokens": 184,
+      "replies": 1
+    },
+    "d2c-0446": {
+      "cost_usd": 0.005816,
+      "input_tokens": 79,
+      "output_tokens": 275,
+      "replies": 1
+    },
+    "d2c-0447": {
+      "cost_usd": 0.003844,
+      "input_tokens": 76,
+      "output_tokens": 177,
+      "replies": 1
+    },
+    "d2c-0448": {
+      "cost_usd": 0.002968,
+      "input_tokens": 82,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "d2c-0449": {
+      "cost_usd": 0.004228,
+      "input_tokens": 112,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "d2c-0450": {
+      "cost_usd": 0.003444,
+      "input_tokens": 71,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "d2c-0451": {
+      "cost_usd": 0.005176,
+      "input_tokens": 84,
+      "output_tokens": 242,
+      "replies": 1
+    },
+    "d2c-0452": {
+      "cost_usd": 0.00374,
+      "input_tokens": 70,
+      "output_tokens": 173,
+      "replies": 1
+    },
+    "d2c-0453": {
+      "cost_usd": 0.00408,
+      "input_tokens": 75,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "d2c-0454": {
+      "cost_usd": 0.003432,
+      "input_tokens": 68,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "d2c-0455": {
+      "cost_usd": 0.0015,
+      "input_tokens": 70,
+      "output_tokens": 61,
+      "replies": 1
+    },
+    "d2c-0456": {
+      "cost_usd": 0.002104,
+      "input_tokens": 76,
+      "output_tokens": 90,
+      "replies": 1
+    },
+    "d2c-0457": {
+      "cost_usd": 0.004116,
+      "input_tokens": 84,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "d2c-0458": {
+      "cost_usd": 0.001408,
+      "input_tokens": 67,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "d2c-0459": {
+      "cost_usd": 0.004556,
+      "input_tokens": 74,
+      "output_tokens": 213,
+      "replies": 1
+    },
+    "d2c-0460": {
+      "cost_usd": 0.00414,
+      "input_tokens": 80,
+      "output_tokens": 191,
+      "replies": 1
+    },
+    "d2c-0461": {
+      "cost_usd": 0.0044,
+      "input_tokens": 85,
+      "output_tokens": 203,
+      "replies": 1
+    },
+    "d2c-0462": {
+      "cost_usd": 0.002548,
+      "input_tokens": 97,
+      "output_tokens": 108,
+      "replies": 1
+    },
+    "d2c-0463": {
+      "cost_usd": 0.002776,
+      "input_tokens": 74,
+      "output_tokens": 124,
+      "replies": 1
+    },
+    "d2c-0464": {
+      "cost_usd": 0.003484,
+      "input_tokens": 81,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "d2c-0465": {
+      "cost_usd": 0.004356,
+      "input_tokens": 79,
+      "output_tokens": 202,
+      "replies": 1
+    },
+    "d2c-0466": {
+      "cost_usd": 0.002984,
+      "input_tokens": 91,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "d2c-0467": {
+      "cost_usd": 0.002788,
+      "input_tokens": 77,
+      "output_tokens": 124,
+      "replies": 1
+    },
+    "d2c-0468": {
+      "cost_usd": 0.004588,
+      "input_tokens": 72,
+      "output_tokens": 215,
+      "replies": 1
+    },
+    "d2c-0469": {
+      "cost_usd": 0.00412,
+      "input_tokens": 85,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "d2c-0470": {
+      "cost_usd": 0.00292,
+      "input_tokens": 75,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "d2c-0471": {
+      "cost_usd": 0.006072,
+      "input_tokens": 83,
+      "output_tokens": 287,
+      "replies": 1
+    },
+    "d2c-0472": {
+      "cost_usd": 0.00734,
+      "input_tokens": 85,
+      "output_tokens": 350,
+      "replies": 1
+    },
+    "d2c-0473": {
+      "cost_usd": 0.003676,
+      "input_tokens": 84,
+      "output_tokens": 167,
+      "replies": 1
+    },
+    "d2c-0474": {
+      "cost_usd": 0.001712,
+      "input_tokens": 78,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "d2c-0475": {
+      "cost_usd": 0.003548,
+      "input_tokens": 102,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "d2c-0476": {
+      "cost_usd": 0.003652,
+      "input_tokens": 98,
+      "output_tokens": 163,
+      "replies": 1
+    },
+    "d2c-0477": {
+      "cost_usd": 0.003488,
+      "input_tokens": 82,
+      "output_tokens": 158,
+      "replies": 1
+    },
+    "d2c-0478": {
+      "cost_usd": 0.0018,
+      "input_tokens": 80,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "d2c-0479": {
+      "cost_usd": 0.002488,
+      "input_tokens": 72,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "d2c-0480": {
+      "cost_usd": 0.00196,
+      "input_tokens": 75,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "d2c-0481": {
+      "cost_usd": 0.014668,
+      "input_tokens": 92,
+      "output_tokens": 715,
+      "replies": 1
+    },
+    "d2c-0482": {
+      "cost_usd": 0.002492,
+      "input_tokens": 78,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "d2c-0483": {
+      "cost_usd": 0.011072,
+      "input_tokens": 98,
+      "output_tokens": 534,
+      "replies": 1
+    },
+    "d2c-0484": {
+      "cost_usd": 0.002292,
+      "input_tokens": 83,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "d2c-0485": {
+      "cost_usd": 0.004724,
+      "input_tokens": 81,
+      "output_tokens": 220,
+      "replies": 1
+    },
+    "d2c-0486": {
+      "cost_usd": 0.001672,
+      "input_tokens": 73,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "d2c-0487": {
+      "cost_usd": 0.006136,
+      "input_tokens": 89,
+      "output_tokens": 289,
+      "replies": 1
+    },
+    "d2c-0488": {
+      "cost_usd": 0.003052,
+      "input_tokens": 83,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "d2c-0489": {
+      "cost_usd": 0.002252,
+      "input_tokens": 78,
+      "output_tokens": 97,
+      "replies": 1
+    },
+    "d2c-0490": {
+      "cost_usd": 0.00222,
+      "input_tokens": 80,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "d2c-0491": {
+      "cost_usd": 0.004164,
+      "input_tokens": 91,
+      "output_tokens": 190,
+      "replies": 1
+    },
+    "d2c-0492": {
+      "cost_usd": 0.002236,
+      "input_tokens": 79,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "d2c-0493": {
+      "cost_usd": 0.00198,
+      "input_tokens": 75,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "d2c-0494": {
+      "cost_usd": 0.00416,
+      "input_tokens": 95,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "d2c-0495": {
+      "cost_usd": 0.006228,
+      "input_tokens": 87,
+      "output_tokens": 294,
+      "replies": 1
+    },
+    "d2c-0496": {
+      "cost_usd": 0.003144,
+      "input_tokens": 86,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "d2c-0497": {
+      "cost_usd": 0.002756,
+      "input_tokens": 99,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "d2c-0498": {
+      "cost_usd": 0.004412,
+      "input_tokens": 78,
+      "output_tokens": 205,
+      "replies": 1
+    },
+    "d2c-0499": {
+      "cost_usd": 0.003652,
+      "input_tokens": 78,
+      "output_tokens": 167,
+      "replies": 1
+    },
+    "d2c-0500": {
+      "cost_usd": 0.00306,
+      "input_tokens": 75,
+      "output_tokens": 138,
+      "replies": 1
+    },
+    "st-0001": {
+      "cost_usd": 0.003704,
+      "input_tokens": 131,
+      "output_tokens": 159,
+      "replies": 1
+    },
+    "st-0002": {
+      "cost_usd": 0.002724,
+      "input_tokens": 131,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "st-0003": {
+      "cost_usd": 0.005524,
+      "input_tokens": 131,
+      "output_tokens": 250,
+      "replies": 1
+    },
+    "st-0004": {
+      "cost_usd": 0.003164,
+      "input_tokens": 131,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "st-0005": {
+      "cost_usd": 0.00582,
+      "input_tokens": 130,
+      "output_tokens": 265,
+      "replies": 1
+    },
+    "st-0006": {
+      "cost_usd": 0.001944,
+      "input_tokens": 131,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "st-0007": {
+      "cost_usd": 0.011628,
+      "input_tokens": 132,
+      "output_tokens": 555,
+      "replies": 1
+    },
+    "st-0008": {
+      "cost_usd": 0.006684,
+      "input_tokens": 131,
+      "output_tokens": 308,
+      "replies": 1
+    },
+    "st-0009": {
+      "cost_usd": 0.003904,
+      "input_tokens": 131,
+      "output_tokens": 169,
+      "replies": 1
+    },
+    "st-0010": {
+      "cost_usd": 0.004684,
+      "input_tokens": 131,
+      "output_tokens": 208,
+      "replies": 1
+    },
+    "st-0011": {
+      "cost_usd": 0.001496,
+      "input_tokens": 129,
+      "output_tokens": 49,
+      "replies": 1
+    },
+    "st-0012": {
+      "cost_usd": 0.006404,
+      "input_tokens": 131,
+      "output_tokens": 294,
+      "replies": 1
+    },
+    "st-0013": {
+      "cost_usd": 0.00324,
+      "input_tokens": 130,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "st-0014": {
+      "cost_usd": 0.005268,
+      "input_tokens": 132,
+      "output_tokens": 237,
+      "replies": 1
+    },
+    "st-0015": {
+      "cost_usd": 0.005016,
+      "input_tokens": 129,
+      "output_tokens": 225,
+      "replies": 1
+    },
+    "st-0016": {
+      "cost_usd": 0.001924,
+      "input_tokens": 131,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "st-0017": {
+      "cost_usd": 0.022468,
+      "input_tokens": 132,
+      "output_tokens": 1097,
+      "replies": 1
+    },
+    "st-0018": {
+      "cost_usd": 0.01242,
+      "input_tokens": 130,
+      "output_tokens": 595,
+      "replies": 1
+    },
+    "st-0019": {
+      "cost_usd": 0.005524,
+      "input_tokens": 131,
+      "output_tokens": 250,
+      "replies": 1
+    },
+    "st-0020": {
+      "cost_usd": 0.010064,
+      "input_tokens": 131,
+      "output_tokens": 477,
+      "replies": 1
+    },
+    "st-0021": {
+      "cost_usd": 0.009824,
+      "input_tokens": 131,
+      "output_tokens": 465,
+      "replies": 1
+    },
+    "st-0022": {
+      "cost_usd": 0.001876,
+      "input_tokens": 129,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "st-0023": {
+      "cost_usd": 0.001564,
+      "input_tokens": 131,
+      "output_tokens": 52,
+      "replies": 1
+    },
+    "st-0024": {
+      "cost_usd": 0.002484,
+      "input_tokens": 131,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "st-0025": {
+      "cost_usd": 0.005424,
+      "input_tokens": 131,
+      "output_tokens": 245,
+      "replies": 1
+    },
+    "st-0026": {
+      "cost_usd": 0.012008,
+      "input_tokens": 132,
+      "output_tokens": 574,
+      "replies": 1
+    },
+    "st-0027": {
+      "cost_usd": 0.006504,
+      "input_tokens": 131,
+      "output_tokens": 299,
+      "replies": 1
+    },
+    "st-0028": {
+      "cost_usd": 0.002984,
+      "input_tokens": 131,
+      "output_tokens": 123,
+      "replies": 1
+    },
+    "st-0029": {
+      "cost_usd": 0.009648,
+      "input_tokens": 132,
+      "output_tokens": 456,
+      "replies": 1
+    },
+    "st-0030": {
+      "cost_usd": 0.013424,
+      "input_tokens": 131,
+      "output_tokens": 645,
+      "replies": 1
+    },
+    "st-0031": {
+      "cost_usd": 0.002804,
+      "input_tokens": 131,
+      "output_tokens": 114,
+      "replies": 1
+    },
+    "st-0032": {
+      "cost_usd": 0.003104,
+      "input_tokens": 131,
+      "output_tokens": 129,
+      "replies": 1
+    },
+    "st-0033": {
+      "cost_usd": 0.013924,
+      "input_tokens": 131,
+      "output_tokens": 670,
+      "replies": 1
+    },
+    "st-0034": {
+      "cost_usd": 0.006684,
+      "input_tokens": 131,
+      "output_tokens": 308,
+      "replies": 1
+    },
+    "st-0035": {
+      "cost_usd": 0.003092,
+      "input_tokens": 133,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "st-0036": {
+      "cost_usd": 0.002144,
+      "input_tokens": 131,
+      "output_tokens": 81,
+      "replies": 1
+    },
+    "st-0037": {
+      "cost_usd": 0.003668,
+      "input_tokens": 132,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "st-0038": {
+      "cost_usd": 0.003348,
+      "input_tokens": 132,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "st-0039": {
+      "cost_usd": 0.007988,
+      "input_tokens": 132,
+      "output_tokens": 373,
+      "replies": 1
+    },
+    "st-0040": {
+      "cost_usd": 0.004064,
+      "input_tokens": 131,
+      "output_tokens": 177,
+      "replies": 1
+    },
+    "st-0041": {
+      "cost_usd": 0.005168,
+      "input_tokens": 132,
+      "output_tokens": 232,
+      "replies": 1
+    },
+    "st-0042": {
+      "cost_usd": 0.002284,
+      "input_tokens": 131,
+      "output_tokens": 88,
+      "replies": 1
+    },
+    "st-0043": {
+      "cost_usd": 0.004768,
+      "input_tokens": 132,
+      "output_tokens": 212,
+      "replies": 1
+    },
+    "st-0044": {
+      "cost_usd": 0.008724,
+      "input_tokens": 131,
+      "output_tokens": 410,
+      "replies": 1
+    },
+    "st-0045": {
+      "cost_usd": 0.003324,
+      "input_tokens": 131,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "st-0046": {
+      "cost_usd": 0.002604,
+      "input_tokens": 131,
+      "output_tokens": 104,
+      "replies": 1
+    },
+    "st-0047": {
+      "cost_usd": 0.008668,
+      "input_tokens": 132,
+      "output_tokens": 407,
+      "replies": 1
+    },
+    "st-0048": {
+      "cost_usd": 0.002488,
+      "input_tokens": 132,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "st-0049": {
+      "cost_usd": 0.002244,
+      "input_tokens": 131,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "st-0050": {
+      "cost_usd": 0.002304,
+      "input_tokens": 131,
+      "output_tokens": 89,
+      "replies": 1
+    },
+    "st-0051": {
+      "cost_usd": 0.003504,
+      "input_tokens": 131,
+      "output_tokens": 149,
+      "replies": 1
+    },
+    "st-0052": {
+      "cost_usd": 0.006784,
+      "input_tokens": 131,
+      "output_tokens": 313,
+      "replies": 1
+    },
+    "st-0053": {
+      "cost_usd": 0.001924,
+      "input_tokens": 131,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "st-0054": {
+      "cost_usd": 0.003284,
+      "input_tokens": 131,
+      "output_tokens": 138,
+      "replies": 1
+    },
+    "st-0055": {
+      "cost_usd": 0.003144,
+      "input_tokens": 131,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "st-0056": {
+      "cost_usd": 0.005812,
+      "input_tokens": 133,
+      "output_tokens": 264,
+      "replies": 1
+    },
+    "st-0057": {
+      "cost_usd": 0.0027,
+      "input_tokens": 130,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "st-0058": {
+      "cost_usd": 0.014864,
+      "input_tokens": 131,
+      "output_tokens": 717,
+      "replies": 1
+    },
+    "st-0059": {
+      "cost_usd": 0.004764,
+      "input_tokens": 131,
+      "output_tokens": 212,
+      "replies": 1
+    },
+    "st-0060": {
+      "cost_usd": 0.003764,
+      "input_tokens": 131,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "st-0061": {
+      "cost_usd": 0.002184,
+      "input_tokens": 131,
+      "output_tokens": 83,
+      "replies": 1
+    },
+    "st-0062": {
+      "cost_usd": 0.007364,
+      "input_tokens": 131,
+      "output_tokens": 342,
+      "replies": 1
+    },
+    "st-0063": {
+      "cost_usd": 0.008244,
+      "input_tokens": 131,
+      "output_tokens": 386,
+      "replies": 1
+    },
+    "st-0064": {
+      "cost_usd": 0.004944,
+      "input_tokens": 131,
+      "output_tokens": 221,
+      "replies": 1
+    },
+    "st-0065": {
+      "cost_usd": 0.002924,
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "replies": 1
+    },
+    "st-0066": {
+      "cost_usd": 0.001764,
+      "input_tokens": 131,
+      "output_tokens": 62,
+      "replies": 1
+    },
+    "st-0067": {
+      "cost_usd": 0.001936,
+      "input_tokens": 129,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "st-0068": {
+      "cost_usd": 0.008744,
+      "input_tokens": 131,
+      "output_tokens": 411,
+      "replies": 1
+    },
+    "st-0069": {
+      "cost_usd": 0.002096,
+      "input_tokens": 129,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "st-0070": {
+      "cost_usd": 0.005828,
+      "input_tokens": 132,
+      "output_tokens": 265,
+      "replies": 1
+    },
+    "st-0071": {
+      "cost_usd": 0.002864,
+      "input_tokens": 131,
+      "output_tokens": 117,
+      "replies": 1
+    },
+    "st-0072": {
+      "cost_usd": 0.005504,
+      "input_tokens": 131,
+      "output_tokens": 249,
+      "replies": 1
+    },
+    "st-0073": {
+      "cost_usd": 0.002744,
+      "input_tokens": 131,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "st-0074": {
+      "cost_usd": 0.003924,
+      "input_tokens": 131,
+      "output_tokens": 170,
+      "replies": 1
+    },
+    "st-0075": {
+      "cost_usd": 0.002624,
+      "input_tokens": 131,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "st-0076": {
+      "cost_usd": 0.009224,
+      "input_tokens": 131,
+      "output_tokens": 435,
+      "replies": 1
+    },
+    "st-0077": {
+      "cost_usd": 0.002264,
+      "input_tokens": 131,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "st-0078": {
+      "cost_usd": 0.010164,
+      "input_tokens": 131,
+      "output_tokens": 482,
+      "replies": 1
+    },
+    "st-0079": {
+      "cost_usd": 0.006024,
+      "input_tokens": 131,
+      "output_tokens": 275,
+      "replies": 1
+    },
+    "st-0080": {
+      "cost_usd": 0.009184,
+      "input_tokens": 131,
+      "output_tokens": 433,
+      "replies": 1
+    },
+    "st-0081": {
+      "cost_usd": 0.002564,
+      "input_tokens": 131,
+      "output_tokens": 102,
+      "replies": 1
+    },
+    "st-0082": {
+      "cost_usd": 0.005144,
+      "input_tokens": 131,
+      "output_tokens": 231,
+      "replies": 1
+    },
+    "st-0083": {
+      "cost_usd": 0.004984,
+      "input_tokens": 131,
+      "output_tokens": 223,
+      "replies": 1
+    },
+    "st-0084": {
+      "cost_usd": 0.006584,
+      "input_tokens": 131,
+      "output_tokens": 303,
+      "replies": 1
+    },
+    "st-0085": {
+      "cost_usd": 0.003544,
+      "input_tokens": 131,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "st-0086": {
+      "cost_usd": 0.005628,
+      "input_tokens": 132,
+      "output_tokens": 255,
+      "replies": 1
+    },
+    "st-0087": {
+      "cost_usd": 0.011484,
+      "input_tokens": 131,
+      "output_tokens": 548,
+      "replies": 1
+    },
+    "st-0088": {
+      "cost_usd": 0.003344,
+      "input_tokens": 131,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "st-0089": {
+      "cost_usd": 0.003984,
+      "input_tokens": 131,
+      "output_tokens": 173,
+      "replies": 1
+    },
+    "st-0090": {
+      "cost_usd": 0.005304,
+      "input_tokens": 131,
+      "output_tokens": 239,
+      "replies": 1
+    },
+    "st-0091": {
+      "cost_usd": 0.001776,
+      "input_tokens": 129,
+      "output_tokens": 63,
+      "replies": 1
+    },
+    "st-0092": {
+      "cost_usd": 0.002224,
+      "input_tokens": 131,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "st-0093": {
+      "cost_usd": 0.002804,
+      "input_tokens": 131,
+      "output_tokens": 114,
+      "replies": 1
+    },
+    "st-0094": {
+      "cost_usd": 0.002544,
+      "input_tokens": 131,
+      "output_tokens": 101,
+      "replies": 1
+    },
+    "st-0095": {
+      "cost_usd": 0.008784,
+      "input_tokens": 131,
+      "output_tokens": 413,
+      "replies": 1
+    },
+    "st-0096": {
+      "cost_usd": 0.005424,
+      "input_tokens": 131,
+      "output_tokens": 245,
+      "replies": 1
+    },
+    "st-0097": {
+      "cost_usd": 0.001764,
+      "input_tokens": 131,
+      "output_tokens": 62,
+      "replies": 1
+    },
+    "st-0098": {
+      "cost_usd": 0.002844,
+      "input_tokens": 131,
+      "output_tokens": 116,
+      "replies": 1
+    },
+    "st-0099": {
+      "cost_usd": 0.017004,
+      "input_tokens": 131,
+      "output_tokens": 824,
+      "replies": 1
+    },
+    "st-0100": {
+      "cost_usd": 0.002244,
+      "input_tokens": 131,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "st-0101": {
+      "cost_usd": 0.007284,
+      "input_tokens": 131,
+      "output_tokens": 338,
+      "replies": 1
+    },
+    "st-0102": {
+      "cost_usd": 0.005344,
+      "input_tokens": 131,
+      "output_tokens": 241,
+      "replies": 1
+    },
+    "st-0103": {
+      "cost_usd": 0.001636,
+      "input_tokens": 129,
+      "output_tokens": 56,
+      "replies": 1
+    },
+    "st-0104": {
+      "cost_usd": 0.002344,
+      "input_tokens": 131,
+      "output_tokens": 91,
+      "replies": 1
+    },
+    "st-0105": {
+      "cost_usd": 0.00786,
+      "input_tokens": 130,
+      "output_tokens": 367,
+      "replies": 1
+    },
+    "st-0106": {
+      "cost_usd": 0.007004,
+      "input_tokens": 131,
+      "output_tokens": 324,
+      "replies": 1
+    },
+    "st-0107": {
+      "cost_usd": 0.002036,
+      "input_tokens": 129,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "st-0108": {
+      "cost_usd": 0.004124,
+      "input_tokens": 131,
+      "output_tokens": 180,
+      "replies": 1
+    },
+    "st-0109": {
+      "cost_usd": 0.004744,
+      "input_tokens": 131,
+      "output_tokens": 211,
+      "replies": 1
+    },
+    "st-0110": {
+      "cost_usd": 0.002504,
+      "input_tokens": 131,
+      "output_tokens": 99,
+      "replies": 1
+    },
+    "st-0111": {
+      "cost_usd": 0.00896,
+      "input_tokens": 130,
+      "output_tokens": 422,
+      "replies": 1
+    },
+    "st-0112": {
+      "cost_usd": 0.005808,
+      "input_tokens": 132,
+      "output_tokens": 264,
+      "replies": 1
+    },
+    "st-0113": {
+      "cost_usd": 0.006604,
+      "input_tokens": 131,
+      "output_tokens": 304,
+      "replies": 1
+    },
+    "st-0114": {
+      "cost_usd": 0.006404,
+      "input_tokens": 131,
+      "output_tokens": 294,
+      "replies": 1
+    },
+    "st-0115": {
+      "cost_usd": 0.002196,
+      "input_tokens": 129,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "st-0116": {
+      "cost_usd": 0.001876,
+      "input_tokens": 129,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "st-0117": {
+      "cost_usd": 0.002644,
+      "input_tokens": 131,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "st-0118": {
+      "cost_usd": 0.009944,
+      "input_tokens": 131,
+      "output_tokens": 471,
+      "replies": 1
+    },
+    "st-0119": {
+      "cost_usd": 0.0018,
+      "input_tokens": 130,
+      "output_tokens": 64,
+      "replies": 1
+    },
+    "st-0120": {
+      "cost_usd": 0.002064,
+      "input_tokens": 131,
+      "output_tokens": 77,
+      "replies": 1
+    },
+    "st-0121": {
+      "cost_usd": 0.006084,
+      "input_tokens": 131,
+      "output_tokens": 278,
+      "replies": 1
+    },
+    "st-0122": {
+      "cost_usd": 0.002384,
+      "input_tokens": 131,
+      "output_tokens": 93,
+      "replies": 1
+    },
+    "st-0123": {
+      "cost_usd": 0.007004,
+      "input_tokens": 131,
+      "output_tokens": 324,
+      "replies": 1
+    },
+    "st-0124": {
+      "cost_usd": 0.005388,
+      "input_tokens": 132,
+      "output_tokens": 243,
+      "replies": 1
+    },
+    "st-0125": {
+      "cost_usd": 0.004588,
+      "input_tokens": 132,
+      "output_tokens": 203,
+      "replies": 1
+    },
+    "st-0126": {
+      "cost_usd": 0.002544,
+      "input_tokens": 131,
+      "output_tokens": 101,
+      "replies": 1
+    },
+    "st-0127": {
+      "cost_usd": 0.00964,
+      "input_tokens": 130,
+      "output_tokens": 456,
+      "replies": 1
+    },
+    "st-0128": {
+      "cost_usd": 0.002244,
+      "input_tokens": 131,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "st-0129": {
+      "cost_usd": 0.007808,
+      "input_tokens": 132,
+      "output_tokens": 364,
+      "replies": 1
+    },
+    "st-0130": {
+      "cost_usd": 0.005044,
+      "input_tokens": 131,
+      "output_tokens": 226,
+      "replies": 1
+    },
+    "st-0131": {
+      "cost_usd": 0.004604,
+      "input_tokens": 131,
+      "output_tokens": 204,
+      "replies": 1
+    },
+    "st-0132": {
+      "cost_usd": 0.002004,
+      "input_tokens": 131,
+      "output_tokens": 74,
+      "replies": 1
+    },
+    "st-0133": {
+      "cost_usd": 0.004964,
+      "input_tokens": 131,
+      "output_tokens": 222,
+      "replies": 1
+    },
+    "st-0134": {
+      "cost_usd": 0.004168,
+      "input_tokens": 132,
+      "output_tokens": 182,
+      "replies": 1
+    },
+    "st-0135": {
+      "cost_usd": 0.005664,
+      "input_tokens": 131,
+      "output_tokens": 257,
+      "replies": 1
+    },
+    "st-0136": {
+      "cost_usd": 0.002076,
+      "input_tokens": 129,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "st-0137": {
+      "cost_usd": 0.008964,
+      "input_tokens": 131,
+      "output_tokens": 422,
+      "replies": 1
+    },
+    "st-0138": {
+      "cost_usd": 0.003856,
+      "input_tokens": 129,
+      "output_tokens": 167,
+      "replies": 1
+    },
+    "st-0139": {
+      "cost_usd": 0.001676,
+      "input_tokens": 129,
+      "output_tokens": 58,
+      "replies": 1
+    },
+    "st-0140": {
+      "cost_usd": 0.006064,
+      "input_tokens": 131,
+      "output_tokens": 277,
+      "replies": 1
+    },
+    "st-0141": {
+      "cost_usd": 0.006184,
+      "input_tokens": 131,
+      "output_tokens": 283,
+      "replies": 1
+    },
+    "st-0142": {
+      "cost_usd": 0.003324,
+      "input_tokens": 131,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "st-0143": {
+      "cost_usd": 0.002888,
+      "input_tokens": 132,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "st-0144": {
+      "cost_usd": 0.010544,
+      "input_tokens": 131,
+      "output_tokens": 501,
+      "replies": 1
+    },
+    "st-0145": {
+      "cost_usd": 0.002664,
+      "input_tokens": 131,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "st-0146": {
+      "cost_usd": 0.004736,
+      "input_tokens": 129,
+      "output_tokens": 211,
+      "replies": 1
+    },
+    "st-0147": {
+      "cost_usd": 0.006324,
+      "input_tokens": 131,
+      "output_tokens": 290,
+      "replies": 1
+    },
+    "st-0148": {
+      "cost_usd": 0.002084,
+      "input_tokens": 131,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "st-0149": {
+      "cost_usd": 0.003664,
+      "input_tokens": 131,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "st-0150": {
+      "cost_usd": 0.001776,
+      "input_tokens": 129,
+      "output_tokens": 63,
+      "replies": 1
+    },
+    "st-0151": {
+      "cost_usd": 0.0025,
+      "input_tokens": 130,
+      "output_tokens": 99,
+      "replies": 1
+    },
+    "st-0152": {
+      "cost_usd": 0.006884,
+      "input_tokens": 131,
+      "output_tokens": 318,
+      "replies": 1
+    },
+    "st-0153": {
+      "cost_usd": 0.003476,
+      "input_tokens": 129,
+      "output_tokens": 148,
+      "replies": 1
+    },
+    "st-0154": {
+      "cost_usd": 0.001704,
+      "input_tokens": 131,
+      "output_tokens": 59,
+      "replies": 1
+    },
+    "st-0155": {
+      "cost_usd": 0.003524,
+      "input_tokens": 131,
+      "output_tokens": 150,
+      "replies": 1
+    },
+    "st-0156": {
+      "cost_usd": 0.001796,
+      "input_tokens": 129,
+      "output_tokens": 64,
+      "replies": 1
+    },
+    "st-0157": {
+      "cost_usd": 0.006624,
+      "input_tokens": 131,
+      "output_tokens": 305,
+      "replies": 1
+    },
+    "st-0158": {
+      "cost_usd": 0.003144,
+      "input_tokens": 131,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "st-0159": {
+      "cost_usd": 0.003776,
+      "input_tokens": 129,
+      "output_tokens": 163,
+      "replies": 1
+    },
+    "st-0160": {
+      "cost_usd": 0.003824,
+      "input_tokens": 131,
+      "output_tokens": 165,
+      "replies": 1
+    },
+    "st-0161": {
+      "cost_usd": 0.007244,
+      "input_tokens": 131,
+      "output_tokens": 336,
+      "replies": 1
+    },
+    "st-0162": {
+      "cost_usd": 0.010444,
+      "input_tokens": 131,
+      "output_tokens": 496,
+      "replies": 1
+    },
+    "st-0163": {
+      "cost_usd": 0.003164,
+      "input_tokens": 131,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "st-0164": {
+      "cost_usd": 0.005144,
+      "input_tokens": 131,
+      "output_tokens": 231,
+      "replies": 1
+    },
+    "st-0165": {
+      "cost_usd": 0.002556,
+      "input_tokens": 129,
+      "output_tokens": 102,
+      "replies": 1
+    },
+    "st-0166": {
+      "cost_usd": 0.001956,
+      "input_tokens": 129,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "st-0167": {
+      "cost_usd": 0.001636,
+      "input_tokens": 129,
+      "output_tokens": 56,
+      "replies": 1
+    },
+    "st-0168": {
+      "cost_usd": 0.003244,
+      "input_tokens": 131,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "st-0169": {
+      "cost_usd": 0.011624,
+      "input_tokens": 131,
+      "output_tokens": 555,
+      "replies": 1
+    },
+    "st-0170": {
+      "cost_usd": 0.005264,
+      "input_tokens": 131,
+      "output_tokens": 237,
+      "replies": 1
+    },
+    "st-0171": {
+      "cost_usd": 0.004664,
+      "input_tokens": 131,
+      "output_tokens": 207,
+      "replies": 1
+    },
+    "st-0172": {
+      "cost_usd": 0.002444,
+      "input_tokens": 131,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "st-0173": {
+      "cost_usd": 0.002284,
+      "input_tokens": 131,
+      "output_tokens": 88,
+      "replies": 1
+    },
+    "st-0174": {
+      "cost_usd": 0.002244,
+      "input_tokens": 131,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "st-0175": {
+      "cost_usd": 0.003008,
+      "input_tokens": 132,
+      "output_tokens": 124,
+      "replies": 1
+    },
+    "st-0176": {
+      "cost_usd": 0.006324,
+      "input_tokens": 131,
+      "output_tokens": 290,
+      "replies": 1
+    },
+    "st-0177": {
+      "cost_usd": 0.001836,
+      "input_tokens": 129,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "st-0178": {
+      "cost_usd": 0.006124,
+      "input_tokens": 131,
+      "output_tokens": 280,
+      "replies": 1
+    },
+    "st-0179": {
+      "cost_usd": 0.003244,
+      "input_tokens": 131,
+      "output_tokens": 136,
+      "replies": 1
+    },
+    "st-0180": {
+      "cost_usd": 0.004744,
+      "input_tokens": 131,
+      "output_tokens": 211,
+      "replies": 1
+    },
+    "st-0181": {
+      "cost_usd": 0.010404,
+      "input_tokens": 131,
+      "output_tokens": 494,
+      "replies": 1
+    },
+    "st-0182": {
+      "cost_usd": 0.010888,
+      "input_tokens": 132,
+      "output_tokens": 518,
+      "replies": 1
+    },
+    "st-0183": {
+      "cost_usd": 0.002964,
+      "input_tokens": 131,
+      "output_tokens": 122,
+      "replies": 1
+    },
+    "st-0184": {
+      "cost_usd": 0.010148,
+      "input_tokens": 132,
+      "output_tokens": 481,
+      "replies": 1
+    },
+    "st-0185": {
+      "cost_usd": 0.008164,
+      "input_tokens": 131,
+      "output_tokens": 382,
+      "replies": 1
+    },
+    "st-0186": {
+      "cost_usd": 0.004764,
+      "input_tokens": 131,
+      "output_tokens": 212,
+      "replies": 1
+    },
+    "st-0187": {
+      "cost_usd": 0.010324,
+      "input_tokens": 131,
+      "output_tokens": 490,
+      "replies": 1
+    },
+    "st-0188": {
+      "cost_usd": 0.003148,
+      "input_tokens": 132,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "st-0189": {
+      "cost_usd": 0.005824,
+      "input_tokens": 131,
+      "output_tokens": 265,
+      "replies": 1
+    },
+    "st-0190": {
+      "cost_usd": 0.012704,
+      "input_tokens": 131,
+      "output_tokens": 609,
+      "replies": 1
+    },
+    "st-0191": {
+      "cost_usd": 0.004044,
+      "input_tokens": 131,
+      "output_tokens": 176,
+      "replies": 1
+    },
+    "st-0192": {
+      "cost_usd": 0.001884,
+      "input_tokens": 131,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "st-0193": {
+      "cost_usd": 0.007124,
+      "input_tokens": 131,
+      "output_tokens": 330,
+      "replies": 1
+    },
+    "st-0194": {
+      "cost_usd": 0.002444,
+      "input_tokens": 131,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "st-0195": {
+      "cost_usd": 0.007424,
+      "input_tokens": 131,
+      "output_tokens": 345,
+      "replies": 1
+    },
+    "st-0196": {
+      "cost_usd": 0.003384,
+      "input_tokens": 131,
+      "output_tokens": 143,
+      "replies": 1
+    },
+    "st-0197": {
+      "cost_usd": 0.010684,
+      "input_tokens": 131,
+      "output_tokens": 508,
+      "replies": 1
+    },
+    "st-0198": {
+      "cost_usd": 0.003084,
+      "input_tokens": 131,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "st-0199": {
+      "cost_usd": 0.002784,
+      "input_tokens": 131,
+      "output_tokens": 113,
+      "replies": 1
+    },
+    "st-0200": {
+      "cost_usd": 0.003488,
+      "input_tokens": 132,
+      "output_tokens": 148,
+      "replies": 1
+    },
+    "st-0201": {
+      "cost_usd": 0.002424,
+      "input_tokens": 131,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "st-0202": {
+      "cost_usd": 0.002844,
+      "input_tokens": 131,
+      "output_tokens": 116,
+      "replies": 1
+    },
+    "st-0203": {
+      "cost_usd": 0.002412,
+      "input_tokens": 133,
+      "output_tokens": 94,
+      "replies": 1
+    },
+    "st-0204": {
+      "cost_usd": 0.002224,
+      "input_tokens": 131,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "st-0205": {
+      "cost_usd": 0.007184,
+      "input_tokens": 131,
+      "output_tokens": 333,
+      "replies": 1
+    },
+    "st-0206": {
+      "cost_usd": 0.001856,
+      "input_tokens": 129,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "st-0207": {
+      "cost_usd": 0.002944,
+      "input_tokens": 131,
+      "output_tokens": 121,
+      "replies": 1
+    },
+    "st-0208": {
+      "cost_usd": 0.003844,
+      "input_tokens": 131,
+      "output_tokens": 166,
+      "replies": 1
+    },
+    "st-0209": {
+      "cost_usd": 0.002544,
+      "input_tokens": 131,
+      "output_tokens": 101,
+      "replies": 1
+    },
+    "st-0210": {
+      "cost_usd": 0.008244,
+      "input_tokens": 131,
+      "output_tokens": 386,
+      "replies": 1
+    },
+    "st-0211": {
+      "cost_usd": 0.002884,
+      "input_tokens": 131,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "st-0212": {
+      "cost_usd": 0.006204,
+      "input_tokens": 131,
+      "output_tokens": 284,
+      "replies": 1
+    },
+    "st-0213": {
+      "cost_usd": 0.002744,
+      "input_tokens": 131,
+      "output_tokens": 111,
+      "replies": 1
+    },
+    "st-0214": {
+      "cost_usd": 0.006464,
+      "input_tokens": 131,
+      "output_tokens": 297,
+      "replies": 1
+    },
+    "st-0215": {
+      "cost_usd": 0.005152,
+      "input_tokens": 133,
+      "output_tokens": 231,
+      "replies": 1
+    },
+    "st-0216": {
+      "cost_usd": 0.002484,
+      "input_tokens": 131,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "st-0217": {
+      "cost_usd": 0.003144,
+      "input_tokens": 131,
+      "output_tokens": 131,
+      "replies": 1
+    },
+    "st-0218": {
+      "cost_usd": 0.002604,
+      "input_tokens": 131,
+      "output_tokens": 104,
+      "replies": 1
+    },
+    "st-0219": {
+      "cost_usd": 0.002864,
+      "input_tokens": 131,
+      "output_tokens": 117,
+      "replies": 1
+    },
+    "st-0220": {
+      "cost_usd": 0.005384,
+      "input_tokens": 131,
+      "output_tokens": 243,
+      "replies": 1
+    },
+    "st-0221": {
+      "cost_usd": 0.007384,
+      "input_tokens": 131,
+      "output_tokens": 343,
+      "replies": 1
+    },
+    "st-0222": {
+      "cost_usd": 0.002044,
+      "input_tokens": 131,
+      "output_tokens": 76,
+      "replies": 1
+    },
+    "st-0223": {
+      "cost_usd": 0.002904,
+      "input_tokens": 131,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "st-0224": {
+      "cost_usd": 0.006564,
+      "input_tokens": 131,
+      "output_tokens": 302,
+      "replies": 1
+    },
+    "st-0225": {
+      "cost_usd": 0.002444,
+      "input_tokens": 131,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "st-0226": {
+      "cost_usd": 0.002244,
+      "input_tokens": 131,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "st-0227": {
+      "cost_usd": 0.008304,
+      "input_tokens": 131,
+      "output_tokens": 389,
+      "replies": 1
+    },
+    "st-0228": {
+      "cost_usd": 0.006188,
+      "input_tokens": 132,
+      "output_tokens": 283,
+      "replies": 1
+    },
+    "st-0229": {
+      "cost_usd": 0.009308,
+      "input_tokens": 132,
+      "output_tokens": 439,
+      "replies": 1
+    },
+    "st-0230": {
+      "cost_usd": 0.00216,
+      "input_tokens": 130,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "st-0231": {
+      "cost_usd": 0.002844,
+      "input_tokens": 131,
+      "output_tokens": 116,
+      "replies": 1
+    },
+    "st-0232": {
+      "cost_usd": 0.003404,
+      "input_tokens": 131,
+      "output_tokens": 144,
+      "replies": 1
+    },
+    "st-0233": {
+      "cost_usd": 0.001856,
+      "input_tokens": 129,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "st-0234": {
+      "cost_usd": 0.004528,
+      "input_tokens": 132,
+      "output_tokens": 200,
+      "replies": 1
+    },
+    "st-0235": {
+      "cost_usd": 0.00842,
+      "input_tokens": 130,
+      "output_tokens": 395,
+      "replies": 1
+    },
+    "st-0236": {
+      "cost_usd": 0.002824,
+      "input_tokens": 131,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "st-0237": {
+      "cost_usd": 0.006608,
+      "input_tokens": 132,
+      "output_tokens": 304,
+      "replies": 1
+    },
+    "st-0238": {
+      "cost_usd": 0.005924,
+      "input_tokens": 131,
+      "output_tokens": 270,
+      "replies": 1
+    },
+    "st-0239": {
+      "cost_usd": 0.003864,
+      "input_tokens": 131,
+      "output_tokens": 167,
+      "replies": 1
+    },
+    "st-0240": {
+      "cost_usd": 0.006984,
+      "input_tokens": 131,
+      "output_tokens": 323,
+      "replies": 1
+    },
+    "st-0241": {
+      "cost_usd": 0.007104,
+      "input_tokens": 131,
+      "output_tokens": 329,
+      "replies": 1
+    },
+    "st-0242": {
+      "cost_usd": 0.004604,
+      "input_tokens": 131,
+      "output_tokens": 204,
+      "replies": 1
+    },
+    "st-0243": {
+      "cost_usd": 0.003224,
+      "input_tokens": 131,
+      "output_tokens": 135,
+      "replies": 1
+    },
+    "st-0244": {
+      "cost_usd": 0.005104,
+      "input_tokens": 131,
+      "output_tokens": 229,
+      "replies": 1
+    },
+    "st-0245": {
+      "cost_usd": 0.014364,
+      "input_tokens": 131,
+      "output_tokens": 692,
+      "replies": 1
+    },
+    "st-0246": {
+      "cost_usd": 0.001816,
+      "input_tokens": 129,
+      "output_tokens": 65,
+      "replies": 1
+    },
+    "st-0247": {
+      "cost_usd": 0.001964,
+      "input_tokens": 131,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "st-0248": {
+      "cost_usd": 0.003284,
+      "input_tokens": 131,
+      "output_tokens": 138,
+      "replies": 1
+    },
+    "st-0249": {
+      "cost_usd": 0.006484,
+      "input_tokens": 131,
+      "output_tokens": 298,
+      "replies": 1
+    },
+    "st-0250": {
+      "cost_usd": 0.001784,
+      "input_tokens": 131,
+      "output_tokens": 63,
+      "replies": 1
+    },
+    "st-0251": {
+      "cost_usd": 0.009544,
+      "input_tokens": 131,
+      "output_tokens": 451,
+      "replies": 1
+    },
+    "st-0252": {
+      "cost_usd": 0.004744,
+      "input_tokens": 131,
+      "output_tokens": 211,
+      "replies": 1
+    },
+    "st-0253": {
+      "cost_usd": 0.002964,
+      "input_tokens": 131,
+      "output_tokens": 122,
+      "replies": 1
+    },
+    "st-0254": {
+      "cost_usd": 0.007264,
+      "input_tokens": 131,
+      "output_tokens": 337,
+      "replies": 1
+    },
+    "st-0255": {
+      "cost_usd": 0.001844,
+      "input_tokens": 131,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "st-0256": {
+      "cost_usd": 0.003584,
+      "input_tokens": 131,
+      "output_tokens": 153,
+      "replies": 1
+    },
+    "st-0257": {
+      "cost_usd": 0.004748,
+      "input_tokens": 132,
+      "output_tokens": 211,
+      "replies": 1
+    },
+    "st-0258": {
+      "cost_usd": 0.005764,
+      "input_tokens": 131,
+      "output_tokens": 262,
+      "replies": 1
+    },
+    "st-0259": {
+      "cost_usd": 0.00178,
+      "input_tokens": 130,
+      "output_tokens": 63,
+      "replies": 1
+    },
+    "st-0260": {
+      "cost_usd": 0.009924,
+      "input_tokens": 131,
+      "output_tokens": 470,
+      "replies": 1
+    },
+    "st-0261": {
+      "cost_usd": 0.005868,
+      "input_tokens": 132,
+      "output_tokens": 267,
+      "replies": 1
+    },
+    "st-0262": {
+      "cost_usd": 0.002624,
+      "input_tokens": 131,
+      "output_tokens": 105,
+      "replies": 1
+    },
+    "st-0263": {
+      "cost_usd": 0.006648,
+      "input_tokens": 132,
+      "output_tokens": 306,
+      "replies": 1
+    },
+    "st-0264": {
+      "cost_usd": 0.001916,
+      "input_tokens": 129,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "st-0265": {
+      "cost_usd": 0.001796,
+      "input_tokens": 129,
+      "output_tokens": 64,
+      "replies": 1
+    },
+    "st-0266": {
+      "cost_usd": 0.002204,
+      "input_tokens": 131,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "st-0267": {
+      "cost_usd": 0.010544,
+      "input_tokens": 131,
+      "output_tokens": 501,
+      "replies": 1
+    },
+    "st-0268": {
+      "cost_usd": 0.004604,
+      "input_tokens": 131,
+      "output_tokens": 204,
+      "replies": 1
+    },
+    "st-0269": {
+      "cost_usd": 0.00662,
+      "input_tokens": 130,
+      "output_tokens": 305,
+      "replies": 1
+    },
+    "st-0270": {
+      "cost_usd": 0.004024,
+      "input_tokens": 131,
+      "output_tokens": 175,
+      "replies": 1
+    },
+    "st-0271": {
+      "cost_usd": 0.003204,
+      "input_tokens": 131,
+      "output_tokens": 134,
+      "replies": 1
+    },
+    "st-0272": {
+      "cost_usd": 0.002404,
+      "input_tokens": 131,
+      "output_tokens": 94,
+      "replies": 1
+    },
+    "st-0273": {
+      "cost_usd": 0.005724,
+      "input_tokens": 131,
+      "output_tokens": 260,
+      "replies": 1
+    },
+    "st-0274": {
+      "cost_usd": 0.003328,
+      "input_tokens": 132,
+      "output_tokens": 140,
+      "replies": 1
+    },
+    "st-0275": {
+      "cost_usd": 0.002264,
+      "input_tokens": 131,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "st-0276": {
+      "cost_usd": 0.003048,
+      "input_tokens": 132,
+      "output_tokens": 126,
+      "replies": 1
+    },
+    "st-0277": {
+      "cost_usd": 0.001964,
+      "input_tokens": 131,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "st-0278": {
+      "cost_usd": 0.004824,
+      "input_tokens": 131,
+      "output_tokens": 215,
+      "replies": 1
+    },
+    "st-0279": {
+      "cost_usd": 0.008404,
+      "input_tokens": 131,
+      "output_tokens": 394,
+      "replies": 1
+    },
+    "st-0280": {
+      "cost_usd": 0.00236,
+      "input_tokens": 130,
+      "output_tokens": 92,
+      "replies": 1
+    },
+    "st-0281": {
+      "cost_usd": 0.005524,
+      "input_tokens": 131,
+      "output_tokens": 250,
+      "replies": 1
+    },
+    "st-0282": {
+      "cost_usd": 0.007428,
+      "input_tokens": 132,
+      "output_tokens": 345,
+      "replies": 1
+    },
+    "st-0283": {
+      "cost_usd": 0.001984,
+      "input_tokens": 131,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "st-0284": {
+      "cost_usd": 0.001876,
+      "input_tokens": 129,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "st-0285": {
+      "cost_usd": 0.002596,
+      "input_tokens": 129,
+      "output_tokens": 104,
+      "replies": 1
+    },
+    "st-0286": {
+      "cost_usd": 0.005364,
+      "input_tokens": 131,
+      "output_tokens": 242,
+      "replies": 1
+    },
+    "st-0287": {
+      "cost_usd": 0.002464,
+      "input_tokens": 131,
+      "output_tokens": 97,
+      "replies": 1
+    },
+    "st-0288": {
+      "cost_usd": 0.001904,
+      "input_tokens": 131,
+      "output_tokens": 69,
+      "replies": 1
+    },
+    "st-0289": {
+      "cost_usd": 0.004884,
+      "input_tokens": 131,
+      "output_tokens": 218,
+      "replies": 1
+    },
+    "st-0290": {
+      "cost_usd": 0.005848,
+      "input_tokens": 132,
+      "output_tokens": 266,
+      "replies": 1
+    },
+    "st-0291": {
+      "cost_usd": 0.006424,
+      "input_tokens": 131,
+      "output_tokens": 295,
+      "replies": 1
+    },
+    "st-0292": {
+      "cost_usd": 0.001756,
+      "input_tokens": 129,
+      "output_tokens": 62,
+      "replies": 1
+    },
+    "st-0293": {
+      "cost_usd": 0.007844,
+      "input_tokens": 131,
+      "output_tokens": 366,
+      "replies": 1
+    },
+    "st-0294": {
+      "cost_usd": 0.002204,
+      "input_tokens": 131,
+      "output_tokens": 84,
+      "replies": 1
+    },
+    "st-0295": {
+      "cost_usd": 0.002704,
+      "input_tokens": 131,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "st-0296": {
+      "cost_usd": 0.006084,
+      "input_tokens": 131,
+      "output_tokens": 278,
+      "replies": 1
+    },
+    "st-0297": {
+      "cost_usd": 0.004944,
+      "input_tokens": 131,
+      "output_tokens": 221,
+      "replies": 1
+    },
+    "st-0298": {
+      "cost_usd": 0.004564,
+      "input_tokens": 131,
+      "output_tokens": 202,
+      "replies": 1
+    },
+    "st-0299": {
+      "cost_usd": 0.004724,
+      "input_tokens": 131,
+      "output_tokens": 210,
+      "replies": 1
+    },
+    "st-0300": {
+      "cost_usd": 0.002224,
+      "input_tokens": 131,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "st-0301": {
+      "cost_usd": 0.001844,
+      "input_tokens": 131,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "st-0302": {
+      "cost_usd": 0.002468,
+      "input_tokens": 132,
+      "output_tokens": 97,
+      "replies": 1
+    },
+    "st-0303": {
+      "cost_usd": 0.003484,
+      "input_tokens": 131,
+      "output_tokens": 148,
+      "replies": 1
+    },
+    "st-0304": {
+      "cost_usd": 0.001884,
+      "input_tokens": 131,
+      "output_tokens": 68,
+      "replies": 1
+    },
+    "st-0305": {
+      "cost_usd": 0.005364,
+      "input_tokens": 131,
+      "output_tokens": 242,
+      "replies": 1
+    },
+    "st-0306": {
+      "cost_usd": 0.011604,
+      "input_tokens": 131,
+      "output_tokens": 554,
+      "replies": 1
+    },
+    "st-0307": {
+      "cost_usd": 0.005124,
+      "input_tokens": 131,
+      "output_tokens": 230,
+      "replies": 1
+    },
+    "st-0308": {
+      "cost_usd": 0.006624,
+      "input_tokens": 131,
+      "output_tokens": 305,
+      "replies": 1
+    },
+    "st-0309": {
+      "cost_usd": 0.004544,
+      "input_tokens": 131,
+      "output_tokens": 201,
+      "replies": 1
+    },
+    "st-0310": {
+      "cost_usd": 0.014864,
+      "input_tokens": 131,
+      "output_tokens": 717,
+      "replies": 1
+    },
+    "st-0311": {
+      "cost_usd": 0.002892,
+      "input_tokens": 133,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "st-0312": {
+      "cost_usd": 0.012304,
+      "input_tokens": 131,
+      "output_tokens": 589,
+      "replies": 1
+    },
+    "st-0313": {
+      "cost_usd": 0.006404,
+      "input_tokens": 131,
+      "output_tokens": 294,
+      "replies": 1
+    },
+    "st-0314": {
+      "cost_usd": 0.001616,
+      "input_tokens": 129,
+      "output_tokens": 55,
+      "replies": 1
+    },
+    "st-0315": {
+      "cost_usd": 0.001956,
+      "input_tokens": 129,
+      "output_tokens": 72,
+      "replies": 1
+    },
+    "st-0316": {
+      "cost_usd": 0.008424,
+      "input_tokens": 131,
+      "output_tokens": 395,
+      "replies": 1
+    },
+    "st-0317": {
+      "cost_usd": 0.001656,
+      "input_tokens": 129,
+      "output_tokens": 57,
+      "replies": 1
+    },
+    "st-0318": {
+      "cost_usd": 0.007484,
+      "input_tokens": 131,
+      "output_tokens": 348,
+      "replies": 1
+    },
+    "st-0319": {
+      "cost_usd": 0.010344,
+      "input_tokens": 131,
+      "output_tokens": 491,
+      "replies": 1
+    },
+    "st-0320": {
+      "cost_usd": 0.003604,
+      "input_tokens": 131,
+      "output_tokens": 154,
+      "replies": 1
+    },
+    "st-0321": {
+      "cost_usd": 0.002428,
+      "input_tokens": 132,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "st-0322": {
+      "cost_usd": 0.004008,
+      "input_tokens": 132,
+      "output_tokens": 174,
+      "replies": 1
+    },
+    "st-0323": {
+      "cost_usd": 0.003344,
+      "input_tokens": 131,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "st-0324": {
+      "cost_usd": 0.006892,
+      "input_tokens": 133,
+      "output_tokens": 318,
+      "replies": 1
+    },
+    "st-0325": {
+      "cost_usd": 0.002284,
+      "input_tokens": 131,
+      "output_tokens": 88,
+      "replies": 1
+    },
+    "st-0326": {
+      "cost_usd": 0.002324,
+      "input_tokens": 131,
+      "output_tokens": 90,
+      "replies": 1
+    },
+    "st-0327": {
+      "cost_usd": 0.004684,
+      "input_tokens": 131,
+      "output_tokens": 208,
+      "replies": 1
+    },
+    "st-0328": {
+      "cost_usd": 0.004304,
+      "input_tokens": 131,
+      "output_tokens": 189,
+      "replies": 1
+    },
+    "st-0329": {
+      "cost_usd": 0.006344,
+      "input_tokens": 131,
+      "output_tokens": 291,
+      "replies": 1
+    },
+    "st-0330": {
+      "cost_usd": 0.002824,
+      "input_tokens": 131,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "st-0331": {
+      "cost_usd": 0.009344,
+      "input_tokens": 131,
+      "output_tokens": 441,
+      "replies": 1
+    },
+    "st-0332": {
+      "cost_usd": 0.016168,
+      "input_tokens": 132,
+      "output_tokens": 782,
+      "replies": 1
+    },
+    "st-0333": {
+      "cost_usd": 0.009608,
+      "input_tokens": 132,
+      "output_tokens": 454,
+      "replies": 1
+    },
+    "st-0334": {
+      "cost_usd": 0.002984,
+      "input_tokens": 131,
+      "output_tokens": 123,
+      "replies": 1
+    },
+    "st-0335": {
+      "cost_usd": 0.004244,
+      "input_tokens": 131,
+      "output_tokens": 186,
+      "replies": 1
+    },
+    "st-0336": {
+      "cost_usd": 0.002476,
+      "input_tokens": 129,
+      "output_tokens": 98,
+      "replies": 1
+    },
+    "st-0337": {
+      "cost_usd": 0.004104,
+      "input_tokens": 131,
+      "output_tokens": 179,
+      "replies": 1
+    },
+    "st-0338": {
+      "cost_usd": 0.004448,
+      "input_tokens": 132,
+      "output_tokens": 196,
+      "replies": 1
+    },
+    "st-0339": {
+      "cost_usd": 0.002904,
+      "input_tokens": 131,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "st-0340": {
+      "cost_usd": 0.006784,
+      "input_tokens": 131,
+      "output_tokens": 313,
+      "replies": 1
+    },
+    "st-0341": {
+      "cost_usd": 0.006364,
+      "input_tokens": 131,
+      "output_tokens": 292,
+      "replies": 1
+    },
+    "st-0342": {
+      "cost_usd": 0.003544,
+      "input_tokens": 131,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "st-0343": {
+      "cost_usd": 0.004808,
+      "input_tokens": 132,
+      "output_tokens": 214,
+      "replies": 1
+    },
+    "st-0344": {
+      "cost_usd": 0.002164,
+      "input_tokens": 131,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "st-0345": {
+      "cost_usd": 0.009804,
+      "input_tokens": 131,
+      "output_tokens": 464,
+      "replies": 1
+    },
+    "st-0346": {
+      "cost_usd": 0.011164,
+      "input_tokens": 131,
+      "output_tokens": 532,
+      "replies": 1
+    },
+    "st-0347": {
+      "cost_usd": 0.006644,
+      "input_tokens": 131,
+      "output_tokens": 306,
+      "replies": 1
+    },
+    "st-0348": {
+      "cost_usd": 0.016684,
+      "input_tokens": 131,
+      "output_tokens": 808,
+      "replies": 1
+    },
+    "st-0349": {
+      "cost_usd": 0.003384,
+      "input_tokens": 131,
+      "output_tokens": 143,
+      "replies": 1
+    },
+    "st-0350": {
+      "cost_usd": 0.007324,
+      "input_tokens": 131,
+      "output_tokens": 340,
+      "replies": 1
+    },
+    "st-0351": {
+      "cost_usd": 0.005064,
+      "input_tokens": 131,
+      "output_tokens": 227,
+      "replies": 1
+    },
+    "st-0352": {
+      "cost_usd": 0.010384,
+      "input_tokens": 131,
+      "output_tokens": 493,
+      "replies": 1
+    },
+    "st-0353": {
+      "cost_usd": 0.010284,
+      "input_tokens": 131,
+      "output_tokens": 488,
+      "replies": 1
+    },
+    "st-0354": {
+      "cost_usd": 0.002264,
+      "input_tokens": 131,
+      "output_tokens": 87,
+      "replies": 1
+    },
+    "st-0355": {
+      "cost_usd": 0.001916,
+      "input_tokens": 129,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "st-0356": {
+      "cost_usd": 0.003964,
+      "input_tokens": 131,
+      "output_tokens": 172,
+      "replies": 1
+    },
+    "st-0357": {
+      "cost_usd": 0.002664,
+      "input_tokens": 131,
+      "output_tokens": 107,
+      "replies": 1
+    },
+    "st-0358": {
+      "cost_usd": 0.003624,
+      "input_tokens": 131,
+      "output_tokens": 155,
+      "replies": 1
+    },
+    "st-0359": {
+      "cost_usd": 0.010068,
+      "input_tokens": 132,
+      "output_tokens": 477,
+      "replies": 1
+    },
+    "st-0360": {
+      "cost_usd": 0.001416,
+      "input_tokens": 129,
+      "output_tokens": 45,
+      "replies": 1
+    },
+    "st-0361": {
+      "cost_usd": 0.008008,
+      "input_tokens": 132,
+      "output_tokens": 374,
+      "replies": 1
+    },
+    "st-0362": {
+      "cost_usd": 0.001864,
+      "input_tokens": 131,
+      "output_tokens": 67,
+      "replies": 1
+    },
+    "st-0363": {
+      "cost_usd": 0.008668,
+      "input_tokens": 132,
+      "output_tokens": 407,
+      "replies": 1
+    },
+    "st-0364": {
+      "cost_usd": 0.002724,
+      "input_tokens": 131,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "st-0365": {
+      "cost_usd": 0.003784,
+      "input_tokens": 131,
+      "output_tokens": 163,
+      "replies": 1
+    },
+    "st-0366": {
+      "cost_usd": 0.00176,
+      "input_tokens": 130,
+      "output_tokens": 62,
+      "replies": 1
+    },
+    "st-0367": {
+      "cost_usd": 0.00884,
+      "input_tokens": 130,
+      "output_tokens": 416,
+      "replies": 1
+    },
+    "st-0368": {
+      "cost_usd": 0.004336,
+      "input_tokens": 134,
+      "output_tokens": 190,
+      "replies": 1
+    },
+    "st-0369": {
+      "cost_usd": 0.003764,
+      "input_tokens": 131,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "st-0370": {
+      "cost_usd": 0.003408,
+      "input_tokens": 132,
+      "output_tokens": 144,
+      "replies": 1
+    },
+    "st-0371": {
+      "cost_usd": 0.003344,
+      "input_tokens": 131,
+      "output_tokens": 141,
+      "replies": 1
+    },
+    "st-0372": {
+      "cost_usd": 0.002984,
+      "input_tokens": 131,
+      "output_tokens": 123,
+      "replies": 1
+    },
+    "st-0373": {
+      "cost_usd": 0.006208,
+      "input_tokens": 132,
+      "output_tokens": 284,
+      "replies": 1
+    },
+    "st-0374": {
+      "cost_usd": 0.011964,
+      "input_tokens": 131,
+      "output_tokens": 572,
+      "replies": 1
+    },
+    "st-0375": {
+      "cost_usd": 0.008504,
+      "input_tokens": 131,
+      "output_tokens": 399,
+      "replies": 1
+    },
+    "st-0376": {
+      "cost_usd": 0.002948,
+      "input_tokens": 132,
+      "output_tokens": 121,
+      "replies": 1
+    },
+    "st-0377": {
+      "cost_usd": 0.027988,
+      "input_tokens": 132,
+      "output_tokens": 1373,
+      "replies": 1
+    },
+    "st-0378": {
+      "cost_usd": 0.003944,
+      "input_tokens": 131,
+      "output_tokens": 171,
+      "replies": 1
+    },
+    "st-0379": {
+      "cost_usd": 0.002344,
+      "input_tokens": 131,
+      "output_tokens": 91,
+      "replies": 1
+    },
+    "st-0380": {
+      "cost_usd": 0.004784,
+      "input_tokens": 131,
+      "output_tokens": 213,
+      "replies": 1
+    },
+    "st-0381": {
+      "cost_usd": 0.004024,
+      "input_tokens": 131,
+      "output_tokens": 175,
+      "replies": 1
+    },
+    "st-0382": {
+      "cost_usd": 0.00222,
+      "input_tokens": 130,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "st-0383": {
+      "cost_usd": 0.008028,
+      "input_tokens": 132,
+      "output_tokens": 375,
+      "replies": 1
+    },
+    "st-0384": {
+      "cost_usd": 0.009504,
+      "input_tokens": 131,
+      "output_tokens": 449,
+      "replies": 1
+    },
+    "st-0385": {
+      "cost_usd": 0.003744,
+      "input_tokens": 131,
+      "output_tokens": 161,
+      "replies": 1
+    },
+    "st-0386": {
+      "cost_usd": 0.003464,
+      "input_tokens": 131,
+      "output_tokens": 147,
+      "replies": 1
+    },
+    "st-0387": {
+      "cost_usd": 0.002904,
+      "input_tokens": 131,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "st-0388": {
+      "cost_usd": 0.001936,
+      "input_tokens": 129,
+      "output_tokens": 71,
+      "replies": 1
+    },
+    "st-0389": {
+      "cost_usd": 0.009964,
+      "input_tokens": 131,
+      "output_tokens": 472,
+      "replies": 1
+    },
+    "st-0390": {
+      "cost_usd": 0.004944,
+      "input_tokens": 131,
+      "output_tokens": 221,
+      "replies": 1
+    },
+    "st-0391": {
+      "cost_usd": 0.022824,
+      "input_tokens": 131,
+      "output_tokens": 1115,
+      "replies": 1
+    },
+    "st-0392": {
+      "cost_usd": 0.003428,
+      "input_tokens": 132,
+      "output_tokens": 145,
+      "replies": 1
+    },
+    "st-0393": {
+      "cost_usd": 0.005324,
+      "input_tokens": 131,
+      "output_tokens": 240,
+      "replies": 1
+    },
+    "st-0394": {
+      "cost_usd": 0.003428,
+      "input_tokens": 132,
+      "output_tokens": 145,
+      "replies": 1
+    },
+    "st-0395": {
+      "cost_usd": 0.007988,
+      "input_tokens": 132,
+      "output_tokens": 373,
+      "replies": 1
+    },
+    "st-0396": {
+      "cost_usd": 0.005584,
+      "input_tokens": 131,
+      "output_tokens": 253,
+      "replies": 1
+    },
+    "st-0397": {
+      "cost_usd": 0.005968,
+      "input_tokens": 132,
+      "output_tokens": 272,
+      "replies": 1
+    },
+    "st-0398": {
+      "cost_usd": 0.011828,
+      "input_tokens": 132,
+      "output_tokens": 565,
+      "replies": 1
+    },
+    "st-0399": {
+      "cost_usd": 0.008764,
+      "input_tokens": 131,
+      "output_tokens": 412,
+      "replies": 1
+    },
+    "st-0400": {
+      "cost_usd": 0.004996,
+      "input_tokens": 129,
+      "output_tokens": 224,
+      "replies": 1
+    },
+    "st-0401": {
+      "cost_usd": 0.005084,
+      "input_tokens": 131,
+      "output_tokens": 228,
+      "replies": 1
+    },
+    "st-0402": {
+      "cost_usd": 0.005904,
+      "input_tokens": 131,
+      "output_tokens": 269,
+      "replies": 1
+    },
+    "st-0403": {
+      "cost_usd": 0.004908,
+      "input_tokens": 132,
+      "output_tokens": 219,
+      "replies": 1
+    },
+    "st-0404": {
+      "cost_usd": 0.003124,
+      "input_tokens": 131,
+      "output_tokens": 130,
+      "replies": 1
+    },
+    "st-0405": {
+      "cost_usd": 0.006784,
+      "input_tokens": 131,
+      "output_tokens": 313,
+      "replies": 1
+    },
+    "st-0406": {
+      "cost_usd": 0.001924,
+      "input_tokens": 131,
+      "output_tokens": 70,
+      "replies": 1
+    },
+    "st-0407": {
+      "cost_usd": 0.004284,
+      "input_tokens": 131,
+      "output_tokens": 188,
+      "replies": 1
+    },
+    "st-0408": {
+      "cost_usd": 0.002584,
+      "input_tokens": 131,
+      "output_tokens": 103,
+      "replies": 1
+    },
+    "st-0409": {
+      "cost_usd": 0.013184,
+      "input_tokens": 131,
+      "output_tokens": 633,
+      "replies": 1
+    },
+    "st-0410": {
+      "cost_usd": 0.006164,
+      "input_tokens": 131,
+      "output_tokens": 282,
+      "replies": 1
+    },
+    "st-0411": {
+      "cost_usd": 0.002448,
+      "input_tokens": 132,
+      "output_tokens": 96,
+      "replies": 1
+    },
+    "st-0412": {
+      "cost_usd": 0.003088,
+      "input_tokens": 132,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "st-0413": {
+      "cost_usd": 0.006624,
+      "input_tokens": 131,
+      "output_tokens": 305,
+      "replies": 1
+    },
+    "st-0414": {
+      "cost_usd": 0.002096,
+      "input_tokens": 129,
+      "output_tokens": 79,
+      "replies": 1
+    },
+    "st-0415": {
+      "cost_usd": 0.003084,
+      "input_tokens": 131,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "st-0416": {
+      "cost_usd": 0.002904,
+      "input_tokens": 131,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "st-0417": {
+      "cost_usd": 0.001544,
+      "input_tokens": 131,
+      "output_tokens": 51,
+      "replies": 1
+    },
+    "st-0418": {
+      "cost_usd": 0.004204,
+      "input_tokens": 131,
+      "output_tokens": 184,
+      "replies": 1
+    },
+    "st-0419": {
+      "cost_usd": 0.002224,
+      "input_tokens": 131,
+      "output_tokens": 85,
+      "replies": 1
+    },
+    "st-0420": {
+      "cost_usd": 0.002064,
+      "input_tokens": 131,
+      "output_tokens": 77,
+      "replies": 1
+    },
+    "st-0421": {
+      "cost_usd": 0.007924,
+      "input_tokens": 131,
+      "output_tokens": 370,
+      "replies": 1
+    },
+    "st-0422": {
+      "cost_usd": 0.006704,
+      "input_tokens": 131,
+      "output_tokens": 309,
+      "replies": 1
+    },
+    "st-0423": {
+      "cost_usd": 0.00272,
+      "input_tokens": 130,
+      "output_tokens": 110,
+      "replies": 1
+    },
+    "st-0424": {
+      "cost_usd": 0.004504,
+      "input_tokens": 131,
+      "output_tokens": 199,
+      "replies": 1
+    },
+    "st-0425": {
+      "cost_usd": 0.004012,
+      "input_tokens": 133,
+      "output_tokens": 174,
+      "replies": 1
+    },
+    "st-0426": {
+      "cost_usd": 0.002064,
+      "input_tokens": 131,
+      "output_tokens": 77,
+      "replies": 1
+    },
+    "st-0427": {
+      "cost_usd": 0.001776,
+      "input_tokens": 129,
+      "output_tokens": 63,
+      "replies": 1
+    },
+    "st-0428": {
+      "cost_usd": 0.002804,
+      "input_tokens": 131,
+      "output_tokens": 114,
+      "replies": 1
+    },
+    "st-0429": {
+      "cost_usd": 0.001844,
+      "input_tokens": 131,
+      "output_tokens": 66,
+      "replies": 1
+    },
+    "st-0430": {
+      "cost_usd": 0.004864,
+      "input_tokens": 131,
+      "output_tokens": 217,
+      "replies": 1
+    },
+    "st-0431": {
+      "cost_usd": 0.009364,
+      "input_tokens": 131,
+      "output_tokens": 442,
+      "replies": 1
+    },
+    "st-0432": {
+      "cost_usd": 0.003544,
+      "input_tokens": 131,
+      "output_tokens": 151,
+      "replies": 1
+    },
+    "st-0433": {
+      "cost_usd": 0.004724,
+      "input_tokens": 131,
+      "output_tokens": 210,
+      "replies": 1
+    },
+    "st-0434": {
+      "cost_usd": 0.00864,
+      "input_tokens": 130,
+      "output_tokens": 406,
+      "replies": 1
+    },
+    "st-0435": {
+      "cost_usd": 0.002824,
+      "input_tokens": 131,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "st-0436": {
+      "cost_usd": 0.007504,
+      "input_tokens": 131,
+      "output_tokens": 349,
+      "replies": 1
+    },
+    "st-0437": {
+      "cost_usd": 0.006164,
+      "input_tokens": 131,
+      "output_tokens": 282,
+      "replies": 1
+    },
+    "st-0438": {
+      "cost_usd": 0.008984,
+      "input_tokens": 131,
+      "output_tokens": 423,
+      "replies": 1
+    },
+    "st-0439": {
+      "cost_usd": 0.002904,
+      "input_tokens": 131,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "st-0440": {
+      "cost_usd": 0.004924,
+      "input_tokens": 131,
+      "output_tokens": 220,
+      "replies": 1
+    },
+    "st-0441": {
+      "cost_usd": 0.002704,
+      "input_tokens": 131,
+      "output_tokens": 109,
+      "replies": 1
+    },
+    "st-0442": {
+      "cost_usd": 0.007904,
+      "input_tokens": 131,
+      "output_tokens": 369,
+      "replies": 1
+    },
+    "st-0443": {
+      "cost_usd": 0.011364,
+      "input_tokens": 131,
+      "output_tokens": 542,
+      "replies": 1
+    },
+    "st-0444": {
+      "cost_usd": 0.005284,
+      "input_tokens": 131,
+      "output_tokens": 238,
+      "replies": 1
+    },
+    "st-0445": {
+      "cost_usd": 0.013644,
+      "input_tokens": 131,
+      "output_tokens": 656,
+      "replies": 1
+    },
+    "st-0446": {
+      "cost_usd": 0.009864,
+      "input_tokens": 131,
+      "output_tokens": 467,
+      "replies": 1
+    },
+    "st-0447": {
+      "cost_usd": 0.002084,
+      "input_tokens": 131,
+      "output_tokens": 78,
+      "replies": 1
+    },
+    "st-0448": {
+      "cost_usd": 0.003788,
+      "input_tokens": 132,
+      "output_tokens": 163,
+      "replies": 1
+    },
+    "st-0449": {
+      "cost_usd": 0.005612,
+      "input_tokens": 133,
+      "output_tokens": 254,
+      "replies": 1
+    },
+    "st-0450": {
+      "cost_usd": 0.003084,
+      "input_tokens": 131,
+      "output_tokens": 128,
+      "replies": 1
+    },
+    "st-0451": {
+      "cost_usd": 0.002764,
+      "input_tokens": 131,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "st-0452": {
+      "cost_usd": 0.004884,
+      "input_tokens": 131,
+      "output_tokens": 218,
+      "replies": 1
+    },
+    "st-0453": {
+      "cost_usd": 0.004244,
+      "input_tokens": 131,
+      "output_tokens": 186,
+      "replies": 1
+    },
+    "st-0454": {
+      "cost_usd": 0.007524,
+      "input_tokens": 131,
+      "output_tokens": 350,
+      "replies": 1
+    },
+    "st-0455": {
+      "cost_usd": 0.008568,
+      "input_tokens": 132,
+      "output_tokens": 402,
+      "replies": 1
+    },
+    "st-0456": {
+      "cost_usd": 0.004704,
+      "input_tokens": 131,
+      "output_tokens": 209,
+      "replies": 1
+    },
+    "st-0457": {
+      "cost_usd": 0.003172,
+      "input_tokens": 133,
+      "output_tokens": 132,
+      "replies": 1
+    },
+    "st-0458": {
+      "cost_usd": 0.003988,
+      "input_tokens": 132,
+      "output_tokens": 173,
+      "replies": 1
+    },
+    "st-0459": {
+      "cost_usd": 0.006924,
+      "input_tokens": 131,
+      "output_tokens": 320,
+      "replies": 1
+    },
+    "st-0460": {
+      "cost_usd": 0.002824,
+      "input_tokens": 131,
+      "output_tokens": 115,
+      "replies": 1
+    },
+    "st-0461": {
+      "cost_usd": 0.005408,
+      "input_tokens": 132,
+      "output_tokens": 244,
+      "replies": 1
+    },
+    "st-0462": {
+      "cost_usd": 0.003304,
+      "input_tokens": 131,
+      "output_tokens": 139,
+      "replies": 1
+    },
+    "st-0463": {
+      "cost_usd": 0.002244,
+      "input_tokens": 131,
+      "output_tokens": 86,
+      "replies": 1
+    },
+    "st-0464": {
+      "cost_usd": 0.005304,
+      "input_tokens": 131,
+      "output_tokens": 239,
+      "replies": 1
+    },
+    "st-0465": {
+      "cost_usd": 0.004268,
+      "input_tokens": 132,
+      "output_tokens": 187,
+      "replies": 1
+    },
+    "st-0466": {
+      "cost_usd": 0.002404,
+      "input_tokens": 131,
+      "output_tokens": 94,
+      "replies": 1
+    },
+    "st-0467": {
+      "cost_usd": 0.003024,
+      "input_tokens": 131,
+      "output_tokens": 125,
+      "replies": 1
+    },
+    "st-0468": {
+      "cost_usd": 0.004724,
+      "input_tokens": 131,
+      "output_tokens": 210,
+      "replies": 1
+    },
+    "st-0469": {
+      "cost_usd": 0.002164,
+      "input_tokens": 131,
+      "output_tokens": 82,
+      "replies": 1
+    },
+    "st-0470": {
+      "cost_usd": 0.001804,
+      "input_tokens": 131,
+      "output_tokens": 64,
+      "replies": 1
+    },
+    "st-0471": {
+      "cost_usd": 0.003804,
+      "input_tokens": 131,
+      "output_tokens": 164,
+      "replies": 1
+    },
+    "st-0472": {
+      "cost_usd": 0.002864,
+      "input_tokens": 131,
+      "output_tokens": 117,
+      "replies": 1
+    },
+    "st-0473": {
+      "cost_usd": 0.008368,
+      "input_tokens": 132,
+      "output_tokens": 392,
+      "replies": 1
+    },
+    "st-0474": {
+      "cost_usd": 0.003664,
+      "input_tokens": 131,
+      "output_tokens": 157,
+      "replies": 1
+    },
+    "st-0475": {
+      "cost_usd": 0.004944,
+      "input_tokens": 131,
+      "output_tokens": 221,
+      "replies": 1
+    },
+    "st-0476": {
+      "cost_usd": 0.002116,
+      "input_tokens": 129,
+      "output_tokens": 80,
+      "replies": 1
+    },
+    "st-0477": {
+      "cost_usd": 0.004384,
+      "input_tokens": 131,
+      "output_tokens": 193,
+      "replies": 1
+    },
+    "st-0478": {
+      "cost_usd": 0.005468,
+      "input_tokens": 132,
+      "output_tokens": 247,
+      "replies": 1
+    },
+    "st-0479": {
+      "cost_usd": 0.001976,
+      "input_tokens": 129,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "st-0480": {
+      "cost_usd": 0.003384,
+      "input_tokens": 131,
+      "output_tokens": 143,
+      "replies": 1
+    },
+    "st-0481": {
+      "cost_usd": 0.003764,
+      "input_tokens": 131,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "st-0482": {
+      "cost_usd": 0.007944,
+      "input_tokens": 131,
+      "output_tokens": 371,
+      "replies": 1
+    },
+    "st-0483": {
+      "cost_usd": 0.002904,
+      "input_tokens": 131,
+      "output_tokens": 119,
+      "replies": 1
+    },
+    "st-0484": {
+      "cost_usd": 0.002644,
+      "input_tokens": 131,
+      "output_tokens": 106,
+      "replies": 1
+    },
+    "st-0485": {
+      "cost_usd": 0.002924,
+      "input_tokens": 131,
+      "output_tokens": 120,
+      "replies": 1
+    },
+    "st-0486": {
+      "cost_usd": 0.002424,
+      "input_tokens": 131,
+      "output_tokens": 95,
+      "replies": 1
+    },
+    "st-0487": {
+      "cost_usd": 0.001984,
+      "input_tokens": 131,
+      "output_tokens": 73,
+      "replies": 1
+    },
+    "st-0488": {
+      "cost_usd": 0.007048,
+      "input_tokens": 132,
+      "output_tokens": 326,
+      "replies": 1
+    },
+    "st-0489": {
+      "cost_usd": 0.003524,
+      "input_tokens": 131,
+      "output_tokens": 150,
+      "replies": 1
+    },
+    "st-0490": {
+      "cost_usd": 0.005064,
+      "input_tokens": 131,
+      "output_tokens": 227,
+      "replies": 1
+    },
+    "st-0491": {
+      "cost_usd": 0.003888,
+      "input_tokens": 132,
+      "output_tokens": 168,
+      "replies": 1
+    },
+    "st-0492": {
+      "cost_usd": 0.003764,
+      "input_tokens": 131,
+      "output_tokens": 162,
+      "replies": 1
+    },
+    "st-0493": {
+      "cost_usd": 0.002884,
+      "input_tokens": 131,
+      "output_tokens": 118,
+      "replies": 1
+    },
+    "st-0494": {
+      "cost_usd": 0.007708,
+      "input_tokens": 132,
+      "output_tokens": 359,
+      "replies": 1
+    },
+    "st-0495": {
+      "cost_usd": 0.003508,
+      "input_tokens": 132,
+      "output_tokens": 149,
+      "replies": 1
+    },
+    "st-0496": {
+      "cost_usd": 0.002124,
+      "input_tokens": 131,
+      "output_tokens": 80,
+      "replies": 1
+    },
+    "st-0497": {
+      "cost_usd": 0.013764,
+      "input_tokens": 131,
+      "output_tokens": 662,
+      "replies": 1
+    },
+    "st-0498": {
+      "cost_usd": 0.004584,
+      "input_tokens": 131,
+      "output_tokens": 203,
+      "replies": 1
+    },
+    "st-0499": {
+      "cost_usd": 0.002764,
+      "input_tokens": 131,
+      "output_tokens": 112,
+      "replies": 1
+    },
+    "st-0500": {
+      "cost_usd": 0.008228,
+      "input_tokens": 132,
+      "output_tokens": 385,
+      "replies": 1
+    },
+    "st-0501": {
+      "cost_usd": 0.007184,
+      "input_tokens": 131,
+      "output_tokens": 333,
+      "replies": 1
+    }
+  },
+  "per_item_cost_usd": {
+    "max": 0.027988,
+    "mean": 0.003905932045303131,
+    "min": 0.001288,
+    "total": 5.862804
+  },
+  "replies": 1501,
+  "run": "p152-a-full-opus-5-5",
+  "settings": {
+    "api_version": "2023-06-01",
+    "effort": "medium",
+    "endpoint": "https://api.anthropic.com/v1/messages",
+    "key_env": "ANTHROPIC_API_KEY",
+    "max_tokens": 16000,
+    "retry_statuses": [
+      429,
+      500,
+      502,
+      503,
+      504,
+      529
+    ],
+    "retry_waits_seconds": [
+      5,
+      15,
+      45
+    ],
+    "stream": false,
+    "system_prompt": null,
+    "temperature": null,
+    "timeout_seconds": 300
+  },
+  "spend": {
+    "ledger": "runs/spend/p152.jsonl",
+    "max_usd": 10.0,
+    "price_in_usd_per_mtok": 4.0,
+    "price_out_usd_per_mtok": 20.0
+  },
+  "stop_reasons": {
+    "end_turn": 1501
+  },
+  "thinking_tokens": {
+    "replies_with_field": 1501,
+    "total": 233424
+  }
+}
